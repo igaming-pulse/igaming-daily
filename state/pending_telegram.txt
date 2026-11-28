@@ -1,42 +1,38 @@
-🎰 iGaming 市場日報 2026-11-28（週六）
-🎰 Slot 7 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-11-29（週日）
+🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・AvatarUX《Barn Beats》：Base Game 收集獎池、隨機觸發單／雙／三重 Bonus
-・Casino Plus 推 ₱30 億聖誕活動（100 輛 Tesla），並由第三方稽核抽獎
-・Entain 與 Austrac 就 AML 案達成 1.85 億澳幣初步和解
+・Playtech《The Boys: Bank It Up》今日上線：Base Game 倒數計數器逐步解鎖功能
+・Casino Plus Color Game 彩金破 ₱3.04 億創新高；BingoPlus 辦 Lucky Spin 得主說明會
+・專家警告營運商共用技術供應商，一次入侵恐讓多品牌同時停擺
 
 🎰 Slot 新遊戲
-01 [原創] Barn Beats – AvatarUX
-02 [原創] Xmas Guardians Megaways – Pragmatic Play
-03 [原創] 📋 Triple Christmas – Red Rake Gaming
-・換皮／資料不足：Kong: Skull Island Unchained、Skyward Spins、📦 Legend of the Pixiu Flip n Win、📦 Croco Clover
+01 [原創] 🆕 The Boys: Bank It Up – Playtech
+02 [原創] 📦 Legend of Zeus – Amusnet
+03 [原創] 📦 4 Spirits Power Partners – Fantasma Games
+・換皮／資料不足：Miracle of Cleopatra（SYNOT Games）
 
 🕹️ 非 Slot 新內容
-01 GGPoker 放棄紐西蘭牌照、改與持牌業者合作
-02 PokerStars 12 月重啟 BSOP Online
+01 WSOP Circuit Sanremo 主賽報名 138 人，賽事累計 4,403 次報名
+02 📦 GGPoker 公布 4,600 萬美元節慶獎勵
 
-🤝 主流 GP／平台
-01 Entain 與 Austrac 達成 1.85 億澳幣初步和解
-02 墨西哥法院推翻 Bet365／Betano 營運商牌照處分
-03 Flutter International 由 Barni Evans 暫代執行長
-04 📦 Bet365 更新 Jackpot365 視覺識別
+🤝 動態：主流 GP／平台
+01 Kalshi 感恩節 NFL 交易量增至 2.64 億份合約
+02 捷克以 BETFIN 案起訴 15 人：首例疑似去中心化區塊鏈賭場
 
-🇵🇭 菲律賓 GP／平台
-01 Casino Plus「Paskong ₱3 Billion Drop」
-02 🔁 BingoPlus 說明中獎驗證流程
-03 GameZone 推出 JiliJili 專區
-04 馬尼拉 Westside Resort 12/6 開放大眾賭場區
+🇵🇭 動態：菲律賓 GP／平台
+01 Casino Plus Color Game 彩金突破 ₱3.04 億
+02 🔁 BingoPlus 舉辦 Lucky Spin 中獎者說明會
 
 📊 市場數據 & 趨勢
-01 釣魚題材占 Spin Genie 前 20 名 6 席
-02 安大略 10 月 iGaming 投注額首破 100 億加幣
-03 阿爾伯塔開放 80 天 GGR 1.221 億加幣
+01 專家警告：營運商共用技術供應商，一次入侵可能讓多個品牌同時停擺
+02 Genting Malaysia 第三季營收年增 29%，稅前利潤下滑 69%
+03 巴西 IBGE 家庭預算調查首度納入投注：每戶每月 R$19.91
 
 📝 品質備註（本次爬找判斷）
-1. 週六 Slot 完整卡片 3 款，本日第一級（N+1）0 款；Xmas Guardians 為一般 Megaways、Triple Christmas 為小廠加成設計，皆判第二級；Kong、Skyward Spins、Pixiu、Croco Clover 資料不足放精簡卡片。
-2. EEZE 窗內無新消息，今日未收；BingoPlus 一則疑似與 11/25 Lucky Spin 報導重疊，以後續回應標 🔁 收錄。
-3. 週六檢查點：Weekend Reels 約 22 款，漏收小廠 Legend of Zeus、Inspired 四款、S Gaming 三款等未收；BigWinBoard 解析失敗、JILI 官網與 GiocoNews 抓取失敗。
+1. 週日窗內 Slot 新作只有 1 款合格（The Boys），其餘 2 款由庫存補位；BigWinBoard、JILI 官網來源今日抓取失敗，Slot 覆蓋可能偏低。
+2. 剔除 4 款：ReflAction World（12/7 上線）、Thunder Barbara（12/9 上線）進庫存待上線；Thanksgiving Riches 主來源 11/20 超過保鮮期；Octo Fortune 查無可用來源。
+3. 窗內新聞偏少（週末），BingoPlus Lucky Spin 與 11/25、11/28 同一爭議，已標 🔁 並寫出新進展。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（43 天）、GiocoNews（29 天）、JILI 官網新作（10 天）；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（44 天）、GiocoNews（30 天）、JILI 官網新作（11 天）；請檢查網址或改抓取方式

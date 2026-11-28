@@ -49,64 +49,38 @@
   },
   {
    "cat": "cat1",
-   "title": "4 Spirits Power Partners",
-   "gp": "Fantasma Games",
+   "title": "ReflAction World",
+   "gp": "Trusty Gaming",
    "b": 1,
-   "first_seen": "2026-11-26",
+   "first_seen": "2026-11-28",
+   "release_date": "2026-12-07",
    "sources": [
     {
-     "name": "Fantasma Games",
-     "url": "https://www.fantasmagames.com/fantasma-games-unlocks-ancient-magic-with-4-spirits-power-partners/",
-     "published": "2026-11-26 17:01"
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/reflaction-world-slot-review/",
+     "published": "2026-11-28 20:52"
     }
    ],
-   "key": "4spiritspowerpartners|fantasmagames"
+   "key": "reflactionworld|trustygaming"
   },
   {
    "cat": "cat1",
-   "title": "Miracle of Cleopatra",
-   "gp": "SYNOT Games",
+   "title": "Thunder Barbara",
+   "gp": "Thunderspin",
    "b": 1,
    "first_seen": "2026-11-28",
+   "release_date": "2026-12-09",
    "sources": [
     {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/11/27/53943/spin-genie-adds-synot-games-miracle-of-cleopatra-slot/",
-     "published": "2026-11-27 16:40"
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/thunder-barbara-slot-review/",
+     "published": "2026-11-28 20:50"
     }
    ],
-   "key": "miracleofcleopatra|synotgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Legend of Zeus",
-   "gp": "Amusnet",
-   "b": 1,
-   "first_seen": "2026-11-28",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/11/25/53863/amusnet-expands-its-online-casino-portfolio-with-legend-of-zeus/",
-     "published": "2026-11-25 12:00"
-    }
-   ],
-   "key": "legendofzeus|amusnet"
+   "key": "thunderbarbara|thunderspin"
   }
  ],
  "others": [
-  {
-   "cat": "cat4",
-   "title": "菲律賓將中國旅客 14 天免簽延長一年至 2028 年 1 月 15 日",
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "name": "Inside Asian Gaming",
-     "url": "https://asgam.com/2026/11/24/philippines-extends-14-day-visa-free-entry-program-for-chinese-nationals-by-one-year/",
-     "published": "2026-11-24 04:29"
-    }
-   ],
-   "key": "菲律賓將中國旅客14天免簽延長一年至2028年1月15日|"
-  },
   {
    "cat": "cat3",
    "title": "Casumo 執行長 Francesco Postiglione 年底卸任",
@@ -119,45 +93,6 @@
     }
    ],
    "key": "casumo執行長francescopostiglione年底卸任|"
-  },
-  {
-   "cat": "cat4",
-   "title": "PhilWeb 預期 12 月起認列 JKS Tech 盈餘貢獻",
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "name": "GGRAsia",
-     "url": "https://www.ggrasia.com/philweb-eyes-december-for-start-of-earnings-contribution-from-jks-tech",
-     "published": "2026-11-25 18:02"
-    }
-   ],
-   "key": "philweb預期12月起認列jkstech盈餘貢獻|"
-  },
-  {
-   "cat": "cat5",
-   "title": "密西根 10 月線上體育投注與 iGaming 合計營收年增 10% 至 3.888 億美元",
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "name": "Gaming Intelligence",
-     "url": "https://www.gamingintelligence.com/finance/239065-michigan-sports-betting-and-igaming-revenue-nears-390-million-in-october/",
-     "published": "2026-11-25 21:56"
-    }
-   ],
-   "key": "密西根10月線上體育投注與igaming合計營收年增10至3888億美元|"
-  },
-  {
-   "cat": "cat2",
-   "title": "GGPoker 公布 4,600 萬美元節慶獎勵",
-   "sources": [
-    {
-     "name": "Casino Life Magazine",
-     "url": "https://www.casinolifemagazine.com/news/ggpoker-announces-46-million-festive-giveaway-campaign-100-million-winter-tournament-series",
-     "published": "2026-11-26 22:21"
-    }
-   ],
-   "first_seen": "2026-11-27",
-   "key": "ggpoker公布4600萬美元節慶獎勵|"
   },
   {
    "cat": "cat4",
@@ -184,177 +119,37 @@
    ],
    "first_seen": "2026-11-27",
    "key": "愛沙尼亞擬停止線上博彩減稅2027年7月起維持55|"
+  },
+  {
+   "cat": "cat3",
+   "title": "歐盟 iGaming 週報：奧地利改革推進、Lottomatica 支持 CIRSA、Banijay 收購 JOA",
+   "b": 1,
+   "first_seen": "2026-11-28",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/11/28/218963/eu-igaming-weekly-austria-lottomatica-cirsa-banijay-joa/",
+     "published": "2026-11-28 15:00"
+    }
+   ],
+   "key": "歐盟igaming週報奧地利改革推進lottomatica支持cirsabanijay收購joa|"
+  },
+  {
+   "cat": "cat5",
+   "title": "阿根廷參議院一致通過線上博彩法：禁止廣告與運動贊助",
+   "b": 1,
+   "first_seen": "2026-11-28",
+   "sources": [
+    {
+     "name": "iGaming Brazil",
+     "url": "https://igamingbrazil.com/legislacao/2026/11/27/argentina-aprova-novas-leis-para-o-mercado-de-apostas/",
+     "published": "2026-11-28 03:24"
+    }
+   ],
+   "key": "阿根廷參議院一致通過線上博彩法禁止廣告與運動贊助|"
   }
  ],
  "history": [
-  {
-   "key": "3adventuresofaliceholdwin|hacksawgaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "3 Adventures of Alice Hold & Win",
-   "gp": "Hacksaw Gaming"
-  },
-  {
-   "key": "crazyhunterzombierush|tadagaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "CrazyHunter: Zombie Rush",
-   "gp": "TaDa Gaming"
-  },
-  {
-   "key": "sweetloot|pragmaticplay",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Sweet Loot",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "aztecqueen|igt",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Aztec Queen",
-   "gp": "IGT"
-  },
-  {
-   "key": "hotpotsmasterspicyfeast|realtimegaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Hot Pots Master Spicy Feast",
-   "gp": "Realtime Gaming"
-  },
-  {
-   "key": "nucleartumble|relaxgaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Nuclear Tumble",
-   "gp": "Relax Gaming"
-  },
-  {
-   "key": "goldraiders|petersons",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Gold Raiders",
-   "gp": "Peter & Sons"
-  },
-  {
-   "key": "mlkpumpdelulugaming|delulugaming",
-   "date": "2026-10-29",
-   "cat": "cat2",
-   "title": "MLK PUMP! — DELULU Gaming",
-   "gp": "DELULU Gaming"
-  },
-  {
-   "key": "magicschoolbingomgagames|mgagames",
-   "date": "2026-10-29",
-   "cat": "cat2",
-   "title": "Magic School Bingo — MGA Games",
-   "gp": "MGA Games"
-  },
-  {
-   "key": "spherewheelflows|flows",
-   "date": "2026-10-29",
-   "cat": "cat2",
-   "title": "Sphere Wheel — Flows",
-   "gp": "Flows"
-  },
-  {
-   "key": "pgsoft贊助sigmaworld2026羅馬站|",
-   "date": "2026-10-29",
-   "cat": "cat3",
-   "title": "PG Soft 贊助 SiGMA World 2026 羅馬站",
-   "gp": ""
-  },
-  {
-   "key": "zitrodigital完整遊戲庫上架marathonbet|",
-   "date": "2026-10-29",
-   "cat": "cat3",
-   "title": "Zitro Digital 完整遊戲庫上架 Marathonbet",
-   "gp": ""
-  },
-  {
-   "key": "novomaticsymposiumontheroad慕尼黑|",
-   "date": "2026-10-29",
-   "cat": "cat3",
-   "title": "NOVOMATIC Symposium on the Road 慕尼黑",
-   "gp": ""
-  },
-  {
-   "key": "arenaplus簽下kevinquiambao擔任代言人|",
-   "date": "2026-10-29",
-   "cat": "cat4",
-   "title": "ArenaPlus 簽下 Kevin Quiambao 擔任代言人",
-   "gp": ""
-  },
-  {
-   "key": "bingoplusvipclub運動與生活風格活動|",
-   "date": "2026-10-29",
-   "cat": "cat4",
-   "title": "BingoPlus VIP Club 運動與生活風格活動",
-   "gp": ""
-  },
-  {
-   "key": "pragmaticplaygatesofolympus跨品類ip|",
-   "date": "2026-10-29",
-   "cat": "cat5",
-   "title": "Pragmatic Play：Gates of Olympus 跨品類 IP",
-   "gp": ""
-  },
-  {
-   "key": "英國mgd調升至25|",
-   "date": "2026-10-29",
-   "cat": "cat5",
-   "title": "英國 MGD 調升至 25%",
-   "gp": ""
-  },
-  {
-   "key": "內華達9月博彩贏額年減005|",
-   "date": "2026-10-29",
-   "cat": "cat5",
-   "title": "內華達 9 月博彩贏額年減 0.05%",
-   "gp": ""
-  },
-  {
-   "key": "caesars第三季淨損123億美元|",
-   "date": "2026-10-29",
-   "cat": "cat5",
-   "title": "Caesars 第三季淨損 1.23 億美元",
-   "gp": ""
-  },
-  {
-   "key": "coinvoltagebonusflash3x3|spinomenal",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Coin Voltage - Bonus Flash 3x3",
-   "gp": "Spinomenal"
-  },
-  {
-   "key": "nunchucks|netent",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Nunchucks",
-   "gp": "NetEnt"
-  },
-  {
-   "key": "gearsofeterniamegaways|fourleafgaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Gears of Eternia Megaways",
-   "gp": "Four Leaf Gaming"
-  },
-  {
-   "key": "cheekypirates|mgagames",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Cheeky Pirates",
-   "gp": "MGA Games"
-  },
-  {
-   "key": "holdthephone|backseatgaming",
-   "date": "2026-10-29",
-   "cat": "cat1",
-   "title": "Hold the Phone",
-   "gp": "Backseat Gaming"
-  },
   {
    "key": "supernova|tadagaming",
    "date": "2026-10-30",
@@ -3846,6 +3641,97 @@
    "date": "2026-11-28",
    "cat": "cat5",
    "title": "阿爾伯塔開放 80 天累計 1.221 億加幣 GGR、活躍帳戶 38.9 萬",
+   "gp": ""
+  },
+  {
+   "key": "theboysbankitup|playtech",
+   "date": "2026-11-29",
+   "cat": "cat1",
+   "title": "The Boys: Bank It Up",
+   "gp": "Playtech"
+  },
+  {
+   "key": "legendofzeus|amusnet",
+   "date": "2026-11-29",
+   "cat": "cat1",
+   "title": "Legend of Zeus",
+   "gp": "Amusnet"
+  },
+  {
+   "key": "4spiritspowerpartners|fantasmagames",
+   "date": "2026-11-29",
+   "cat": "cat1",
+   "title": "4 Spirits Power Partners",
+   "gp": "Fantasma Games"
+  },
+  {
+   "key": "miracleofcleopatra|synotgames",
+   "date": "2026-11-29",
+   "cat": "cat1",
+   "title": "Miracle of Cleopatra",
+   "gp": "SYNOT Games"
+  },
+  {
+   "key": "wsopcircuitsanremo主賽報名138人賽事累計4403次報名|",
+   "date": "2026-11-29",
+   "cat": "cat2",
+   "title": "WSOP Circuit Sanremo 主賽報名 138 人，賽事累計 4,403 次報名",
+   "gp": ""
+  },
+  {
+   "key": "ggpoker公布4600萬美元節慶獎勵|",
+   "date": "2026-11-29",
+   "cat": "cat2",
+   "title": "GGPoker 公布 4,600 萬美元節慶獎勵",
+   "gp": ""
+  },
+  {
+   "key": "kalshi感恩節nfl交易量增至264億份合約polymarket國際站下滑39|",
+   "date": "2026-11-29",
+   "cat": "cat3",
+   "title": "Kalshi 感恩節 NFL 交易量增至 2.64 億份合約，Polymarket 國際站下滑 39%",
+   "gp": ""
+  },
+  {
+   "key": "捷克以betfin案起訴15人首例疑似去中心化區塊鏈賭場無照經營|",
+   "date": "2026-11-29",
+   "cat": "cat3",
+   "title": "捷克以 BETFIN 案起訴 15 人：首例疑似去中心化區塊鏈賭場無照經營",
+   "gp": ""
+  },
+  {
+   "key": "casinopluscolorgame彩金突破304億創該遊戲歷史新高|",
+   "date": "2026-11-29",
+   "cat": "cat4",
+   "title": "Casino Plus Color Game 彩金突破 ₱3.04 億，創該遊戲歷史新高",
+   "gp": ""
+  },
+  {
+   "key": "bingoplus舉辦luckyspin中獎者說明會兩位得主親述領獎經過|",
+   "date": "2026-11-29",
+   "cat": "cat4",
+   "title": "BingoPlus 舉辦 Lucky Spin 中獎者說明會，兩位得主親述領獎經過",
+   "gp": ""
+  },
+  {
+   "key": "專家警告營運商共用技術供應商一次入侵可能讓多個品牌同時停擺|",
+   "date": "2026-11-29",
+   "cat": "cat5",
+   "title": "專家警告：營運商共用技術供應商，一次入侵可能讓多個品牌同時停擺",
+   "gp": ""
+  },
+  {
+   "key": "gentingmalaysia第三季營收年增29但稅前利潤下滑69|",
+   "date": "2026-11-29",
+   "cat": "cat5",
+   "title": "Genting Malaysia 第三季營收年增 29%，但稅前利潤下滑 69%",
+   "gp": ""
+  },
+  {
+   "key": "巴西ibge家庭預算調查首度納入投注每戶每月花r1991|",
+   "date": "2026-11-29",
+   "cat": "cat5",
+   "title": "巴西 IBGE 家庭預算調查首度納入投注：每戶每月花 R$19.91",
    "gp": ""
   }
  ],

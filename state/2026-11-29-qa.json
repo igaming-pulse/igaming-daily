@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-29",
+ "md": "state/2026-11-29-igaming-report.md",
+ "html": "reports/2026-11-29.html",
+ "items": 13,
+ "counts": {
+  "cat1": 4,
+  "cat2": 2,
+  "cat3": 2,
+  "cat4": 2,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 28,
+  "ok": 28,
+  "broken": 0,
+  "blocked": 0,
+  "images_dropped": 0,
+  "images": 13
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-精簡1 📦 Miracle of Cleopatra –｜主來源 2026-11-27 是前兩天的當地日期，確認台北時間仍在窗內"
+ ],
+ "fixes": [
+  "cat2-02 GGPoker 公布 4,600 萬美元節慶獎勵｜自動補上配圖（取自 Casino Life Magazine）：https://www.casinolifemagazine.com/sites/default/files/clm_logo.png",
+  "文末｜資料來源數 20 → 16（程式依來源連結去重計算）"
+ ]
+}

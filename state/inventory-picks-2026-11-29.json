@@ -1,0 +1,22 @@
+{"shown":[
+{"cat":"cat1","title":"The Boys: Bank It Up","gp":"Playtech"},
+{"cat":"cat1","title":"Legend of Zeus","gp":"Amusnet"},
+{"cat":"cat1","title":"4 Spirits Power Partners","gp":"Fantasma Games"},
+{"cat":"cat1","title":"Miracle of Cleopatra","gp":"SYNOT Games"},
+{"cat":"cat2","title":"WSOP Circuit Sanremo 主賽報名 138 人，賽事累計 4,403 次報名"},
+{"cat":"cat2","title":"GGPoker 公布 4,600 萬美元節慶獎勵"},
+{"cat":"cat3","title":"Kalshi 感恩節 NFL 交易量增至 2.64 億份合約，Polymarket 國際站下滑 39%"},
+{"cat":"cat3","title":"捷克以 BETFIN 案起訴 15 人：首例疑似去中心化區塊鏈賭場無照經營"},
+{"cat":"cat4","title":"Casino Plus Color Game 彩金突破 ₱3.04 億，創該遊戲歷史新高"},
+{"cat":"cat4","title":"BingoPlus 舉辦 Lucky Spin 中獎者說明會，兩位得主親述領獎經過"},
+{"cat":"cat5","title":"專家警告：營運商共用技術供應商，一次入侵可能讓多個品牌同時停擺"},
+{"cat":"cat5","title":"Genting Malaysia 第三季營收年增 29%，但稅前利潤下滑 69%"},
+{"cat":"cat5","title":"巴西 IBGE 家庭預算調查首度納入投注：每戶每月花 R$19.91"}
+],
+"stock":[
+{"cat":"cat1","title":"ReflAction World","gp":"Trusty Gaming","b":1,"first_seen":"2026-11-28","release_date":"2026-12-07","sources":[{"name":"iGamingToday","url":"https://www.igamingtoday.com/reflaction-world-slot-review/","published":"2026-11-28 20:52"}]},
+{"cat":"cat1","title":"Thunder Barbara","gp":"Thunderspin","b":1,"first_seen":"2026-11-28","release_date":"2026-12-09","sources":[{"name":"iGamingToday","url":"https://www.igamingtoday.com/thunder-barbara-slot-review/","published":"2026-11-28 20:50"}]},
+{"cat":"cat3","title":"歐盟 iGaming 週報：奧地利改革推進、Lottomatica 支持 CIRSA、Banijay 收購 JOA","b":1,"first_seen":"2026-11-28","sources":[{"name":"European Gaming","url":"https://europeangaming.eu/portal/latest-news/2026/11/28/218963/eu-igaming-weekly-austria-lottomatica-cirsa-banijay-joa/","published":"2026-11-28 15:00"}]},
+{"cat":"cat4","title":"PAGCOR 撥款 240 萬美元支持菲律賓空軍三項計畫","b":6,"first_seen":"2026-11-27","sources":[{"name":"Inside Asian Gaming","url":"https://asgam.com/2026/11/26/pagcor-grants-us2-4-million-to-philippine-air-force-in-support-of-three-key-projects/","published":"2026-11-26 03:32"}]},
+{"cat":"cat5","title":"阿根廷參議院一致通過線上博彩法：禁止廣告與運動贊助","b":1,"first_seen":"2026-11-28","sources":[{"name":"iGaming Brazil","url":"https://igamingbrazil.com/legislacao/2026/11/27/argentina-aprova-novas-leis-para-o-mercado-de-apostas/","published":"2026-11-28 03:24"}]}
+]}
