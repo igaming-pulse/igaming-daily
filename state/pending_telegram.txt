@@ -1,38 +1,34 @@
-🎰 iGaming 市場日報 2026-11-29（週日）
-🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-11-30（週一）
+🎰 Slot 2 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Playtech《The Boys: Bank It Up》今日上線：Base Game 倒數計數器逐步解鎖功能
-・Casino Plus Color Game 彩金破 ₱3.04 億創新高；BingoPlus 辦 Lucky Spin 得主說明會
-・專家警告營運商共用技術供應商，一次入侵恐讓多品牌同時停擺
+・Sugar Megarush（Pragmatic Play）正式上線：每軸 4～9 格逐轉變動＋格位倍數至 2,048x
+・PAGCOR：電子遊戲第三季 GGR 年減 22.86%，復甦要到 2027 年
+・Melco 展望轉負面、業界裁員擴大，市場需求與成本雙向承壓
 
 🎰 Slot 新遊戲
-01 [原創] 🆕 The Boys: Bank It Up – Playtech
-02 [原創] 📦 Legend of Zeus – Amusnet
-03 [原創] 📦 4 Spirits Power Partners – Fantasma Games
-・換皮／資料不足：Miracle of Cleopatra（SYNOT Games）
+01 [N+1] 🔁 正式上線 Sugar Megarush – Pragmatic Play
+・換皮／資料不足：📦 ReflAction World（Trusty Gaming）
 
 🕹️ 非 Slot 新內容
-01 WSOP Circuit Sanremo 主賽報名 138 人，賽事累計 4,403 次報名
-02 📦 GGPoker 公布 4,600 萬美元節慶獎勵
+01 WSOP Circuit Sanremo 主賽 899 人報名，創義大利紀錄
 
-🤝 動態：主流 GP／平台
-01 Kalshi 感恩節 NFL 交易量增至 2.64 億份合約
-02 捷克以 BETFIN 案起訴 15 人：首例疑似去中心化區塊鏈賭場
+🤝 主流 GP／平台
+01 Ainsworth 財務長離職，Novomatic 衝突持續
+02 英國賭博委員會評估逾 150 項業界精簡規定提案
 
-🇵🇭 動態：菲律賓 GP／平台
-01 Casino Plus Color Game 彩金突破 ₱3.04 億
-02 🔁 BingoPlus 舉辦 Lucky Spin 中獎者說明會
+🇵🇭 菲律賓
+01 PAGCOR 主席：線上與實體賭場都還弱，要到 2027 才有回升
+02 🔁 Casino Plus 公布 12 月抽獎細則
 
 📊 市場數據 & 趨勢
-01 專家警告：營運商共用技術供應商，一次入侵可能讓多個品牌同時停擺
-02 Genting Malaysia 第三季營收年增 29%，稅前利潤下滑 69%
-03 巴西 IBGE 家庭預算調查首度納入投注：每戶每月 R$19.91
+01 兩份報告對歐盟黑市規模差三倍，差在計算方法
+02 標普把 Melco 展望下調為負面
+03 稅負與 AI 導入讓 iGaming 產業裁員潮擴大
 
 📝 品質備註（本次爬找判斷）
-1. 週日窗內 Slot 新作只有 1 款合格（The Boys），其餘 2 款由庫存補位；BigWinBoard、JILI 官網來源今日抓取失敗，Slot 覆蓋可能偏低。
-2. 剔除 4 款：ReflAction World（12/7 上線）、Thunder Barbara（12/9 上線）進庫存待上線；Thanksgiving Riches 主來源 11/20 超過保鮮期；Octo Fortune 查無可用來源。
-3. 窗內新聞偏少（週末），BingoPlus Lucky Spin 與 11/25、11/28 同一爭議，已標 🔁 並寫出新進展。
+1. 週日窗偏淡：harvest 窗內候選 39 則；BigWinBoard、JILI 官網、GiocoNews 抓取失敗。Slot 只收到 1 款完整卡片，另 SlotsLaunch 11/30 上線的 Book Of Xmas 4、Mistery Chicken、Double Wild Dragon、243 Phoenix Respin Xmas Edition 查無參數與新聞稿，未收。
+2. Casino Plus 12 月抽獎疑似與 11/28 重疊，但這次是新公布的參加條件（現金投注、第三方稽核）與 Evolution 合作，標 🔁 收錄。WSOPC Sanremo 亦與 11/29 同賽事，為新進展（899 人次破紀錄）。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（44 天）、GiocoNews（30 天）、JILI 官網新作（11 天）；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（45 天）、GiocoNews（31 天）、JILI 官網新作（12 天）；請檢查網址或改抓取方式

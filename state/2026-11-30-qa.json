@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-30",
+ "md": "state/2026-11-30-igaming-report.md",
+ "html": "reports/2026-11-30.html",
+ "items": 10,
+ "counts": {
+  "cat1": 2,
+  "cat2": 1,
+  "cat3": 2,
+  "cat4": 2,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 22,
+  "ok": 22,
+  "broken": 0,
+  "blocked": 0,
+  "images_dropped": 0,
+  "images": 10
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-精簡1 📦 ReflAction World – Tru｜主來源 2026-11-28 是前兩天的當地日期，確認台北時間仍在窗內"
+ ],
+ "fixes": [
+  "文末｜資料來源數 20 → 12（程式依來源連結去重計算）"
+ ]
+}

@@ -49,22 +49,6 @@
   },
   {
    "cat": "cat1",
-   "title": "ReflAction World",
-   "gp": "Trusty Gaming",
-   "b": 1,
-   "first_seen": "2026-11-28",
-   "release_date": "2026-12-07",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/reflaction-world-slot-review/",
-     "published": "2026-11-28 20:52"
-    }
-   ],
-   "key": "reflactionworld|trustygaming"
-  },
-  {
-   "cat": "cat1",
    "title": "Thunder Barbara",
    "gp": "Thunderspin",
    "b": 1,
@@ -78,22 +62,41 @@
     }
    ],
    "key": "thunderbarbara|thunderspin"
+  },
+  {
+   "cat": "cat1",
+   "title": "Merlin's Magical Mayhem",
+   "gp": "Stakelogic",
+   "b": 1,
+   "first_seen": "2026-11-30",
+   "release_date": "2026-12-25",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/merlins-magical-mayhem-slot-review/",
+     "published": "2026-11-29 16:46"
+    }
+   ],
+   "key": "merlinsmagicalmayhem|stakelogic"
+  },
+  {
+   "cat": "cat1",
+   "title": "xMess: Hold n' Win",
+   "gp": "Playnetic",
+   "b": 1,
+   "first_seen": "2026-11-30",
+   "release_date": "2026-12-10",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/xmess-hold-n-win-slot-review/",
+     "published": "2026-11-29 16:45"
+    }
+   ],
+   "key": "xmessholdnwin|playnetic"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Casumo 執行長 Francesco Postiglione 年底卸任",
-   "first_seen": "2026-11-26",
-   "sources": [
-    {
-     "name": "SBC News",
-     "url": "https://sbcnews.co.uk/igaming/2026/11/25/casumo-ceo-to-step-down/",
-     "published": "2026-11-26 00:49"
-    }
-   ],
-   "key": "casumo執行長francescopostiglione年底卸任|"
-  },
   {
    "cat": "cat4",
    "title": "PAGCOR 撥款 240 萬美元支持菲律賓空軍三項計畫",
@@ -147,128 +150,22 @@
     }
    ],
    "key": "阿根廷參議院一致通過線上博彩法禁止廣告與運動贊助|"
+  },
+  {
+   "cat": "cat5",
+   "title": "澳門 10 月酒店住房率升至 92.5%",
+   "sources": [
+    {
+     "name": "Inside Asian Gaming",
+     "url": "https://asgam.com/2026/11/29/macau-hotel-occupancy-climbs-to-92-5-in-october/",
+     "published": "2026-11-29 06:44"
+    }
+   ],
+   "first_seen": "2026-11-30",
+   "key": "澳門10月酒店住房率升至925|"
   }
  ],
  "history": [
-  {
-   "key": "supernova|tadagaming",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Supernova",
-   "gp": "TaDa Gaming"
-  },
-  {
-   "key": "gremlins|lightwonder",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Gremlins",
-   "gp": "Light & Wonder"
-  },
-  {
-   "key": "monopolybigboardbucks|aristocrat",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Monopoly Big Board Bucks",
-   "gp": "Aristocrat"
-  },
-  {
-   "key": "kongevenmoremoney|blueprintgaming",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Kong Even More Money",
-   "gp": "Blueprint Gaming"
-  },
-  {
-   "key": "stitchersgetstitches|stakelogic",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Stitchers Get Stitches",
-   "gp": "Stakelogic"
-  },
-  {
-   "key": "greedyforgoldpowerhit10000|boominggames",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Greedy For Gold Power Hit 10,000",
-   "gp": "Booming Games"
-  },
-  {
-   "key": "spellrealm|zitro",
-   "date": "2026-10-30",
-   "cat": "cat1",
-   "title": "Spell Realm",
-   "gp": "Zitro"
-  },
-  {
-   "key": "cashstacktadagaming|",
-   "date": "2026-10-30",
-   "cat": "cat2",
-   "title": "Cash Stack — TaDa Gaming",
-   "gp": ""
-  },
-  {
-   "key": "betsson取得法國線上撲克牌照|",
-   "date": "2026-10-30",
-   "cat": "cat2",
-   "title": "Betsson 取得法國線上撲克牌照",
-   "gp": ""
-  },
-  {
-   "key": "petersons經betvictor在阿爾伯塔上線|",
-   "date": "2026-10-30",
-   "cat": "cat3",
-   "title": "Peter & Sons 經 BetVictor 在阿爾伯塔上線",
-   "gp": ""
-  },
-  {
-   "key": "mgm結束與peopleinc收購談判|",
-   "date": "2026-10-30",
-   "cat": "cat3",
-   "title": "MGM 結束與 People Inc. 收購談判",
-   "gp": ""
-  },
-  {
-   "key": "veikkaus與viaplay推出viabet|",
-   "date": "2026-10-30",
-   "cat": "cat3",
-   "title": "Veikkaus 與 Viaplay 推出 Viabet",
-   "gp": ""
-  },
-  {
-   "key": "pagcor前九個月營收年減2341|",
-   "date": "2026-10-30",
-   "cat": "cat4",
-   "title": "PAGCOR 前九個月營收年減 23.41%",
-   "gp": ""
-  },
-  {
-   "key": "gamezone推廣tongitspluspvp|",
-   "date": "2026-10-30",
-   "cat": "cat4",
-   "title": "GameZone 推廣 Tongits Plus PvP",
-   "gp": ""
-  },
-  {
-   "key": "betaro2026slot研究|",
-   "date": "2026-10-30",
-   "cat": "cat5",
-   "title": "Betaro 2026 Slot 研究",
-   "gp": ""
-  },
-  {
-   "key": "mgmchina第三季創高|",
-   "date": "2026-10-30",
-   "cat": "cat5",
-   "title": "MGM China 第三季創高",
-   "gp": ""
-  },
-  {
-   "key": "荷蘭2025年ggr降至41億歐元|",
-   "date": "2026-10-30",
-   "cat": "cat5",
-   "title": "荷蘭 2025 年 GGR 降至 41 億歐元",
-   "gp": ""
-  },
   {
    "key": "eruptionblazecashingorumble|gamesglobal",
    "date": "2026-10-31",
@@ -3732,6 +3629,76 @@
    "date": "2026-11-29",
    "cat": "cat5",
    "title": "巴西 IBGE 家庭預算調查首度納入投注：每戶每月花 R$19.91",
+   "gp": ""
+  },
+  {
+   "key": "sugarmegarush|pragmaticplay",
+   "date": "2026-11-30",
+   "cat": "cat1",
+   "title": "Sugar Megarush",
+   "gp": "Pragmatic Play"
+  },
+  {
+   "key": "reflactionworld|trustygaming",
+   "date": "2026-11-30",
+   "cat": "cat1",
+   "title": "ReflAction World",
+   "gp": "Trusty Gaming"
+  },
+  {
+   "key": "wsopcircuitsanremo主賽899人報名創義大利紀錄|",
+   "date": "2026-11-30",
+   "cat": "cat2",
+   "title": "WSOP Circuit Sanremo 主賽 899 人報名，創義大利紀錄",
+   "gp": ""
+  },
+  {
+   "key": "ainsworth財務長離職novomatic衝突持續|",
+   "date": "2026-11-30",
+   "cat": "cat3",
+   "title": "Ainsworth 財務長離職，Novomatic 衝突持續",
+   "gp": ""
+  },
+  {
+   "key": "英國賭博委員會評估逾150項業界精簡規定提案|",
+   "date": "2026-11-30",
+   "cat": "cat3",
+   "title": "英國賭博委員會評估逾 150 項業界精簡規定提案",
+   "gp": ""
+  },
+  {
+   "key": "pagcor主席線上與實體賭場都還弱要到2027才有回升|",
+   "date": "2026-11-30",
+   "cat": "cat4",
+   "title": "PAGCOR 主席：線上與實體賭場都還弱，要到 2027 才有回升",
+   "gp": ""
+  },
+  {
+   "key": "casinoplus公布12月抽獎細則現金投注才計入與evolution開發菲律賓專屬真人遊戲|",
+   "date": "2026-11-30",
+   "cat": "cat4",
+   "title": "Casino Plus 公布 12 月抽獎細則：現金投注才計入、與 Evolution 開發菲律賓專屬真人遊戲",
+   "gp": ""
+  },
+  {
+   "key": "兩份報告對歐盟黑市規模差三倍差在計算方法|",
+   "date": "2026-11-30",
+   "cat": "cat5",
+   "title": "兩份報告對歐盟黑市規模差三倍，差在計算方法",
+   "gp": ""
+  },
+  {
+   "key": "標普把melco展望下調為負面股息恢復可能拖到2027年底之後|",
+   "date": "2026-11-30",
+   "cat": "cat5",
+   "title": "標普把 Melco 展望下調為負面，股息恢復可能拖到 2027 年底之後",
+   "gp": ""
+  },
+  {
+   "key": "稅負與ai導入讓igaming產業裁員潮擴大|",
+   "date": "2026-11-30",
+   "cat": "cat5",
+   "title": "稅負與 AI 導入讓 iGaming 產業裁員潮擴大",
    "gp": ""
   }
  ],
