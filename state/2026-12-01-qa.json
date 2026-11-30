@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-01",
+ "md": "state/2026-12-01-igaming-report.md",
+ "html": "reports/2026-12-01.html",
+ "items": 17,
+ "counts": {
+  "cat1": 7,
+  "cat2": 1,
+  "cat3": 4,
+  "cat4": 2,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 42,
+  "ok": 41,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 0,
+  "images": 17
+ },
+ "errors": [],
+ "warnings": [
+  "cat5-02 博彩占澳門經濟比重升至 44.6%，連續第三年上｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/gamings-weight-in-macau-economy-grows-for-third-straight-year-in-2025-hits-44-6pct"
+ ],
+ "fixes": [
+  "文末｜資料來源數 30 → 25（程式依來源連結去重計算）"
+ ]
+}

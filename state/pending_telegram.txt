@@ -1,34 +1,40 @@
-🎰 iGaming 市場日報 2026-11-30（週一）
-🎰 Slot 2 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-01（週二）
+🎰 Slot 7 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Sugar Megarush（Pragmatic Play）正式上線：每軸 4～9 格逐轉變動＋格位倍數至 2,048x
-・PAGCOR：電子遊戲第三季 GGR 年減 22.86%，復甦要到 2027 年
-・Melco 展望轉負面、業界裁員擴大，市場需求與成本雙向承壓
+・Huff N' Puff CollectR 2（ELK）：4 隻豬在盤面移動收集同色寶石，熱門 IP 新作
+・菲律賓：PAGCOR 出售自營賭場的「脫鉤」計畫等待最終批准
+・Stake.us 限縮美國五州，受限州達 27；歐盟預算草案刪除 1% 博彩稅
 
 🎰 Slot 新遊戲
-01 [N+1] 🔁 正式上線 Sugar Megarush – Pragmatic Play
-・換皮／資料不足：📦 ReflAction World（Trusty Gaming）
+01 [原創] Huff N' Puff CollectR 2 – ELK Studios
+02 [原創] 3 Merry Penguins – AvatarUX
+03 [原創] Fortune Climb: Sugar Baby – Fantasma Games
+04 [原創] 🆕 1024 Crystal Fruits – Tom Horn Gaming（12/3 上線）
+・換皮／資料不足：Starlight Princess POP、Elf Frenzy、Book of Merry Respins
 
 🕹️ 非 Slot 新內容
-01 WSOP Circuit Sanremo 主賽 899 人報名，創義大利紀錄
+01 Flight – Logifuture（Crash 邊注）
 
-🤝 主流 GP／平台
-01 Ainsworth 財務長離職，Novomatic 衝突持續
-02 英國賭博委員會評估逾 150 項業界精簡規定提案
+🤝 動態：主流 GP／平台
+01 Stake.us 在美國五州限縮服務，受限州名單擴大到 27 個
+02 🔁 CIRSA 股東通過與 Lottomatica 合併
+03 Hub88 簽下 Juice Play，原 Stake 獨家遊戲開放給聚合平台客戶
+04 Playtech 內容上架南非 World Sports Betting
 
-🇵🇭 菲律賓
-01 PAGCOR 主席：線上與實體賭場都還弱，要到 2027 才有回升
-02 🔁 Casino Plus 公布 12 月抽獎細則
+🇵🇭 動態：菲律賓 GP／平台
+01 PAGCOR 出售自營賭場的「脫鉤」計畫，等待最終批准
+02 PAGCOR 自營的 Casino Filipino Angeles 翻新完成，主管說明脫鉤進度
 
 📊 市場數據 & 趨勢
-01 兩份報告對歐盟黑市規模差三倍，差在計算方法
-02 標普把 Melco 展望下調為負面
-03 稅負與 AI 導入讓 iGaming 產業裁員潮擴大
+01 內華達 10 月賭場營收 13.9 億美元年增 3.5%，拉斯維加斯大道年增 7.3%
+02 博彩占澳門經濟比重升至 44.6%，連續第三年上升
+03 歐盟長期預算草案拿掉 1% 線上博彩稅
 
 📝 品質備註（本次爬找判斷）
-1. 週日窗偏淡：harvest 窗內候選 39 則；BigWinBoard、JILI 官網、GiocoNews 抓取失敗。Slot 只收到 1 款完整卡片，另 SlotsLaunch 11/30 上線的 Book Of Xmas 4、Mistery Chicken、Double Wild Dragon、243 Phoenix Respin Xmas Edition 查無參數與新聞稿，未收。
-2. Casino Plus 12 月抽獎疑似與 11/28 重疊，但這次是新公布的參加條件（現金投注、第三方稽核）與 Evolution 合作，標 🔁 收錄。WSOPC Sanremo 亦與 11/29 同賽事，為新進展（899 人次破紀錄）。
+1. 第一級（N+1）今日 0 款：窗內新作多為聖誕換皮或查無規格；Slot 完整卡片 4 款（皆第二級）、精簡卡片 3 款。Huff N' Puff CollectR 2 與 Starlight Princess POP 無新聞稿，以 SlotsLaunch 上線日當主來源。
+2. 菲律賓區偏薄：平台新聞僅 BingoPlus 中獎驗證（與 11/28 同事件，未收），兩則均為 IAG 訂閱專題導言，細節有限；非 Slot 只收 1 則、EEZE 窗內無消息。
+3. 來源異常：BigWinBoard、JILI、OMNIPLAY 官網、iGamingToday 解析失敗，Slot 候選可能漏收亞洲廠商新作。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（45 天）、GiocoNews（31 天）、JILI 官網新作（12 天）；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（46 天）、GiocoNews（32 天）、JILI 官網新作（13 天）；請檢查網址或改抓取方式
