@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "md": "state/2026-12-02-igaming-report.md",
+ "html": "reports/2026-12-02.html",
+ "items": 20,
+ "counts": {
+  "cat1": 7,
+  "cat2": 3,
+  "cat3": 4,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 47,
+  "ok": 45,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 0,
+  "images": 20
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-精簡2 Golden Winner Grand Chan｜主來源 2026-11-30 是前兩天的當地日期，確認台北時間仍在窗內",
+  "cat3-02 Banijay Gaming 任職三個月的執行長｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/01/219088/banijay-gaming-julien-brun-ceo/",
+  "cat5-03 芬蘭擬自 2027 年 7 月起把線上 Slot｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/01/219103/finland-gambling-decree-slot-stake-cap-tris/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 36 → 27（程式依來源連結去重計算）"
+ ]
+}

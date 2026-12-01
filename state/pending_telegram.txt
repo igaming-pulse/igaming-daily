@@ -1,40 +1,43 @@
-🎰 iGaming 市場日報 2026-12-01（週二）
-🎰 Slot 7 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-02（週三）
+🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Huff N' Puff CollectR 2（ELK）：4 隻豬在盤面移動收集同色寶石，熱門 IP 新作
-・菲律賓：PAGCOR 出售自營賭場的「脫鉤」計畫等待最終批准
-・Stake.us 限縮美國五州，受限州達 27；歐盟預算草案刪除 1% 博彩稅
+・Mahjong Any／FA CHAI：金色符號自帶倍數、贏分變 Wild 並累加倍數
+・Bloomberry 推 Solaire Online，會員權益與馬尼拉度假村互通
+・中國跨境賭博新規 1/1 施行；澳門 11 月 GGR 年減 11%
 
 🎰 Slot 新遊戲
-01 [原創] Huff N' Puff CollectR 2 – ELK Studios
-02 [原創] 3 Merry Penguins – AvatarUX
-03 [原創] Fortune Climb: Sugar Baby – Fantasma Games
-04 [原創] 🆕 1024 Crystal Fruits – Tom Horn Gaming（12/3 上線）
-・換皮／資料不足：Starlight Princess POP、Elf Frenzy、Book of Merry Respins
+01 [N+1] Mahjong Any – FA CHAI Gaming
+02 [N+1] 🔁 正式上線 Royal Lion Delights – PG Soft
+03 [原創] Mighty Hot: Congo – Wazdan
+04 [原創] Dragon of Fortune – Evoplay
+・換皮／資料不足：MONOPOLY Wild Christmas（BTG）、📦 Golden Winner Grand Chance Rising（Inspired）、Roaring Express（AGS）
 
 🕹️ 非 Slot 新內容
-01 Flight – Logifuture（Crash 邊注）
+01 Guess the Number – Pragmatic Play
+02 Wheel of Gods – BGaming
+03 Amusnet 12 月四款 Live 新品
 
 🤝 動態：主流 GP／平台
-01 Stake.us 在美國五州限縮服務，受限州名單擴大到 27 個
-02 🔁 CIRSA 股東通過與 Lottomatica 合併
-03 Hub88 簽下 Juice Play，原 Stake 獨家遊戲開放給聚合平台客戶
-04 Playtech 內容上架南非 World Sports Betting
+01 Gaming Corps 擴大與 bet365 合作至瑞典、荷蘭
+02 Banijay Gaming 執行長三個月即離任，Betclic 負責人兼任
+03 MERKUR 完成收購英國兩間賭場
+04 Aristocrat 永續報告：Flexi Play 逾 16,000 台機台
 
 🇵🇭 動態：菲律賓 GP／平台
-01 PAGCOR 出售自營賭場的「脫鉤」計畫，等待最終批准
-02 PAGCOR 自營的 Casino Filipino Angeles 翻新完成，主管說明脫鉤進度
+01 Bloomberry 推出 Solaire Online
+02 Universal 將 Okada Manila 營運商股權轉至新加坡子公司
+03 新手機疑預載 PT Gaming、GameZone 等賭博 App（未證實）
 
 📊 市場數據 & 趨勢
-01 內華達 10 月賭場營收 13.9 億美元年增 3.5%，拉斯維加斯大道年增 7.3%
-02 博彩占澳門經濟比重升至 44.6%，連續第三年上升
-03 歐盟長期預算草案拿掉 1% 線上博彩稅
+01 澳門 11 月博彩收入年減 11.0%，連六個月下滑
+02 中國國務院跨境賭博新規 2027/1/1 施行
+03 芬蘭擬把線上 Slot 單注上限壓到 20 歐元
 
 📝 品質備註（本次爬找判斷）
-1. 第一級（N+1）今日 0 款：窗內新作多為聖誕換皮或查無規格；Slot 完整卡片 4 款（皆第二級）、精簡卡片 3 款。Huff N' Puff CollectR 2 與 Starlight Princess POP 無新聞稿，以 SlotsLaunch 上線日當主來源。
-2. 菲律賓區偏薄：平台新聞僅 BingoPlus 中獎驗證（與 11/28 同事件，未收），兩則均為 IAG 訂閱專題導言，細節有限；非 Slot 只收 1 則、EEZE 窗內無消息。
-3. 來源異常：BigWinBoard、JILI、OMNIPLAY 官網、iGamingToday 解析失敗，Slot 候選可能漏收亞洲廠商新作。
+1. 窗內候選 633 則、來源失敗 8 個（含 BigWinBoard 新作列表解析失敗），Slot 新作只有 4 款第一、二級完整卡片，其餘降第三級。
+2. Skybound Bail2Win、3 Crown Frogs（TaDa）等 SlotsLaunch 日曆款找不到有日期的主來源，未收；Thunder Barbara 只有 iGamingToday 單一來源，進庫存。
+3. Royal Lion Delights 與 11/25 預告疑似重疊，因 12/1 為正式上線，標 🔁 收錄；EEZE 窗內無消息，未固定收錄。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（46 天）、GiocoNews（32 天）、JILI 官網新作（13 天）；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（47 天）、GiocoNews（33 天）、JILI 官網新作（14 天）；請檢查網址或改抓取方式
