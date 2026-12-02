@@ -1,43 +1,38 @@
-🎰 iGaming 市場日報 2026-12-02（週三）
-🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-03（週四）
+🎰 Slot 3 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Mahjong Any／FA CHAI：金色符號自帶倍數、贏分變 Wild 並累加倍數
-・Bloomberry 推 Solaire Online，會員權益與馬尼拉度假村互通
-・中國跨境賭博新規 1/1 施行；澳門 11 月 GGR 年減 11%
+・Play'n GO Crabby's Gold III：金幣收集加羅盤解鎖 Wild 的寶藏路徑，RTP 96.2%
+・菲律賓：DigiPlus 暫停巴西線上投注、保留牌照，仍積極拓展海外
+・市場：EGR 歐洲與北美 Slot 排行，經典老牌作品仍主導榜單
 
 🎰 Slot 新遊戲
-01 [N+1] Mahjong Any – FA CHAI Gaming
-02 [N+1] 🔁 正式上線 Royal Lion Delights – PG Soft
-03 [原創] Mighty Hot: Congo – Wazdan
-04 [原創] Dragon of Fortune – Evoplay
-・換皮／資料不足：MONOPOLY Wild Christmas（BTG）、📦 Golden Winner Grand Chance Rising（Inspired）、Roaring Express（AGS）
+01 [第二級] Crabby's Gold III – Play'n GO
+02 [第二級] Santa's Gifts Frenzy x2500 – Wazdan
+03 📦 Thunder Barbara – Thunderspin
+・換皮／資料不足：Christmas Riches 2 Power Combo（Games Global）
 
 🕹️ 非 Slot 新內容
-01 Guess the Number – Pragmatic Play
-02 Wheel of Gods – BGaming
-03 Amusnet 12 月四款 Live 新品
+01 Wolf It Up! Christmas Big Wheel & Roulette 54 – Inspired
+02 Evenbeter 擴大 WePlay 合作，簡化撲克上線
+03 EGT Compact 6 Roulette 首登保加利亞
 
 🤝 動態：主流 GP／平台
-01 Gaming Corps 擴大與 bet365 合作至瑞典、荷蘭
-02 Banijay Gaming 執行長三個月即離任，Betclic 負責人兼任
-03 MERKUR 完成收購英國兩間賭場
-04 Aristocrat 永續報告：Flexi Play 逾 16,000 台機台
+01 Nolimit City 推出全新品牌識別
+02 Bally's Intralot 收購 evoke 通過監管審查（生效預計 1 月 1 日）
+03 Coolbet 宣布退出加拿大灰色市場
 
 🇵🇭 動態：菲律賓 GP／平台
-01 Bloomberry 推出 Solaire Online
-02 Universal 將 Okada Manila 營運商股權轉至新加坡子公司
-03 新手機疑預載 PT Gaming、GameZone 等賭博 App（未證實）
+01 DigiPlus 暫停巴西線上投注但保留牌照、仍積極拓展海外
 
 📊 市場數據 & 趨勢
-01 澳門 11 月博彩收入年減 11.0%，連六個月下滑
-02 中國國務院跨境賭博新規 2027/1/1 施行
-03 芬蘭擬把線上 Slot 單注上限壓到 20 歐元
+01 EGR 歐洲 Slot 排行：Pragmatic Play 續居前兩名，Starburst 回到第四
+02 EGR 北美 Slot 排行：IGT 與 Pragmatic Play 把持榜首
 
 📝 品質備註（本次爬找判斷）
-1. 窗內候選 633 則、來源失敗 8 個（含 BigWinBoard 新作列表解析失敗），Slot 新作只有 4 款第一、二級完整卡片，其餘降第三級。
-2. Skybound Bail2Win、3 Crown Frogs（TaDa）等 SlotsLaunch 日曆款找不到有日期的主來源，未收；Thunder Barbara 只有 iGamingToday 單一來源，進庫存。
-3. Royal Lion Delights 與 11/25 預告疑似重疊，因 12/1 為正式上線，標 🔁 收錄；EEZE 窗內無消息，未固定收錄。
+1. Slot 僅 3 款（平日上限 7），窗內可用新作少，多為節慶換皮或近 3 天已出現；BigWinBoard 新作列表本次解析失敗，Slot 候選依賴 EEGaming、Zona de Azar 與 SlotsLaunch。
+2. 菲律賓區只有 1 則，第三層查詢（PlayTime、Casino Plus、BingoPlus 等）本窗無合格新消息；Okada Foundation、Paradise Co 等來源讀取 403 未採用。
+3. 本日 EEZE 固定收錄窗內無消息，未收；Acewin、OMNIPLAY、YellowBat、ATG 本日查無新聞。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（47 天）、GiocoNews（33 天）、JILI 官網新作（14 天）；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（48 天）、GiocoNews（34 天）、JILI 官網新作（15 天）、OMNIPLAY（尊博）官網新作（3 天）；請檢查網址或改抓取方式

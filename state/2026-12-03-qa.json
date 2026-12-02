@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-03",
+ "md": "state/2026-12-03-igaming-report.md",
+ "html": "reports/2026-12-03.html",
+ "items": 13,
+ "counts": {
+  "cat1": 4,
+  "cat2": 3,
+  "cat3": 3,
+  "cat4": 1,
+  "cat5": 2
+ },
+ "links": {
+  "checked": 28,
+  "ok": 28,
+  "broken": 0,
+  "blocked": 0,
+  "images_dropped": 0,
+  "images": 13
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-02 Santa's Gifts Frenzy™ x2｜微創新 33 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）"
+ ],
+ "fixes": [
+  "文末｜資料來源數 12 → 15（程式依來源連結去重計算）"
+ ]
+}

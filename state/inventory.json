@@ -34,37 +34,6 @@
   },
   {
    "cat": "cat1",
-   "title": "Thanksgiving Riches: Hold & Win",
-   "gp": "Onlyplay",
-   "b": 1,
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/11/20/127395-onlyplay-launches-thanksgiving-riches-hold-win-with-five-bonus-levels-and-four-jackpots",
-     "published": "2026-11-25 20:04"
-    }
-   ],
-   "key": "thanksgivingrichesholdwin|onlyplay"
-  },
-  {
-   "cat": "cat1",
-   "title": "Thunder Barbara",
-   "gp": "Thunderspin",
-   "b": 1,
-   "first_seen": "2026-11-28",
-   "release_date": "2026-12-09",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/thunder-barbara-slot-review/",
-     "published": "2026-11-28 20:50"
-    }
-   ],
-   "key": "thunderbarbara|thunderspin"
-  },
-  {
-   "cat": "cat1",
    "title": "Merlin's Magical Mayhem",
    "gp": "Stakelogic",
    "b": 1,
@@ -178,114 +147,69 @@
     }
    ],
    "key": "pontevedra撤銷市內唯一賓果館營業執照|"
+  },
+  {
+   "cat": "cat2",
+   "title": "La Comunidad de Madrid 賓果館降至 37 家",
+   "gp": "Sector del Juego",
+   "b": 0,
+   "first_seen": "2026-12-03",
+   "sources": [
+    {
+     "name": "Sector del Juego",
+     "url": "https://sectordeljuego.com/2026/12/02/la-comunidad-de-madrid-reduce-a-37-sus-salas-de-bingo-el-minimo-historico-desde-la-legalizacion-del-juego/",
+     "published": "2026-12-02 14:58"
+    }
+   ],
+   "key": "lacomunidaddemadrid賓果館降至37家|sectordeljuego"
+  },
+  {
+   "cat": "cat3",
+   "title": "Zitro 進入剛果共和國（Casino Macao）",
+   "gp": "Zitro",
+   "b": 1,
+   "first_seen": "2026-12-03",
+   "sources": [
+    {
+     "name": "Casino International",
+     "url": "https://casinointernational-online.com/zitro-announces-new-market-entry-in-the-republic-of-the-congo/",
+     "published": "2026-12-02 20:49"
+    }
+   ],
+   "key": "zitro進入剛果共和國casinomacao|zitro"
+  },
+  {
+   "cat": "cat4",
+   "title": "Okada Foundation 捐贈太陽能予 24 所學校",
+   "gp": "Okada Foundation",
+   "b": 1,
+   "first_seen": "2026-12-03",
+   "sources": [
+    {
+     "name": "GGRAsia",
+     "url": "https://www.ggrasia.com/okada-foundation-donates-us157k-to-bring-solar-power-to-24-schools-in-the-philippines",
+     "published": "2026-12-02 12:01"
+    }
+   ],
+   "key": "okadafoundation捐贈太陽能予24所學校|okadafoundation"
+  },
+  {
+   "cat": "cat5",
+   "title": "Paradise Co 11 月賭場營收年減 5.7%",
+   "gp": "Paradise Co",
+   "b": 0,
+   "first_seen": "2026-12-03",
+   "sources": [
+    {
+     "name": "Inside Asian Gaming",
+     "url": "https://asgam.com/2026/12/03/vip-slowdown-causes-5-7-year-on-year-drop-in-november-casino-revenue-for-koreas-paradise-co-to-us57-million/",
+     "published": "2026-12-03 03:39"
+    }
+   ],
+   "key": "paradiseco11月賭場營收年減57|paradiseco"
   }
  ],
  "history": [
-  {
-   "key": "killernight|pragmaticplay",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "Killer Night",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "3luckyfirecrackers|spinomenal",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "3 Lucky Firecrackers",
-   "gp": "Spinomenal"
-  },
-  {
-   "key": "khonsumergeup|bgaming",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "Khonsu Merge Up",
-   "gp": "BGaming"
-  },
-  {
-   "key": "40magicjokershotfire|novomatic",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "40 Magic Joker's Hotfire",
-   "gp": "Novomatic"
-  },
-  {
-   "key": "midassquares|paperclipgaming",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "Midas Squares",
-   "gp": "Paperclip Gaming"
-  },
-  {
-   "key": "81fruitawardsxmas|synotgames",
-   "date": "2026-11-02",
-   "cat": "cat1",
-   "title": "81 Fruit Awards Xmas",
-   "gp": "SYNOT Games"
-  },
-  {
-   "key": "luckyladysroulettenovomaticspain|",
-   "date": "2026-11-02",
-   "cat": "cat2",
-   "title": "Lucky Lady's Roulette — Novomatic Spain",
-   "gp": ""
-  },
-  {
-   "key": "aristocrat將megastampede打造成系列平台|",
-   "date": "2026-11-02",
-   "cat": "cat3",
-   "title": "Aristocrat 將 Mega Stampede 打造成系列平台",
-   "gp": ""
-  },
-  {
-   "key": "igt執行長目標重返拉美領先地位|",
-   "date": "2026-11-02",
-   "cat": "cat3",
-   "title": "IGT 執行長：目標重返拉美領先地位",
-   "gp": ""
-  },
-  {
-   "key": "ballys稱star整改穩步推進|",
-   "date": "2026-11-02",
-   "cat": "cat3",
-   "title": "Bally's 稱 Star 整改穩步推進",
-   "gp": ""
-  },
-  {
-   "key": "casinoplus與evolution擬擴大合作|",
-   "date": "2026-11-02",
-   "cat": "cat4",
-   "title": "Casino Plus 與 Evolution 擬擴大合作",
-   "gp": ""
-  },
-  {
-   "key": "onlyfunph第四季招募逾100名實況主|",
-   "date": "2026-11-02",
-   "cat": "cat4",
-   "title": "OnlyFun.PH 第四季招募逾 100 名實況主",
-   "gp": ""
-  },
-  {
-   "key": "時間型保底24小時倒數觸發hotmode|",
-   "date": "2026-11-02",
-   "cat": "cat5",
-   "title": "時間型保底：24 小時倒數觸發 Hot Mode",
-   "gp": ""
-  },
-  {
-   "key": "澳門10月ggr年減10|",
-   "date": "2026-11-02",
-   "cat": "cat5",
-   "title": "澳門 10 月 GGR 年減 10%",
-   "gp": ""
-  },
-  {
-   "key": "義大利2027預算案賭博業三年約259億歐元|",
-   "date": "2026-11-02",
-   "cat": "cat5",
-   "title": "義大利 2027 預算案賭博業三年約 25.9 億歐元",
-   "gp": ""
-  },
   {
    "key": "aztecalegacy|pgsoft",
    "date": "2026-11-03",
@@ -3756,6 +3680,97 @@
    "date": "2026-12-02",
    "cat": "cat5",
    "title": "芬蘭擬自 2027 年 7 月起把線上 Slot 單注上限壓在 20 歐元",
+   "gp": ""
+  },
+  {
+   "key": "crabbysgoldiii|playngo",
+   "date": "2026-12-03",
+   "cat": "cat1",
+   "title": "Crabby's Gold III",
+   "gp": "Play'n GO"
+  },
+  {
+   "key": "santasgiftsfrenzyx2500|wazdan",
+   "date": "2026-12-03",
+   "cat": "cat1",
+   "title": "Santa's Gifts Frenzy x2500",
+   "gp": "Wazdan"
+  },
+  {
+   "key": "thunderbarbara|thunderspin",
+   "date": "2026-12-03",
+   "cat": "cat1",
+   "title": "Thunder Barbara",
+   "gp": "Thunderspin"
+  },
+  {
+   "key": "christmasriches2powercombo|gamesglobal",
+   "date": "2026-12-03",
+   "cat": "cat1",
+   "title": "Christmas Riches 2 Power Combo",
+   "gp": "Games Global"
+  },
+  {
+   "key": "wolfitupchristmasbigwheelroulette54|inspiredentertainment",
+   "date": "2026-12-03",
+   "cat": "cat2",
+   "title": "Wolf It Up! Christmas Big Wheel & Roulette 54",
+   "gp": "Inspired Entertainment"
+  },
+  {
+   "key": "evenbeter擴大weplay合作簡化撲克上線|evenbeter",
+   "date": "2026-12-03",
+   "cat": "cat2",
+   "title": "Evenbeter 擴大 WePlay 合作簡化撲克上線",
+   "gp": "Evenbeter"
+  },
+  {
+   "key": "egtcompact6roulette首登保加利亞|egt",
+   "date": "2026-12-03",
+   "cat": "cat2",
+   "title": "EGT Compact 6 Roulette 首登保加利亞",
+   "gp": "EGT"
+  },
+  {
+   "key": "nolimitcity推出全新品牌識別|",
+   "date": "2026-12-03",
+   "cat": "cat3",
+   "title": "Nolimit City 推出全新品牌識別",
+   "gp": ""
+  },
+  {
+   "key": "ballysintralot收購evoke通過監管審查|",
+   "date": "2026-12-03",
+   "cat": "cat3",
+   "title": "Bally's Intralot 收購 evoke 通過監管審查",
+   "gp": ""
+  },
+  {
+   "key": "coolbet宣布退出加拿大灰色市場|",
+   "date": "2026-12-03",
+   "cat": "cat3",
+   "title": "Coolbet 宣布退出加拿大灰色市場",
+   "gp": ""
+  },
+  {
+   "key": "digiplus暫停巴西線上投注但保留牌照|",
+   "date": "2026-12-03",
+   "cat": "cat4",
+   "title": "DigiPlus 暫停巴西線上投注但保留牌照",
+   "gp": ""
+  },
+  {
+   "key": "egr歐洲slot排行pragmatic續居前兩名|",
+   "date": "2026-12-03",
+   "cat": "cat5",
+   "title": "EGR 歐洲 Slot 排行 Pragmatic 續居前兩名",
+   "gp": ""
+  },
+  {
+   "key": "egr北美slot排行igt與pragmatic把持榜首|",
+   "date": "2026-12-03",
+   "cat": "cat5",
+   "title": "EGR 北美 Slot 排行 IGT 與 Pragmatic 把持榜首",
    "gp": ""
   }
  ],
