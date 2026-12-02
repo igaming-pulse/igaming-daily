@@ -1,0 +1,8 @@
+🚨 iGaming 日報即時警報 2026-12-03 02:33（NAS）
+NAS 的 Claude token 失效，日報沒有執行
+
+請在 Mac 終端機執行 claude setup-token，把印出的 token 那幾行 ⌘C（會折行，不要手動貼），
+再執行 bash ~/igaming-daily/nas/fill_secrets.sh 寫進 NAS；
+最後到 Container Manager → 專案 igaming-daily → 停止 → 操作 → 建立（10:00 前完成會自動補跑）。
+
+詳細紀錄：/data/igaming-daily/state/run.log
