@@ -78,22 +78,24 @@
     }
    ],
    "key": "detroitredwingsfortunes|betmgm"
+  },
+  {
+   "cat": "cat1",
+   "title": "Fish Tales: Jingle Bass",
+   "gp": "Booming Games",
+   "b": 1,
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "name": "Focus Gaming News",
+     "url": "https://focusgn.com/booming-games-fish-tales-jingle-bass",
+     "published": "2026-12-03 19:16"
+    }
+   ],
+   "key": "fishtalesjinglebass|boominggames"
   }
  ],
  "others": [
-  {
-   "cat": "cat5",
-   "title": "澳門 10 月酒店住房率升至 92.5%",
-   "sources": [
-    {
-     "name": "Inside Asian Gaming",
-     "url": "https://asgam.com/2026/11/29/macau-hotel-occupancy-climbs-to-92-5-in-october/",
-     "published": "2026-11-29 06:44"
-    }
-   ],
-   "first_seen": "2026-11-30",
-   "key": "澳門10月酒店住房率升至925|"
-  },
   {
    "cat": "cat3",
    "title": "Zitro Digital 經 PAF 擴大西班牙市場布局",
@@ -207,107 +209,48 @@
     }
    ],
    "key": "paradiseco11月賭場營收年減57|paradiseco"
+  },
+  {
+   "cat": "cat3",
+   "title": "Betfred 擬裁減最多 150 個總部職位",
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/03/219300/betfred-head-office-job-cuts/",
+     "published": "2026-12-03 19:54"
+    }
+   ],
+   "key": "betfred擬裁減最多150個總部職位|"
+  },
+  {
+   "cat": "cat4",
+   "title": "Okada Foundation 捐贈太陽能予 24 所學校",
+   "first_seen": "2026-12-03",
+   "sources": [
+    {
+     "name": "GGRAsia",
+     "url": "https://www.ggrasia.com/okada-foundation-donates-us157k-to-bring-solar-power-to-24-schools-in-the-philippines",
+     "published": "2026-12-03 12:00"
+    }
+   ],
+   "key": "okadafoundation捐贈太陽能予24所學校|"
+  },
+  {
+   "cat": "cat5",
+   "title": "奈及利亞對境外營運商課 4% 稅率",
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "name": "iGaming Expert",
+     "url": "https://igamingexpert.com/features/nigeria-tax-rates-gambling/",
+     "published": "2026-12-03 22:58"
+    }
+   ],
+   "key": "奈及利亞對境外營運商課4稅率|"
   }
  ],
  "history": [
-  {
-   "key": "aztecalegacy|pgsoft",
-   "date": "2026-11-03",
-   "cat": "cat1",
-   "title": "Azteca Legacy",
-   "gp": "PG Soft"
-  },
-  {
-   "key": "sirenofthedeepsuperspinner|readyplaygaming",
-   "date": "2026-11-03",
-   "cat": "cat1",
-   "title": "Siren Of The Deep: Super Spinner",
-   "gp": "Ready Play Gaming"
-  },
-  {
-   "key": "40extracrownmysterypot|amusnet",
-   "date": "2026-11-03",
-   "cat": "cat1",
-   "title": "40 Extra Crown Mystery Pot",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "100glossyhotcoinboost|amusnet",
-   "date": "2026-11-03",
-   "cat": "cat1",
-   "title": "100 Glossy Hot Coin Boost",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "crazymineliveslotvirtualdynamicrouletteamusnet|",
-   "date": "2026-11-03",
-   "cat": "cat2",
-   "title": "Crazy Mine Live Slot／Virtual Dynamic Roulette — Amusnet",
-   "gp": ""
-  },
-  {
-   "key": "imaginelive與gaming1合作進入比利時與荷蘭|",
-   "date": "2026-11-03",
-   "cat": "cat2",
-   "title": "Imagine Live 與 Gaming1 合作進入比利時與荷蘭",
-   "gp": ""
-  },
-  {
-   "key": "eeze老虎機負責人談資料與在地化|",
-   "date": "2026-11-03",
-   "cat": "cat2",
-   "title": "EEZE 老虎機負責人談資料與在地化",
-   "gp": ""
-  },
-  {
-   "key": "hacksawgaming經fanduel進入康乃狄克州|",
-   "date": "2026-11-03",
-   "cat": "cat3",
-   "title": "Hacksaw Gaming 經 FanDuel 進入康乃狄克州",
-   "gp": ""
-  },
-  {
-   "key": "evoplay推出playerspace玩家留存系統|",
-   "date": "2026-11-03",
-   "cat": "cat3",
-   "title": "Evoplay 推出 Player Space 玩家留存系統",
-   "gp": ""
-  },
-  {
-   "key": "tadagaming帶著義大利86款認證遊戲赴sigmaworld羅馬|",
-   "date": "2026-11-03",
-   "cat": "cat3",
-   "title": "TaDa Gaming 帶著義大利 86 款認證遊戲赴 SiGMA World 羅馬",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus與regal合作推出shakerattleroll五款原創遊戲|",
-   "date": "2026-11-03",
-   "cat": "cat4",
-   "title": "BingoPlus 與 Regal 合作推出 Shake, Rattle & Roll 五款原創遊戲",
-   "gp": ""
-  },
-  {
-   "key": "義大利線上賭場10月支出32億歐元年增9|",
-   "date": "2026-11-03",
-   "cat": "cat5",
-   "title": "義大利線上賭場 10 月支出 3.2 億歐元、年增 9%",
-   "gp": ""
-  },
-  {
-   "key": "俄亥俄州9月賭場收入8770萬美元年增126|",
-   "date": "2026-11-03",
-   "cat": "cat5",
-   "title": "俄亥俄州 9 月賭場收入 8,770 萬美元、年增 12.6%",
-   "gp": ""
-  },
-  {
-   "key": "哥倫比亞18月線上體育投注收入年增84|",
-   "date": "2026-11-03",
-   "cat": "cat5",
-   "title": "哥倫比亞 1–8 月線上體育投注收入年增 84%",
-   "gp": ""
-  },
   {
    "key": "36coinsx3000|wazdan",
    "date": "2026-11-04",
@@ -3771,6 +3714,160 @@
    "date": "2026-12-03",
    "cat": "cat5",
    "title": "EGR 北美 Slot 排行 IGT 與 Pragmatic 把持榜首",
+   "gp": ""
+  },
+  {
+   "key": "coinshift|tadagaming",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Coin Shift",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "xmasteddyx1000|playson",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Xmas Teddy x1000",
+   "gp": "Playson"
+  },
+  {
+   "key": "santascookieexpress|kalambagames",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Santa's Cookie Express",
+   "gp": "Kalamba Games"
+  },
+  {
+   "key": "demigodsrising|spinomenal",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Demi Gods Rising",
+   "gp": "Spinomenal"
+  },
+  {
+   "key": "gangsteritosversusbattle|galaxsys",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Gangsteritos: Versus Battle",
+   "gp": "Galaxsys"
+  },
+  {
+   "key": "toronda|swintt",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Toronda",
+   "gp": "Swintt"
+  },
+  {
+   "key": "treasureselfie|elagames",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Treasure Selfie",
+   "gp": "ELA Games"
+  },
+  {
+   "key": "sweetbonanzaxmas2500|pragmaticplay",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Sweet Bonanza Xmas 2500",
+   "gp": "Pragmatic Play"
+  },
+  {
+   "key": "superchargedpigupxmas|kendoo",
+   "date": "2026-12-04",
+   "cat": "cat1",
+   "title": "Supercharged Pig UP: XMAS",
+   "gp": "Kendoo"
+  },
+  {
+   "key": "greedylittlepigstealsxmasincentivestudios|",
+   "date": "2026-12-04",
+   "cat": "cat2",
+   "title": "Greedy Little Pig Steals X-Mas — Incentive Studios",
+   "gp": ""
+  },
+  {
+   "key": "馬德里自治區賓果館降至歷史新低37家|",
+   "date": "2026-12-04",
+   "cat": "cat2",
+   "title": "馬德里自治區賓果館降至歷史新低 37 家",
+   "gp": ""
+  },
+  {
+   "key": "playngo經tipsport進入斯洛伐克|",
+   "date": "2026-12-04",
+   "cat": "cat3",
+   "title": "Play'n GO 經 Tipsport 進入斯洛伐克",
+   "gp": ""
+  },
+  {
+   "key": "紐約博彩委員會通過bet365併購empireresorts|",
+   "date": "2026-12-04",
+   "cat": "cat3",
+   "title": "紐約博彩委員會通過 bet365 併購 Empire Resorts",
+   "gp": ""
+  },
+  {
+   "key": "igt與orenesdistribucin在西班牙推廣tigerdragon|",
+   "date": "2026-12-04",
+   "cat": "cat3",
+   "title": "IGT 與 Orenes Distribución 在西班牙推廣 Tiger & Dragon",
+   "gp": ""
+  },
+  {
+   "key": "petersons與立陶宛topsport簽約|",
+   "date": "2026-12-04",
+   "cat": "cat3",
+   "title": "Peter & Sons 與立陶宛 TOPsport 簽約",
+   "gp": ""
+  },
+  {
+   "key": "傳entain與cvc洽談出售entaincee剩餘股權|",
+   "date": "2026-12-04",
+   "cat": "cat3",
+   "title": "傳 Entain 與 CVC 洽談出售 Entain CEE 剩餘股權",
+   "gp": ""
+  },
+  {
+   "key": "digiplus稱將守住菲律賓龍頭兩年內開發逾100款自有遊戲|",
+   "date": "2026-12-04",
+   "cat": "cat4",
+   "title": "DigiPlus 稱將守住菲律賓龍頭，兩年內開發逾 100 款自有遊戲",
+   "gp": ""
+  },
+  {
+   "key": "casinopluspaskong10000kadapanalo首輪開獎與巡迴|",
+   "date": "2026-12-04",
+   "cat": "cat4",
+   "title": "Casino Plus Paskong ₱10,000 Kada Panalo 首輪開獎與巡迴",
+   "gp": ""
+  },
+  {
+   "key": "pagcor獲gcg評為績效最佳政府企業之一|",
+   "date": "2026-12-04",
+   "cat": "cat4",
+   "title": "PAGCOR 獲 GCG 評為績效最佳政府企業之一",
+   "gp": ""
+  },
+  {
+   "key": "四家供應商同日推聖誕版slot|",
+   "date": "2026-12-04",
+   "cat": "cat5",
+   "title": "四家供應商同日推聖誕版 Slot",
+   "gp": ""
+  },
+  {
+   "key": "英國第二季線上賭場ggy年增19|",
+   "date": "2026-12-04",
+   "cat": "cat5",
+   "title": "英國第二季線上賭場 GGY 年增 19%",
+   "gp": ""
+  },
+  {
+   "key": "義大利11月線上賭場支出年增13|",
+   "date": "2026-12-04",
+   "cat": "cat5",
+   "title": "義大利 11 月線上賭場支出年增 13%",
    "gp": ""
   }
  ],

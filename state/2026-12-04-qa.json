@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-04",
+ "md": "state/2026-12-04-igaming-report.md",
+ "html": "reports/2026-12-04.html",
+ "items": 22,
+ "counts": {
+  "cat1": 9,
+  "cat2": 2,
+  "cat3": 5,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 52,
+  "ok": 46,
+  "broken": 0,
+  "blocked": 4,
+  "images_dropped": 2,
+  "images": 21
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-02 Xmas Teddy x1000 – Plays｜微創新 33 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）",
+  "cat5-01 四家供應商同日推聖誕版 Slot：全是既有系列續｜與 cat1-02 Xmas Teddy x1000 – Plays 用了同一個來源連結",
+  "cat1-02 Xmas Teddy x1000 – Plays｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/03/219287/holiday-slots-sweet-bonanza-fish-tales/",
+  "cat4-02 🔁 Casino Plus「Paskong ₱1｜來源連結無法自動驗證（403，多半是網站擋機器人）：BusinessMirror https://businessmirror.com.ph/2026/12/03/%E2%82%B110k-kada-panalo-ngayong-pasko-with-casino-plus-zeinab-harake-parks-other-stars-bring-dream-teslas-to-town/",
+  "cat4-03 PAGCOR 獲政府公司治理委員會評為績效最佳政｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/pagcor-named-among-top-performing-philippine-government-owned-corporations",
+  "cat5-01 四家供應商同日推聖誕版 Slot：全是既有系列續｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/03/219287/holiday-slots-sweet-bonanza-fish-tales/",
+  "cat4-02 🔁 Casino Plus「Paskong ₱1｜各來源都找不到可用的配圖"
+ ],
+ "fixes": [
+  "cat4-02 🔁 Casino Plus「Paskong ₱1｜配圖打不開（403 text/html），已自動拿掉：https://businessmirror.com.ph/wp-content/uploads/2026/12/CasinoPlus-Paskong-Pinata.webp",
+  "cat4-03 PAGCOR 獲政府公司治理委員會評為績效最佳政｜配圖打不開（403 text/html），已自動拿掉：https://www.ggrasia.com/wp-content/uploads/2026/12/Pagcor-award.jpg",
+  "cat4-03 PAGCOR 獲政府公司治理委員會評為績效最佳政｜自動補上配圖（取自 Inside Asian Gaming）：https://asgam.com/wp-content/uploads/og-cache/151691.jpg",
+  "文末｜資料來源數 28 → 29（程式依來源連結去重計算）"
+ ]
+}
