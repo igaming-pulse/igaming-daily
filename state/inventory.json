@@ -78,78 +78,9 @@
     }
    ],
    "key": "detroitredwingsfortunes|betmgm"
-  },
-  {
-   "cat": "cat1",
-   "title": "Fish Tales: Jingle Bass",
-   "gp": "Booming Games",
-   "b": 1,
-   "first_seen": "2026-12-04",
-   "sources": [
-    {
-     "name": "Focus Gaming News",
-     "url": "https://focusgn.com/booming-games-fish-tales-jingle-bass",
-     "published": "2026-12-03 19:16"
-    }
-   ],
-   "key": "fishtalesjinglebass|boominggames"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Zitro Digital 經 PAF 擴大西班牙市場布局",
-   "b": 1,
-   "first_seen": "2026-12-01",
-   "sources": [
-    {
-     "name": "iGaming Enquirer",
-     "url": "https://igamingenquirer.com/zitro-digital-expands-spanish-market-presence-with-paf-launch/",
-     "published": "2026-11-30 22:18"
-    }
-   ],
-   "key": "zitrodigital經paf擴大西班牙市場布局|"
-  },
-  {
-   "cat": "cat5",
-   "title": "愛沙尼亞擬維持 5.5% 遠端博彩稅率",
-   "b": 1,
-   "first_seen": "2026-12-01",
-   "sources": [
-    {
-     "name": "Gaming Intelligence",
-     "url": "https://www.gamingintelligence.com/finance/239247-estonia-seeks-to-maintain-remote-gambling-tax-rate-at-5-5/",
-     "published": "2026-11-30 17:33"
-    }
-   ],
-   "key": "愛沙尼亞擬維持55遠端博彩稅率|"
-  },
-  {
-   "cat": "cat4",
-   "title": "PAGCOR 查無 Lucky Spin 彩金操縱（Tribune 12/1）",
-   "first_seen": "2026-12-01",
-   "sources": [
-    {
-     "name": "Tribune",
-     "url": "https://tribune.net.ph/2026/12/01/pagcor-finds-no-irregularities-in-lucky-spin-jackpot-claims",
-     "published": "2026-12-01 10:47"
-    }
-   ],
-   "key": "pagcor查無luckyspin彩金操縱tribune121|"
-  },
-  {
-   "cat": "cat2",
-   "title": "Pontevedra 撤銷市內唯一賓果館營業執照",
-   "first_seen": "2026-12-01",
-   "sources": [
-    {
-     "name": "Sector del Juego",
-     "url": "https://sectordeljuego.com/2026/12/01/pontevedra-revoca-la-licencia-de-apertura-del-unico-bingo-de-la-ciudad/",
-     "published": "2026-12-01 15:00"
-    }
-   ],
-   "key": "pontevedra撤銷市內唯一賓果館營業執照|"
-  },
   {
    "cat": "cat2",
    "title": "La Comunidad de Madrid 賓果館降至 37 家",
@@ -248,128 +179,35 @@
     }
    ],
    "key": "奈及利亞對境外營運商課4稅率|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Spain 對 Kalshi 禁令四年並罰 500 萬歐元",
+   "sources": [
+    {
+     "name": "iGaming Business",
+     "url": "https://igamingbusiness.com/legal-compliance/spain-finalises-e5-million-kalshi-fine-and-four-year-gambling-ban/",
+     "published": "2026-12-04 19:43"
+    }
+   ],
+   "first_seen": "2026-12-05",
+   "key": "spain對kalshi禁令四年並罰500萬歐元|"
+  },
+  {
+   "cat": "cat5",
+   "title": "新加坡 Q3 博彩收入年減 17%",
+   "sources": [
+    {
+     "name": "Gaming Intelligence",
+     "url": "https://www.gamingintelligence.com/finance/239431-singapore-gaming-revenue-falls-17-in-q3-2026/",
+     "published": "2026-12-04 17:05"
+    }
+   ],
+   "first_seen": "2026-12-05",
+   "key": "新加坡q3博彩收入年減17|"
   }
  ],
  "history": [
-  {
-   "key": "36coinsx3000|wazdan",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "36 Coins x3000",
-   "gp": "Wazdan"
-  },
-  {
-   "key": "tripletumblintotems|playngo",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "Triple Tumblin' Totems",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "25magicplums|wazdan",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "25 Magic Plums",
-   "gp": "Wazdan"
-  },
-  {
-   "key": "empressofjewels|zitro",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "Empress of Jewels",
-   "gp": "Zitro"
-  },
-  {
-   "key": "jellysevens|ctinteractive",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "Jelly Sevens",
-   "gp": "CT Interactive"
-  },
-  {
-   "key": "3goldenpiggies|gamomat",
-   "date": "2026-11-04",
-   "cat": "cat1",
-   "title": "3 Golden Piggies",
-   "gp": "Gamomat"
-  },
-  {
-   "key": "qtech整合veliplay全系列crash與即時遊戲|",
-   "date": "2026-11-04",
-   "cat": "cat2",
-   "title": "QTech 整合 VeliPlay 全系列 Crash 與即時遊戲",
-   "gp": ""
-  },
-  {
-   "key": "pragmaticplay為rankgroup推出smartstudio客製直播桌|",
-   "date": "2026-11-04",
-   "cat": "cat2",
-   "title": "Pragmatic Play 為 Rank Group 推出 Smart Studio 客製直播桌",
-   "gp": ""
-  },
-  {
-   "key": "iconic21推出freedoublesplitblackjack|",
-   "date": "2026-11-04",
-   "cat": "cat2",
-   "title": "ICONIC21 推出 Free Double & Split Blackjack",
-   "gp": ""
-  },
-  {
-   "key": "playngo推出促銷生態系gomomentum|",
-   "date": "2026-11-04",
-   "cat": "cat3",
-   "title": "Play'n GO 推出促銷生態系 GO Momentum",
-   "gp": ""
-  },
-  {
-   "key": "playson推出blitzmode快速遊玩介面|",
-   "date": "2026-11-04",
-   "cat": "cat3",
-   "title": "Playson 推出 Blitz Mode 快速遊玩介面",
-   "gp": ""
-  },
-  {
-   "key": "ainsworth擴大與布宜諾斯艾利斯賭場的合作新增astarraptor機台|",
-   "date": "2026-11-04",
-   "cat": "cat3",
-   "title": "Ainsworth 擴大與布宜諾斯艾利斯賭場的合作，新增 A-STAR Raptor 機台",
-   "gp": ""
-  },
-  {
-   "key": "digiplus第三季轉虧948億披索但核心ebitda增40|",
-   "date": "2026-11-04",
-   "cat": "cat4",
-   "title": "DigiPlus 第三季轉虧 9.48 億披索，但核心 EBITDA 增 40%",
-   "gp": ""
-  },
-  {
-   "key": "amlc表示將處理偽裝成小商家的非法線上賭場|",
-   "date": "2026-11-04",
-   "cat": "cat4",
-   "title": "AMLC 表示將處理偽裝成小商家的非法線上賭場",
-   "gp": ""
-  },
-  {
-   "key": "hacksawgaming第三季營收年增12至5810萬歐元高層改組|",
-   "date": "2026-11-04",
-   "cat": "cat5",
-   "title": "Hacksaw Gaming 第三季營收年增 12% 至 5,810 萬歐元，高層改組",
-   "gp": ""
-  },
-  {
-   "key": "seaport預估澳門11月ggr年減61連續第六個月下滑|",
-   "date": "2026-11-04",
-   "cat": "cat5",
-   "title": "Seaport 預估澳門 11 月 GGR 年減 6.1%，連續第六個月下滑",
-   "gp": ""
-  },
-  {
-   "key": "哥倫比亞提案對線上賭博儲值課徵19增值稅|",
-   "date": "2026-11-04",
-   "cat": "cat5",
-   "title": "哥倫比亞提案對線上賭博儲值課徵 19% 增值稅",
-   "gp": ""
-  },
   {
    "key": "x500hot|tadagaming",
    "date": "2026-11-05",
@@ -3868,6 +3706,139 @@
    "date": "2026-12-04",
    "cat": "cat5",
    "title": "義大利 11 月線上賭場支出年增 13%",
+   "gp": ""
+  },
+  {
+   "key": "krakenstribute|yggdrasil",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Kraken's Tribute",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "buffaloboom|aristocrat",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Buffalo Boom!",
+   "gp": "Aristocrat"
+  },
+  {
+   "key": "fishtalesjinglebass|boominggames",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Fish Tales: Jingle Bass",
+   "gp": "Booming Games"
+  },
+  {
+   "key": "golddiamond|yggdrasil",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Gold Diamond",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "sweetheist|delulugaming",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Sweet Heist",
+   "gp": "DELULU Gaming"
+  },
+  {
+   "key": "rakinbaconultra|ags",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Rakin' Bacon! Ultra",
+   "gp": "AGS"
+  },
+  {
+   "key": "winstorm10|ctinteractive",
+   "date": "2026-12-05",
+   "cat": "cat1",
+   "title": "Win Storm 10",
+   "gp": "CT Interactive"
+  },
+  {
+   "key": "stake更新hilo新增equal下注|",
+   "date": "2026-12-05",
+   "cat": "cat2",
+   "title": "Stake 更新 Hilo：新增 Equal 下注",
+   "gp": ""
+  },
+  {
+   "key": "amusnet推出russianpoker|",
+   "date": "2026-12-05",
+   "cat": "cat2",
+   "title": "Amusnet 推出 Russian Poker",
+   "gp": ""
+  },
+  {
+   "key": "pokerafterdarkbigsweat現場版|",
+   "date": "2026-12-05",
+   "cat": "cat2",
+   "title": "Poker After Dark Big Sweat 現場版",
+   "gp": ""
+  },
+  {
+   "key": "playtech與rankinteractive續約五年|",
+   "date": "2026-12-05",
+   "cat": "cat3",
+   "title": "Playtech 與 Rank Interactive 續約五年",
+   "gp": ""
+  },
+  {
+   "key": "stake簽下martinkabrhel擔任全球撲克代言人|",
+   "date": "2026-12-05",
+   "cat": "cat3",
+   "title": "Stake 簽下 Martin Kabrhel 擔任全球撲克代言人",
+   "gp": ""
+  },
+  {
+   "key": "tadagaming公布icebarcelona2027規劃|",
+   "date": "2026-12-05",
+   "cat": "cat3",
+   "title": "TaDa Gaming 公布 ICE Barcelona 2027 規劃",
+   "gp": ""
+  },
+  {
+   "key": "zitro進入剛果共和國|",
+   "date": "2026-12-05",
+   "cat": "cat3",
+   "title": "Zitro 進入剛果共和國",
+   "gp": ""
+  },
+  {
+   "key": "bingoplus彩金爭議兩名玩家向nbi申訴|",
+   "date": "2026-12-05",
+   "cat": "cat4",
+   "title": "BingoPlus 彩金爭議：兩名玩家向 NBI 申訴",
+   "gp": ""
+  },
+  {
+   "key": "gamezone與gloc9發表taragmv|",
+   "date": "2026-12-05",
+   "cat": "cat4",
+   "title": "GameZone 與 Gloc-9 發表 Tara G! MV",
+   "gp": ""
+  },
+  {
+   "key": "egr專欄可讀的機制是slot設計的下一個優勢|",
+   "date": "2026-12-05",
+   "cat": "cat5",
+   "title": "EGR 專欄：可讀的機制是 Slot 設計的下一個優勢",
+   "gp": ""
+  },
+  {
+   "key": "agem指數11月上漲4|",
+   "date": "2026-12-05",
+   "cat": "cat5",
+   "title": "AGEM 指數 11 月上漲 4%",
+   "gp": ""
+  },
+  {
+   "key": "哥倫比亞19博彩vat改對ggr課徵|",
+   "date": "2026-12-05",
+   "cat": "cat5",
+   "title": "哥倫比亞 19% 博彩 VAT 改對 GGR 課徵",
    "gp": ""
   }
  ],

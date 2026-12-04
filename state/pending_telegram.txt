@@ -1,46 +1,41 @@
-🎰 iGaming 市場日報 2026-12-04（週五）
-🎰 Slot 9 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 5 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-05（週六）
+🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・TaDa Gaming Coin Shift：3×3 Cash Collect，Collect 僅第三軸收走全盤金幣
-・DigiPlus：兩年內自製逾 100 款遊戲，防守龍頭；PH 前九個月 GGR 年減 16.1%
-・英國線上賭場 GGY 第二季年增 19%；義大利 11 月支出年增 13%
+・Yggdrasil《Kraken's Tribute》：中獎時銷毀同級以下符號、詛咒符號變 Wild
+・BingoPlus 彩金爭議升級：再有兩名玩家向 NBI 申訴，稱被要求簽棄權書
+・EGR 專欄：可讀的機制是下一個 Slot 設計優勢；AGEM 指數 11 月 +4%
 
 🎰 Slot 新遊戲
-01 [N+1] Coin Shift – TaDa Gaming
-02 [N+1] Xmas Teddy x1000 – Playson
-03 [N+1] Santa's Cookie Express – Kalamba Games
-04 [原創] Demi Gods Rising – Spinomenal
-05 [原創] 🆕 新作預告（12/10 上線）Gangsteritos: Versus Battle – Galaxsys
-06 [原創] Toronda – Swintt
-07 [原創] Treasure Selfie – ELA Games
-・換皮／資料不足：Sweet Bonanza Xmas 2500、Supercharged Pig UP: XMAS
+01 [原創] Kraken's Tribute – Yggdrasil
+02 [原創] Buffalo Boom! – Aristocrat
+03 [原創] 📦 Fish Tales: Jingle Bass – Booming Games
+・換皮／資料不足：Gold Diamond、Sweet Heist、Rakin' Bacon! Ultra、Win Storm 10
 
 🕹️ 非 Slot 新內容
-01 Greedy Little Pig Steals X-Mas（Crash）– Incentive Studios
-02 📦（12/2）馬德里自治區賓果館降至歷史新低 37 家
+01 Stake 更新 Hilo：新增 Equal 下注
+02 Amusnet 推出 Russian Poker（Live＋Virtual）
+03 Poker After Dark「Big Sweat」現場版
 
 🤝 動態：主流 GP／平台
-01 Play'n GO 經 Tipsport 進入斯洛伐克
-02 紐約通過 bet365 併購 Empire Resorts
-03 IGT 與 Orenes 在西班牙推廣 Tiger & Dragon
-04 Peter & Sons 與立陶宛 TOPsport 簽約
-05 傳 Entain 與 CVC 洽談出售 Entain CEE 股權
+01 Playtech 與 Rank Interactive 續約五年
+02 Stake 簽下 Martin Kabrhel 擔任全球撲克代言人
+03 TaDa Gaming 公布 ICE Barcelona 2027 規劃
+04 📦 Zitro 進入剛果共和國
 
 🇵🇭 動態：菲律賓 GP／平台
-01 DigiPlus 守住龍頭、兩年內開發逾 100 款自有遊戲
-02 🔁 Casino Plus Paskong ₱10,000 Kada Panalo 首輪開獎與巡迴
-03 PAGCOR 獲 GCG 評為績效最佳政府企業之一
+01 🔁 BingoPlus 彩金爭議：兩名玩家向 NBI 申訴
+02 GameZone 與 Gloc-9 發表「Tara G!」MV
 
 📊 市場數據 & 趨勢
-01 四家供應商同日推聖誕版 Slot
-02 英國第二季線上賭場 GGY 年增 19%
-03 義大利 11 月線上賭場支出年增 13%
+01 EGR 專欄：可讀的機制是 Slot 設計的下一個優勢
+02 AGEM 指數 11 月上漲 4%，Konami 領漲
+03 哥倫比亞 19% 博彩 VAT 改對 GGR 課徵
 
 📝 品質備註（本次爬找判斷）
-1. 窗內候選 542 則（Slot 136），來源失敗 7 個（YellowBat、iGaming Brazil 等）；iGamingToday 列表頁抓取失敗。
-2. Casino Plus 聖誕活動疑似與 11/28、11/30 重疊，僅收首輪開獎／巡迴的新進展（🔁）；EEZE 本窗無消息，未收固定則。
-3. 多數 Slot 的 RTP／波動新聞稿未載，標未公布；Fish Tales: Jingle Bass 因名額滿進庫存。
+1. 亞洲廠商官網（PG Soft、JILI、Yellow Bat、OMNIPLAY）與 BigWinBoard 本次抓取失敗，第一級 N+1 新作為 0 款，本日必看為第二級；週六檢查點改以 SlotsLaunch 比對，Weekend Reels 17 款皆已收過。
+2. 本窗新作多為聖誕換皮，完整卡片僅 3 款（含 1 款庫存補位），4 款放精簡卡片；EEZE 本窗無消息未收。
+3. 菲律賓區窗內僅 5 則候選，BingoPlus 議題與 11/28 疑似重疊，已標 🔁 並只收 NBI 新申訴進展。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（49 天）、GiocoNews（35 天）、JILI 官網新作（16 天）、OMNIPLAY（尊博）官網新作（4 天）、YellowBat（3 天） 等 6 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（50 天）、GiocoNews（36 天）、JILI 官網新作（17 天）、OMNIPLAY（尊博）官網新作（5 天）、YellowBat（4 天） 等 6 個；請檢查網址或改抓取方式
