@@ -1,41 +1,35 @@
-🎰 iGaming 市場日報 2026-12-05（週六）
-🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-06（週日）
+🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Yggdrasil《Kraken's Tribute》：中獎時銷毀同級以下符號、詛咒符號變 Wild
-・BingoPlus 彩金爭議升級：再有兩名玩家向 NBI 申訴，稱被要求簽棄權書
-・EGR 專欄：可讀的機制是下一個 Slot 設計優勢；AGEM 指數 11 月 +4%
+・Slot：今天 3 款皆為換皮／資料不足，沒有第一、二級新作
+・菲律賓：BingoPlus 贊助 12/8 Alex Eala 網球活動；Wing 辦 PopOK 25 萬披索 Slot 賽
+・市場：西班牙最終裁罰 Kalshi 500 萬歐元並禁四年，預測市場被當博彩管
 
 🎰 Slot 新遊戲
-01 [原創] Kraken's Tribute – Yggdrasil
-02 [原創] Buffalo Boom! – Aristocrat
-03 [原創] 📦 Fish Tales: Jingle Bass – Booming Games
-・換皮／資料不足：Gold Diamond、Sweet Heist、Rakin' Bacon! Ultra、Win Storm 10
+・換皮／資料不足：Divine Fortune Gold Christmas、Golden Fruitcoin、📦 Detroit Red Wings Fortunes
 
 🕹️ 非 Slot 新內容
-01 Stake 更新 Hilo：新增 Equal 下注
-02 Amusnet 推出 Russian Poker（Live＋Virtual）
-03 Poker After Dark「Big Sweat」現場版
+01 義大利賓果業者 Coral 向行政司法機構遞交陳情
 
 🤝 動態：主流 GP／平台
-01 Playtech 與 Rank Interactive 續約五年
-02 Stake 簽下 Martin Kabrhel 擔任全球撲克代言人
-03 TaDa Gaming 公布 ICE Barcelona 2027 規劃
-04 📦 Zitro 進入剛果共和國
+01 西班牙最終裁罰 Kalshi 500 萬歐元並禁止四年
+02 Fanatics Markets 的 FanCash 促銷五週後才向 CFTC 申報
+03 Merkur Group 西班牙四家公司整合社會責任政策
 
 🇵🇭 動態：菲律賓 GP／平台
-01 🔁 BingoPlus 彩金爭議：兩名玩家向 NBI 申訴
-02 GameZone 與 Gloc-9 發表「Tara G!」MV
+01 BingoPlus 贊助 12 月 8 日 Alex Eala 網球活動
+02 Wing 推出 25 萬披索 Ber-Months Grand Race（PopOK Gaming）
 
 📊 市場數據 & 趨勢
-01 EGR 專欄：可讀的機制是 Slot 設計的下一個優勢
-02 AGEM 指數 11 月上漲 4%，Konami 領漲
-03 哥倫比亞 19% 博彩 VAT 改對 GGR 課徵
+01 日本 11 月型式試驗：柏青哥適合率 18.2%、柏青嫂 18.4%
+02 MGM China 把 2027 年品牌費上限下調 16.6%
+03 烏克蘭查獲營業額近 9,730 萬歐元的無照線上賭場網絡
 
 📝 品質備註（本次爬找判斷）
-1. 亞洲廠商官網（PG Soft、JILI、Yellow Bat、OMNIPLAY）與 BigWinBoard 本次抓取失敗，第一級 N+1 新作為 0 款，本日必看為第二級；週六檢查點改以 SlotsLaunch 比對，Weekend Reels 17 款皆已收過。
-2. 本窗新作多為聖誕換皮，完整卡片僅 3 款（含 1 款庫存補位），4 款放精簡卡片；EEZE 本窗無消息未收。
-3. 菲律賓區窗內僅 5 則候選，BingoPlus 議題與 11/28 疑似重疊，已標 🔁 並只收 NBI 新申訴進展。
+1. 週日新聞偏淡，共 12 則；亞洲廠商官網（PG Soft、JILI、Yellow Bat、OMNIPLAY）與 BigWinBoard 本次抓取失敗，第一級 N+1 候選受影響，Slot 區無完整卡片、本日必看寫「沒有」。
+2. Le Santa Hold & Win（上線 12/8）因唯一主來源 10/31 超過保鮮期未收；Golden Fruitcoin 的主來源是 12/5 的 European Gaming 週報，遊戲 12/1 已公布，疑似與 12/5 日報的剔除紀錄重疊，因窗內來源合格而收。
+3. Detroit Red Wings Fortunes 為庫存補位，盤面列數、倍率、RTP 來源皆未公布。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（50 天）、GiocoNews（36 天）、JILI 官網新作（17 天）、OMNIPLAY（尊博）官網新作（5 天）、YellowBat（4 天） 等 6 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（51 天）、GiocoNews（37 天）、JILI 官網新作（18 天）、OMNIPLAY（尊博）官網新作（6 天）、YellowBat（5 天） 等 6 個；請檢查網址或改抓取方式
