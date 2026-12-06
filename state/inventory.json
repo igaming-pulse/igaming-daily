@@ -82,66 +82,6 @@
  ],
  "others": [
   {
-   "cat": "cat2",
-   "title": "La Comunidad de Madrid 賓果館降至 37 家",
-   "gp": "Sector del Juego",
-   "b": 0,
-   "first_seen": "2026-12-03",
-   "sources": [
-    {
-     "name": "Sector del Juego",
-     "url": "https://sectordeljuego.com/2026/12/02/la-comunidad-de-madrid-reduce-a-37-sus-salas-de-bingo-el-minimo-historico-desde-la-legalizacion-del-juego/",
-     "published": "2026-12-02 14:58"
-    }
-   ],
-   "key": "lacomunidaddemadrid賓果館降至37家|sectordeljuego"
-  },
-  {
-   "cat": "cat3",
-   "title": "Zitro 進入剛果共和國（Casino Macao）",
-   "gp": "Zitro",
-   "b": 1,
-   "first_seen": "2026-12-03",
-   "sources": [
-    {
-     "name": "Casino International",
-     "url": "https://casinointernational-online.com/zitro-announces-new-market-entry-in-the-republic-of-the-congo/",
-     "published": "2026-12-02 20:49"
-    }
-   ],
-   "key": "zitro進入剛果共和國casinomacao|zitro"
-  },
-  {
-   "cat": "cat4",
-   "title": "Okada Foundation 捐贈太陽能予 24 所學校",
-   "gp": "Okada Foundation",
-   "b": 1,
-   "first_seen": "2026-12-03",
-   "sources": [
-    {
-     "name": "GGRAsia",
-     "url": "https://www.ggrasia.com/okada-foundation-donates-us157k-to-bring-solar-power-to-24-schools-in-the-philippines",
-     "published": "2026-12-02 12:01"
-    }
-   ],
-   "key": "okadafoundation捐贈太陽能予24所學校|okadafoundation"
-  },
-  {
-   "cat": "cat5",
-   "title": "Paradise Co 11 月賭場營收年減 5.7%",
-   "gp": "Paradise Co",
-   "b": 0,
-   "first_seen": "2026-12-03",
-   "sources": [
-    {
-     "name": "Inside Asian Gaming",
-     "url": "https://asgam.com/2026/12/03/vip-slowdown-causes-5-7-year-on-year-drop-in-november-casino-revenue-for-koreas-paradise-co-to-us57-million/",
-     "published": "2026-12-03 03:39"
-    }
-   ],
-   "key": "paradiseco11月賭場營收年減57|paradiseco"
-  },
-  {
    "cat": "cat3",
    "title": "Betfred 擬裁減最多 150 個總部職位",
    "first_seen": "2026-12-04",
@@ -153,19 +93,6 @@
     }
    ],
    "key": "betfred擬裁減最多150個總部職位|"
-  },
-  {
-   "cat": "cat4",
-   "title": "Okada Foundation 捐贈太陽能予 24 所學校",
-   "first_seen": "2026-12-03",
-   "sources": [
-    {
-     "name": "GGRAsia",
-     "url": "https://www.ggrasia.com/okada-foundation-donates-us157k-to-bring-solar-power-to-24-schools-in-the-philippines",
-     "published": "2026-12-03 12:00"
-    }
-   ],
-   "key": "okadafoundation捐贈太陽能予24所學校|"
   },
   {
    "cat": "cat5",
@@ -244,135 +171,22 @@
     }
    ],
    "key": "美國cftc發布事件合約最終規則|"
+  },
+  {
+   "cat": "cat5",
+   "title": "加密貨幣信心下滑威脅加密賭場",
+   "first_seen": "2026-12-07",
+   "sources": [
+    {
+     "name": "Business of iGaming",
+     "url": "https://www.businessofigaming.com/crypto-casino-boom-market-downturn/",
+     "published": "2026-12-07 01:18"
+    }
+   ],
+   "key": "加密貨幣信心下滑威脅加密賭場|"
   }
  ],
  "history": [
-  {
-   "key": "fortunegaruda500jackpot|tadagaming",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Fortune Garuda 500 JACKPOT",
-   "gp": "TaDa Gaming"
-  },
-  {
-   "key": "tripletumblintotems|playngo",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Triple Tumblin' Totems",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "babayagasrising|spinomenal",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Baba Yaga's Rising",
-   "gp": "Spinomenal"
-  },
-  {
-   "key": "multidiamondxxlspins|playson",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Multidiamond XXL: Spins+",
-   "gp": "Playson"
-  },
-  {
-   "key": "infernofortunespowercomboextra|gamesglobal",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Inferno Fortunes Power Combo Extra",
-   "gp": "Games Global"
-  },
-  {
-   "key": "100goldenbass|amusnet",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "100 Golden Bass",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "goldenblades|zitro",
-   "date": "2026-11-06",
-   "cat": "cat1",
-   "title": "Golden Blades",
-   "gp": "Zitro"
-  },
-  {
-   "key": "creedroomz推出可切換波動模式的twomoonsbaccarat|",
-   "date": "2026-11-06",
-   "cat": "cat2",
-   "title": "CreedRoomz 推出可切換波動模式的 Two Moons Baccarat",
-   "gp": ""
-  },
-  {
-   "key": "elcasino新增rouletteolympus四級倍數最高x1000|",
-   "date": "2026-11-06",
-   "cat": "cat2",
-   "title": "ElCasino 新增 Roulette Olympus，四級倍數最高 x1000",
-   "gp": ""
-  },
-  {
-   "key": "pokerstarsonfanduel在亞伯達省啟動線上撲克|",
-   "date": "2026-11-06",
-   "cat": "cat2",
-   "title": "PokerStars on FanDuel 在亞伯達省啟動線上撲克",
-   "gp": ""
-  },
-  {
-   "key": "petersons經betsson進入立陶宛|",
-   "date": "2026-11-06",
-   "cat": "cat3",
-   "title": "Peter & Sons 經 Betsson 進入立陶宛",
-   "gp": ""
-  },
-  {
-   "key": "avatarux與veligames建立全球聚合合作|",
-   "date": "2026-11-06",
-   "cat": "cat3",
-   "title": "AvatarUX 與 VeliGames 建立全球聚合合作",
-   "gp": ""
-  },
-  {
-   "key": "boydgaming與sonesta建立獨家賭場度假村合作|",
-   "date": "2026-11-06",
-   "cat": "cat3",
-   "title": "Boyd Gaming 與 Sonesta 建立獨家賭場度假村合作",
-   "gp": ""
-  },
-  {
-   "key": "arenaplus邀gilas球員kevinquiambao擔任代言人|",
-   "date": "2026-11-06",
-   "cat": "cat4",
-   "title": "ArenaPlus 邀 Gilas 球員 Kevin Quiambao 擔任代言人",
-   "gp": ""
-  },
-  {
-   "key": "coapagcor關聯網站接受境外投注違反境內限制|",
-   "date": "2026-11-06",
-   "cat": "cat4",
-   "title": "CoA：PAGCOR 關聯網站接受境外投注，違反境內限制",
-   "gp": ""
-  },
-  {
-   "key": "agem指數10月創歷史新高konami與aristocrat領漲|",
-   "date": "2026-11-06",
-   "cat": "cat5",
-   "title": "AGEM 指數 10 月創歷史新高，Konami 與 Aristocrat 領漲",
-   "gp": ""
-  },
-  {
-   "key": "lightwonder第三季營收824億美元高階機台裝機量連續25季成長|",
-   "date": "2026-11-06",
-   "cat": "cat5",
-   "title": "Light & Wonder 第三季營收 8.24 億美元，高階機台裝機量連續 25 季成長",
-   "gp": ""
-  },
-  {
-   "key": "tanzanitestake年存款約240億美元加密賭場總存款量年增419|",
-   "date": "2026-11-06",
-   "cat": "cat5",
-   "title": "Tanzanite：Stake 年存款約 240 億美元，加密賭場總存款量年增 41.9%",
-   "gp": ""
-  },
   {
    "key": "wrappinchristmasgold|playngo",
    "date": "2026-11-07",
@@ -3801,6 +3615,69 @@
    "date": "2026-12-06",
    "cat": "cat5",
    "title": "烏克蘭查獲無照線上賭場網絡",
+   "gp": ""
+  },
+  {
+   "key": "bigbassclustercatch|pragmaticplay",
+   "date": "2026-12-07",
+   "cat": "cat1",
+   "title": "Big Bass Cluster Catch",
+   "gp": "Pragmatic Play"
+  },
+  {
+   "key": "3bonsaitrees|spinomenal",
+   "date": "2026-12-07",
+   "cat": "cat1",
+   "title": "3 Bonsai Trees",
+   "gp": "Spinomenal"
+  },
+  {
+   "key": "hoistyerbooty|rogue",
+   "date": "2026-12-07",
+   "cat": "cat1",
+   "title": "Hoist Yer Booty",
+   "gp": "Rogue"
+  },
+  {
+   "key": "kingpotslotspanda|foxium",
+   "date": "2026-12-07",
+   "cat": "cat1",
+   "title": "King Pots Lots Panda",
+   "gp": "Foxium"
+  },
+  {
+   "key": "sjm與stdm續簽三年服務協議|",
+   "date": "2026-12-07",
+   "cat": "cat3",
+   "title": "SJM 與 STDM 續簽三年服務協議",
+   "gp": ""
+  },
+  {
+   "key": "arenaplus2026nba季後賽預測賽得獎|",
+   "date": "2026-12-07",
+   "cat": "cat4",
+   "title": "ArenaPlus 2026 NBA 季後賽預測賽得獎",
+   "gp": ""
+  },
+  {
+   "key": "保加利亞通過博彩廣告限制修法|",
+   "date": "2026-12-07",
+   "cat": "cat5",
+   "title": "保加利亞通過博彩廣告限制修法",
+   "gp": ""
+  },
+  {
+   "key": "德國線上博彩法規評估延到2027年|",
+   "date": "2026-12-07",
+   "cat": "cat5",
+   "title": "德國線上博彩法規評估延到 2027 年",
+   "gp": ""
+  },
+  {
+   "key": "英國gsgb博彩參與率穩定|",
+   "date": "2026-12-07",
+   "cat": "cat5",
+   "title": "英國 GSGB 博彩參與率穩定",
    "gp": ""
   }
  ],

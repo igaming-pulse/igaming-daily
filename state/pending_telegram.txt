@@ -1,35 +1,30 @@
-🎰 iGaming 市場日報 2026-12-06（週日）
-🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-07（週一）
+🎰 Slot 4 ・ 🤝 主流 1 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Slot：今天 3 款皆為換皮／資料不足，沒有第一、二級新作
-・菲律賓：BingoPlus 贊助 12/8 Alex Eala 網球活動；Wing 辦 PopOK 25 萬披索 Slot 賽
-・市場：西班牙最終裁罰 Kalshi 500 萬歐元並禁四年，預測市場被當博彩管
+・Big Bass Cluster Catch／Pragmatic Play：系列首款改 Cluster Pays、無轉輪
+・ArenaPlus NBA 季後賽預測賽近 15 萬人參加，最低薪資工作者贏 312.5 萬披索
+・保加利亞委員會通過限制博彩廣告與紅利宣傳；德國法規評估延到 2027
 
 🎰 Slot 新遊戲
-・換皮／資料不足：Divine Fortune Gold Christmas、Golden Fruitcoin、📦 Detroit Red Wings Fortunes
-
-🕹️ 非 Slot 新內容
-01 義大利賓果業者 Coral 向行政司法機構遞交陳情
+01 [原創] 🆕 Big Bass Cluster Catch – Pragmatic Play
+・換皮／資料不足：3 Bonsai Trees（Spinomenal）、Hoist Yer Booty（Rogue）、King Pots Lots Panda（Foxium）
 
 🤝 動態：主流 GP／平台
-01 西班牙最終裁罰 Kalshi 500 萬歐元並禁止四年
-02 Fanatics Markets 的 FanCash 促銷五週後才向 CFTC 申報
-03 Merkur Group 西班牙四家公司整合社會責任政策
+01 SJM 與 STDM 續簽三年服務協議，酒店住宿費上限 2029 年升至逾 3,000 萬美元
 
 🇵🇭 動態：菲律賓 GP／平台
-01 BingoPlus 贊助 12 月 8 日 Alex Eala 網球活動
-02 Wing 推出 25 萬披索 Ber-Months Grand Race（PopOK Gaming）
+01 📦 ArenaPlus 2026 NBA 季後賽預測賽：前最低薪資工作者贏得 312.5 萬披索
 
 📊 市場數據 & 趨勢
-01 日本 11 月型式試驗：柏青哥適合率 18.2%、柏青嫂 18.4%
-02 MGM China 把 2027 年品牌費上限下調 16.6%
-03 烏克蘭查獲營業額近 9,730 萬歐元的無照線上賭場網絡
+01 保加利亞委員會通過博彩法修正：幾乎全面限制博彩廣告
+02 德國線上博彩法規評估延到 2027 年第一季
+03 英國調查：整體博彩參與率穩定，世界盃期間投注活動上升
 
 📝 品質備註（本次爬找判斷）
-1. 週日新聞偏淡，共 12 則；亞洲廠商官網（PG Soft、JILI、Yellow Bat、OMNIPLAY）與 BigWinBoard 本次抓取失敗，第一級 N+1 候選受影響，Slot 區無完整卡片、本日必看寫「沒有」。
-2. Le Santa Hold & Win（上線 12/8）因唯一主來源 10/31 超過保鮮期未收；Golden Fruitcoin 的主來源是 12/5 的 European Gaming 週報，遊戲 12/1 已公布，疑似與 12/5 日報的剔除紀錄重疊，因窗內來源合格而收。
-3. Detroit Red Wings Fortunes 為庫存補位，盤面列數、倍率、RTP 來源皆未公布。
+1. 本次僅收 9 則（偏少）：窗內候選 37 則多為重複、行銷碼或舊聞；亞洲廠商官網與 BigWinBoard 抓取失敗（8 個來源異常），第一級 Slot 候選無法評估，非 Slot 區今天沒有合格項目。
+2. Big Bass Cluster Catch 上線日各來源不一（SlotsLaunch 12/7、SlotCatalog 搜尋摘要 11/12），無官方新聞稿；其餘三款 Slot 只有 SlotsLaunch 條目，故放精簡卡片。
+3. 疑似重疊：Le Santa Hold & Win（12/8 上線，主來源 10/31）、Monkey King Sea Uprising（單一來源）依庫存規則未收，已留庫存。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（51 天）、GiocoNews（37 天）、JILI 官網新作（18 天）、OMNIPLAY（尊博）官網新作（6 天）、YellowBat（5 天） 等 6 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（52 天）、GiocoNews（38 天）、JILI 官網新作（19 天）、OMNIPLAY（尊博）官網新作（7 天）、YellowBat（6 天） 等 7 個；請檢查網址或改抓取方式

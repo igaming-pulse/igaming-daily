@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-07",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（52 天）、GiocoNews（38 天）、JILI 官網新作（19 天）、OMNIPLAY（尊博）官網新作（7 天）、YellowBat（6 天） 等 7 個；請檢查網址或改抓取方式"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 792,
+   "plan": 1000,
+   "period_end": "2026-12-14",
+   "today_use": 10,
+   "daily_use": 9,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 7,
+   "need_until_reset": 63
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 111,
+   "remaining": 802,
+   "period_end": "2026-12-14",
+   "days_to_reset": 7,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 8,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 114,
+   "failed_today": [
+    "YellowBat",
+    "GiocoNews",
+    "JAMMA",
+    "BigWinBoard 新作列表",
+    "PG Soft 官網新作",
+    "Yellow Bat 官網新作",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作"
+   ],
+   "streak_3d": [
+    "BigWinBoard 新作列表",
+    "GiocoNews",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "YellowBat",
+    "Yellow Bat 官網新作",
+    "PG Soft 官網新作"
+   ]
+  },
+  "candidates": {
+   "today": 37,
+   "median_same_type": 47,
+   "basis_days": 5,
+   "type": "週末窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 3,
+   "fixes": 1
+  }
+ }
+}

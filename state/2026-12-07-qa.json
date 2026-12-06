@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-07",
+ "md": "state/2026-12-07-igaming-report.md",
+ "html": "reports/2026-12-07.html",
+ "items": 9,
+ "counts": {
+  "cat1": 4,
+  "cat3": 1,
+  "cat4": 1,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 21,
+  "ok": 18,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 1,
+  "images": 8
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-01 Big Bass Cluster Catch –｜來源連結無法自動驗證（403，多半是網站擋機器人）：SlotCatalog https://slotcatalog.com/en/slots/big-bass-cluster-catch",
+  "cat4-01 ArenaPlus 2026 NBA 季後賽預測｜來源連結無法自動驗證（403，多半是網站擋機器人）：Malaya https://malaya.com.ph/business/marketing-board/from-minimum-wage-earner-to-millionaire-hoops-fan-cashes-in/",
+  "cat4-01 ArenaPlus 2026 NBA 季後賽預測｜各來源都找不到可用的配圖"
+ ],
+ "fixes": [
+  "cat4-01 ArenaPlus 2026 NBA 季後賽預測｜配圖打不開（403 text/html），已自動拿掉：https://malaya.com.ph/wp-content/uploads/2026/12/image-34-1024x576.png"
+ ]
+}
