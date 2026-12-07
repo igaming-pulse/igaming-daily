@@ -1,30 +1,39 @@
-🎰 iGaming 市場日報 2026-12-07（週一）
-🎰 Slot 4 ・ 🤝 主流 1 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-08（週二）
+🎰 Slot 5 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 5 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Big Bass Cluster Catch／Pragmatic Play：系列首款改 Cluster Pays、無轉輪
-・ArenaPlus NBA 季後賽預測賽近 15 萬人參加，最低薪資工作者贏 312.5 萬披索
-・保加利亞委員會通過限制博彩廣告與紅利宣傳；德國法規評估延到 2027
+・Amusnet《20 Lucky Wilds Hot》：Buy Bonus 可預購 Expanding Wild
+・PAGCOR 統一禁止博彩人士規則，線上平台須 24 小時自動退款
+・澳門訪客破 4,000 萬、博彩收入卻年減 11%
 
 🎰 Slot 新遊戲
-01 [原創] 🆕 Big Bass Cluster Catch – Pragmatic Play
-・換皮／資料不足：3 Bonsai Trees（Spinomenal）、Hoist Yer Booty（Rogue）、King Pots Lots Panda（Foxium）
+01 [原創] 20 Lucky Wilds Hot – Amusnet
+・換皮／資料不足：Le Santa Hold & Win、Joker Spark 7s Xmas、3 Santa's Presents、Slime Kingdom
+
+🕹️ 非 Slot 新內容
+01 Bad Beat Jackpot – Wind Creek Bethlehem
+02 MONOPOLY Blackjack Progressive – Galaxy Gaming
 
 🤝 動態：主流 GP／平台
-01 SJM 與 STDM 續簽三年服務協議，酒店住宿費上限 2029 年升至逾 3,000 萬美元
+01 Stake 簽下 Anthony Joshua 擔任全球大使
+02 TaDa Gaming × 荷蘭 JACKS.NL
+03 TaDa Gaming × 坦尚尼亞 WasafiBet
+04 Amusnet 升級紅利平台
+05 Bragg 自願從 Nasdaq 下市
 
 🇵🇭 動態：菲律賓 GP／平台
-01 📦 ArenaPlus 2026 NBA 季後賽預測賽：前最低薪資工作者贏得 312.5 萬披索
+01 Solaire FUNaloMAX 商場活動與聖誕大獎
+02 Westside Resort 開幕
+03 PAGCOR 整併禁止博彩人士規則
 
 📊 市場數據 & 趨勢
-01 保加利亞委員會通過博彩法修正：幾乎全面限制博彩廣告
-02 德國線上博彩法規評估延到 2027 年第一季
-03 英國調查：整體博彩參與率穩定，世界盃期間投注活動上升
+01 EGR 全球 Slot 排行：Play'n GO 滑落
+02 EGR 拉美排行：Aviator 結束領先
+03 澳門訪客破 4,000 萬
 
 📝 品質備註（本次爬找判斷）
-1. 本次僅收 9 則（偏少）：窗內候選 37 則多為重複、行銷碼或舊聞；亞洲廠商官網與 BigWinBoard 抓取失敗（8 個來源異常），第一級 Slot 候選無法評估，非 Slot 區今天沒有合格項目。
-2. Big Bass Cluster Catch 上線日各來源不一（SlotsLaunch 12/7、SlotCatalog 搜尋摘要 11/12），無官方新聞稿；其餘三款 Slot 只有 SlotsLaunch 條目，故放精簡卡片。
-3. 疑似重疊：Le Santa Hold & Win（12/8 上線，主來源 10/31）、Monkey King Sea Uprising（單一來源）依庫存規則未收，已留庫存。
+1. 第一級 N+1 為 0 款：亞洲廠商官網（JILI、Yellow Bat、OMNIPLAY）與 BigWinBoard 抓取失敗，PG Soft《Slime Kingdom》官網無玩法資料；Slot 只收 5 款（含 4 款精簡卡片）。
+2. 當日無 EEZE 消息，未收；EGR 兩則為付費牆、僅依公開摘要。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（52 天）、GiocoNews（38 天）、JILI 官網新作（19 天）、OMNIPLAY（尊博）官網新作（7 天）、YellowBat（6 天） 等 7 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（53 天）、GiocoNews（39 天）、JILI 官網新作（20 天）、OMNIPLAY（尊博）官網新作（8 天）、YellowBat（7 天） 等 6 個；請檢查網址或改抓取方式

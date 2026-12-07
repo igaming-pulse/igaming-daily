@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-08",
+ "md": "state/2026-12-08-igaming-report.md",
+ "html": "reports/2026-12-08.html",
+ "items": 18,
+ "counts": {
+  "cat1": 5,
+  "cat2": 2,
+  "cat3": 5,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 44,
+  "ok": 42,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 0,
+  "images": 17
+ },
+ "errors": [],
+ "warnings": [
+  "cat3-02 TaDa Gaming 與荷蘭 JACKS.NL｜來源連結無法自動驗證（403，多半是網站擋機器人）：iGaming Brazil https://igamingbrazil.com/online/2026/12/07/tada-amplia-a-acessibilidade-na-holanda-em-parceria-com-jacks-nl/",
+  "cat5-03 澳門 2026 年訪客人次破 4,000 萬、比｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/macau-passes-2025s-record-visitor-arrivals-tally-eyes-all-time-high-of-44mln-for-full-year-2026",
+  "cat1-104 Slime Kingdom – PG Soft｜各來源都找不到可用的配圖"
+ ],
+ "fixes": [
+  "文末｜資料來源數 25 → 27（程式依來源連結去重計算）"
+ ]
+}

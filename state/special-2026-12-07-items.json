@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-07",
+ "available": 3,
+ "chosen": [
+  {
+   "cat": "cat1",
+   "title": "Le Santa Hold & Win",
+   "gp": "Hacksaw Gaming",
+   "b": 3,
+   "first_seen": "2026-11-01",
+   "release_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/le-santa-hold-win-slot-review/",
+     "published": "2026-10-31 21:34"
+    }
+   ],
+   "key": "lesantaholdwin|hacksawgaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "xMess: Hold n' Win",
+   "gp": "Playnetic",
+   "b": 1,
+   "first_seen": "2026-11-30",
+   "release_date": "2026-12-10",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/xmess-hold-n-win-slot-review/",
+     "published": "2026-11-29 16:45"
+    }
+   ],
+   "key": "xmessholdnwin|playnetic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Detroit Red Wings Fortunes",
+   "gp": "BetMGM",
+   "b": 1,
+   "first_seen": "2026-12-01",
+   "sources": [
+    {
+     "name": "G3 Newswire",
+     "url": "https://g3newswire.com/betmgm-celebrates-detroit-red-wings-alumni-with-new-online-casino-game/",
+     "published": "2026-11-30 20:36"
+    }
+   ],
+   "key": "detroitredwingsfortunes|betmgm"
+  }
+ ]
+}

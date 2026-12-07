@@ -18,22 +18,6 @@
   },
   {
    "cat": "cat1",
-   "title": "Le Santa Hold & Win",
-   "gp": "Hacksaw Gaming",
-   "b": 3,
-   "first_seen": "2026-11-01",
-   "release_date": "2026-12-08",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/le-santa-hold-win-slot-review/",
-     "published": "2026-10-31 21:34"
-    }
-   ],
-   "key": "lesantaholdwin|hacksawgaming"
-  },
-  {
-   "cat": "cat1",
    "title": "Merlin's Magical Mayhem",
    "gp": "Stakelogic",
    "b": 1,
@@ -78,35 +62,25 @@
     }
    ],
    "key": "detroitredwingsfortunes|betmgm"
+  },
+  {
+   "cat": "cat1",
+   "title": "Donny Dough OG",
+   "gp": "Hacksaw Gaming",
+   "b": 3,
+   "first_seen": "2026-12-08",
+   "release_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/hacksaw-gaming/donny-dough-og",
+     "published": "2026-12-08 00:00"
+    }
+   ],
+   "key": "donnydoughog|hacksawgaming"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Betfred 擬裁減最多 150 個總部職位",
-   "first_seen": "2026-12-04",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/03/219300/betfred-head-office-job-cuts/",
-     "published": "2026-12-03 19:54"
-    }
-   ],
-   "key": "betfred擬裁減最多150個總部職位|"
-  },
-  {
-   "cat": "cat5",
-   "title": "奈及利亞對境外營運商課 4% 稅率",
-   "first_seen": "2026-12-04",
-   "sources": [
-    {
-     "name": "iGaming Expert",
-     "url": "https://igamingexpert.com/features/nigeria-tax-rates-gambling/",
-     "published": "2026-12-03 22:58"
-    }
-   ],
-   "key": "奈及利亞對境外營運商課4稅率|"
-  },
   {
    "cat": "cat2",
    "title": "Spain 對 Kalshi 禁令四年並罰 500 萬歐元",
@@ -184,107 +158,35 @@
     }
    ],
    "key": "加密貨幣信心下滑威脅加密賭場|"
+  },
+  {
+   "cat": "cat3",
+   "title": "OpenBet 完成收購 OmniLogic，擴大 WLA 客戶",
+   "sources": [
+    {
+     "name": "Focus Gaming News",
+     "url": "https://europeangaming.eu/portal/press-release/2026/12/07/219502/openbet-completes-omnilogic-acquisition/",
+     "published": "2026-12-07 18:55"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "key": "openbet完成收購omnilogic擴大wla客戶|"
+  },
+  {
+   "cat": "cat5",
+   "title": "Macquarie：預測市場 11 月成交量創 308 億美元新高",
+   "sources": [
+    {
+     "name": "EGR Intel",
+     "url": "https://www.egr.global/intel/news/prediction-market-taker-volume-hit-record-30-8bn-in-november-says-macquarie/",
+     "published": "2026-12-07 18:44"
+    }
+   ],
+   "first_seen": "2026-12-08",
+   "key": "macquarie預測市場11月成交量創308億美元新高|"
   }
  ],
  "history": [
-  {
-   "key": "wrappinchristmasgold|playngo",
-   "date": "2026-11-07",
-   "cat": "cat1",
-   "title": "Wrappin' Christmas Gold",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "trailertrash|boominggames",
-   "date": "2026-11-07",
-   "cat": "cat1",
-   "title": "Trailer Trash",
-   "gp": "Booming Games"
-  },
-  {
-   "key": "kitsunesfortuneholdandwin|heavenof7",
-   "date": "2026-11-07",
-   "cat": "cat1",
-   "title": "Kitsune's Fortune: Hold and Win",
-   "gp": "Heaven of 7"
-  },
-  {
-   "key": "evolution將直播遊戲節目icefishing推進美國三州|",
-   "date": "2026-11-07",
-   "cat": "cat2",
-   "title": "Evolution 將直播遊戲節目 Ice Fishing 推進美國三州",
-   "gp": ""
-  },
-  {
-   "key": "eezegames產品負責人談universalblackjack的設計取向|",
-   "date": "2026-11-07",
-   "cat": "cat2",
-   "title": "EEZE Games 產品負責人談 Universal Blackjack 的設計取向",
-   "gp": ""
-  },
-  {
-   "key": "peoplespokertour馬爾他站開放資格賽至11月22日|",
-   "date": "2026-11-07",
-   "cat": "cat2",
-   "title": "People's Poker Tour 馬爾他站開放資格賽至 11 月 22 日",
-   "gp": ""
-  },
-  {
-   "key": "傳playngo為出售做準備aristocratgentinglightwonder被點名為可能買家|",
-   "date": "2026-11-07",
-   "cat": "cat3",
-   "title": "傳 Play'n GO 為出售做準備，Aristocrat、Genting、Light & Wonder 被點名為可能買家",
-   "gp": ""
-  },
-  {
-   "key": "konami以自有品牌續作取代授權ipbullblitzrampagedragonslawsuperfortune|",
-   "date": "2026-11-07",
-   "cat": "cat3",
-   "title": "Konami 以自有品牌續作取代授權 IP：Bull Blitz Rampage、Dragon's Law Super Fortune",
-   "gp": ""
-  },
-  {
-   "key": "scientificgames任命danflynn為執行長|",
-   "date": "2026-11-07",
-   "cat": "cat3",
-   "title": "Scientific Games 任命 Dan Flynn 為執行長",
-   "gp": ""
-  },
-  {
-   "key": "pagcor第三季菲律賓ggr年減1141電子遊戲年減2286|",
-   "date": "2026-11-07",
-   "cat": "cat4",
-   "title": "PAGCOR：第三季菲律賓 GGR 年減 11.41%，電子遊戲年減 22.86%",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus推出bingopluscare24小時真人客服與viber管道|",
-   "date": "2026-11-07",
-   "cat": "cat4",
-   "title": "BingoPlus 推出 BingoPlus Care：24 小時真人客服與 Viber 管道",
-   "gp": ""
-  },
-  {
-   "key": "愛爾蘭esri研究近四成線上體育投注者之後轉向其他博彩|",
-   "date": "2026-11-07",
-   "cat": "cat5",
-   "title": "愛爾蘭 ESRI 研究：近四成線上體育投注者之後轉向其他博彩",
-   "gp": ""
-  },
-  {
-   "key": "draftkings第三季營收年增16因預測市場投資下修全年財測|",
-   "date": "2026-11-07",
-   "cat": "cat5",
-   "title": "DraftKings 第三季營收年增 16%，因預測市場投資下修全年財測",
-   "gp": ""
-  },
-  {
-   "key": "inspiredentertainment第三季營收年減29英國業務同店成長4|",
-   "date": "2026-11-07",
-   "cat": "cat5",
-   "title": "Inspired Entertainment 第三季營收年減 29%，英國業務同店成長 4%",
-   "gp": ""
-  },
   {
    "key": "4fantasticvikingsholdthegold|4theplayer",
    "date": "2026-11-08",
@@ -3678,6 +3580,132 @@
    "date": "2026-12-07",
    "cat": "cat5",
    "title": "英國 GSGB 博彩參與率穩定",
+   "gp": ""
+  },
+  {
+   "key": "20luckywildshot|amusnet",
+   "date": "2026-12-08",
+   "cat": "cat1",
+   "title": "20 Lucky Wilds Hot",
+   "gp": "Amusnet"
+  },
+  {
+   "key": "lesantaholdwin|hacksawgaming",
+   "date": "2026-12-08",
+   "cat": "cat1",
+   "title": "Le Santa Hold & Win",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "jokerspark7sxmas|kalambagames",
+   "date": "2026-12-08",
+   "cat": "cat1",
+   "title": "Joker Spark 7s Xmas",
+   "gp": "Kalamba Games"
+  },
+  {
+   "key": "3santaspresentsholdandwin|heavenof7",
+   "date": "2026-12-08",
+   "cat": "cat1",
+   "title": "3 Santa's Presents: Hold and Win",
+   "gp": "Heaven of 7"
+  },
+  {
+   "key": "slimekingdom|pgsoft",
+   "date": "2026-12-08",
+   "cat": "cat1",
+   "title": "Slime Kingdom",
+   "gp": "PG Soft"
+  },
+  {
+   "key": "windcreekbethlehembadbeatjackpot|",
+   "date": "2026-12-08",
+   "cat": "cat2",
+   "title": "Wind Creek Bethlehem Bad Beat Jackpot",
+   "gp": ""
+  },
+  {
+   "key": "monopolyblackjackprogressivegalaxygaming|",
+   "date": "2026-12-08",
+   "cat": "cat2",
+   "title": "MONOPOLY Blackjack Progressive — Galaxy Gaming",
+   "gp": ""
+  },
+  {
+   "key": "stake簽下anthonyjoshua擔任全球大使|",
+   "date": "2026-12-08",
+   "cat": "cat3",
+   "title": "Stake 簽下 Anthony Joshua 擔任全球大使",
+   "gp": ""
+  },
+  {
+   "key": "tadagaming與荷蘭jacksnl合作|",
+   "date": "2026-12-08",
+   "cat": "cat3",
+   "title": "TaDa Gaming 與荷蘭 JACKS.NL 合作",
+   "gp": ""
+  },
+  {
+   "key": "tadagaming與坦尚尼亞wasafibet合作|",
+   "date": "2026-12-08",
+   "cat": "cat3",
+   "title": "TaDa Gaming 與坦尚尼亞 WasafiBet 合作",
+   "gp": ""
+  },
+  {
+   "key": "amusnet升級紅利平台|",
+   "date": "2026-12-08",
+   "cat": "cat3",
+   "title": "Amusnet 升級紅利平台",
+   "gp": ""
+  },
+  {
+   "key": "bragggaming自願從nasdaq下市|",
+   "date": "2026-12-08",
+   "cat": "cat3",
+   "title": "Bragg Gaming 自願從 Nasdaq 下市",
+   "gp": ""
+  },
+  {
+   "key": "funalomax商場活動與聖誕大獎|",
+   "date": "2026-12-08",
+   "cat": "cat4",
+   "title": "FUNaloMAX 商場活動與聖誕大獎",
+   "gp": ""
+  },
+  {
+   "key": "westsideresort開幕|",
+   "date": "2026-12-08",
+   "cat": "cat4",
+   "title": "Westside Resort 開幕",
+   "gp": ""
+  },
+  {
+   "key": "pagcor統一禁止博彩人士規則與24小時退款|",
+   "date": "2026-12-08",
+   "cat": "cat4",
+   "title": "PAGCOR 統一禁止博彩人士規則與 24 小時退款",
+   "gp": ""
+  },
+  {
+   "key": "egr全球dotcomslot排行playngo11月滑落|",
+   "date": "2026-12-08",
+   "cat": "cat5",
+   "title": "EGR 全球 dotcom Slot 排行 Play'n GO 11 月滑落",
+   "gp": ""
+  },
+  {
+   "key": "egr拉美slot排行aviator結束領先|",
+   "date": "2026-12-08",
+   "cat": "cat5",
+   "title": "EGR 拉美 Slot 排行 Aviator 結束領先",
+   "gp": ""
+  },
+  {
+   "key": "澳門訪客人次破4000萬|",
+   "date": "2026-12-08",
+   "cat": "cat5",
+   "title": "澳門訪客人次破 4,000 萬",
    "gp": ""
   }
  ],
