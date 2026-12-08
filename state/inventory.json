@@ -31,121 +31,9 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
-  },
-  {
-   "cat": "cat1",
-   "title": "xMess: Hold n' Win",
-   "gp": "Playnetic",
-   "b": 1,
-   "first_seen": "2026-11-30",
-   "release_date": "2026-12-10",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/xmess-hold-n-win-slot-review/",
-     "published": "2026-11-29 16:45"
-    }
-   ],
-   "key": "xmessholdnwin|playnetic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Detroit Red Wings Fortunes",
-   "gp": "BetMGM",
-   "b": 1,
-   "first_seen": "2026-12-01",
-   "sources": [
-    {
-     "name": "G3 Newswire",
-     "url": "https://g3newswire.com/betmgm-celebrates-detroit-red-wings-alumni-with-new-online-casino-game/",
-     "published": "2026-11-30 20:36"
-    }
-   ],
-   "key": "detroitredwingsfortunes|betmgm"
-  },
-  {
-   "cat": "cat1",
-   "title": "Donny Dough OG",
-   "gp": "Hacksaw Gaming",
-   "b": 3,
-   "first_seen": "2026-12-08",
-   "release_date": "2026-12-08",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/hacksaw-gaming/donny-dough-og",
-     "published": "2026-12-08 00:00"
-    }
-   ],
-   "key": "donnydoughog|hacksawgaming"
   }
  ],
  "others": [
-  {
-   "cat": "cat2",
-   "title": "Spain 對 Kalshi 禁令四年並罰 500 萬歐元",
-   "sources": [
-    {
-     "name": "iGaming Business",
-     "url": "https://igamingbusiness.com/legal-compliance/spain-finalises-e5-million-kalshi-fine-and-four-year-gambling-ban/",
-     "published": "2026-12-04 19:43"
-    }
-   ],
-   "first_seen": "2026-12-05",
-   "key": "spain對kalshi禁令四年並罰500萬歐元|"
-  },
-  {
-   "cat": "cat5",
-   "title": "新加坡 Q3 博彩收入年減 17%",
-   "sources": [
-    {
-     "name": "Gaming Intelligence",
-     "url": "https://www.gamingintelligence.com/finance/239431-singapore-gaming-revenue-falls-17-in-q3-2026/",
-     "published": "2026-12-04 17:05"
-    }
-   ],
-   "first_seen": "2026-12-05",
-   "key": "新加坡q3博彩收入年減17|"
-  },
-  {
-   "cat": "cat2",
-   "title": "Monkey King Sea Uprising（VPLUS 捕魚射擊）",
-   "first_seen": "2026-12-05",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/monkey-king-sea-uprising-slot-review/",
-     "published": "2026-12-05 20:48"
-    }
-   ],
-   "key": "monkeykingseauprisingvplus捕魚射擊|"
-  },
-  {
-   "cat": "cat4",
-   "title": "ArenaPlus 贊助籃球迷中獎百萬宣傳稿",
-   "first_seen": "2026-12-05",
-   "sources": [
-    {
-     "name": "Malaya",
-     "url": "https://malaya.com.ph/business/marketing-board/from-minimum-wage-earner-to-millionaire-hoops-fan-cashes-in/",
-     "published": "2026-12-05 12:46"
-    }
-   ],
-   "key": "arenaplus贊助籃球迷中獎百萬宣傳稿|"
-  },
-  {
-   "cat": "cat5",
-   "title": "美國 CFTC 發布事件合約最終規則",
-   "first_seen": "2026-12-05",
-   "sources": [
-    {
-     "name": "iGaming Business",
-     "url": "https://igamingbusiness.com/prediction-markets/cftc-final-rules-on-event-contracts-december-2026/",
-     "published": "2026-12-05 07:29"
-    }
-   ],
-   "key": "美國cftc發布事件合約最終規則|"
-  },
   {
    "cat": "cat5",
    "title": "加密貨幣信心下滑威脅加密賭場",
@@ -173,104 +61,33 @@
    "key": "openbet完成收購omnilogic擴大wla客戶|"
   },
   {
-   "cat": "cat5",
-   "title": "Macquarie：預測市場 11 月成交量創 308 億美元新高",
+   "cat": "cat2",
+   "title": "Betfred 在英國推出 ThrillTech 邊注彩金",
+   "first_seen": "2026-12-09",
    "sources": [
     {
-     "name": "EGR Intel",
-     "url": "https://www.egr.global/intel/news/prediction-market-taker-volume-hit-record-30-8bn-in-november-says-macquarie/",
-     "published": "2026-12-07 18:44"
+     "name": "EEGaming",
+     "url": "https://eegaming.org/latest-news/2026/12/08/54097/betfred-launches-thrilltech-side-bet-jackpots-in-uk/",
+     "published": "2026-12-08 17:04"
     }
    ],
-   "first_seen": "2026-12-08",
-   "key": "macquarie預測市場11月成交量創308億美元新高|"
+   "key": "betfred在英國推出thrilltech邊注彩金|"
+  },
+  {
+   "cat": "cat5",
+   "title": "Blask：法國、英國、西班牙 iGaming 需求下滑，德國與波蘭成長",
+   "first_seen": "2026-12-09",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/08/219528/europe-igaming-demand-autumn-2026-blask/",
+     "published": "2026-12-08 14:56"
+    }
+   ],
+   "key": "blask法國英國西班牙igaming需求下滑德國與波蘭成長|"
   }
  ],
  "history": [
-  {
-   "key": "4fantasticvikingsholdthegold|4theplayer",
-   "date": "2026-11-08",
-   "cat": "cat1",
-   "title": "4 Fantastic Vikings Hold The Gold",
-   "gp": "4ThePlayer"
-  },
-  {
-   "key": "grandcityheist|onlyplay",
-   "date": "2026-11-08",
-   "cat": "cat1",
-   "title": "Grand City Heist",
-   "gp": "ONLYPLAY"
-  },
-  {
-   "key": "maxthewinnertriplepot|swintt",
-   "date": "2026-11-08",
-   "cat": "cat1",
-   "title": "Max The Winner Triple Pot",
-   "gp": "Swintt"
-  },
-  {
-   "key": "pokerstarsbiggameontour第三季118開播|",
-   "date": "2026-11-08",
-   "cat": "cat2",
-   "title": "PokerStars Big Game on Tour 第三季 11/8 開播",
-   "gp": ""
-  },
-  {
-   "key": "巴西trf3暫停casadeapostas禁制令聯邦層級已無營運中的合規業者|",
-   "date": "2026-11-08",
-   "cat": "cat3",
-   "title": "巴西 TRF3 暫停 Casa de Apostas 禁制令，聯邦層級已無營運中的合規業者",
-   "gp": ""
-  },
-  {
-   "key": "banijay收購joa獲法國競爭主管機關無條件核准|",
-   "date": "2026-11-08",
-   "cat": "cat3",
-   "title": "Banijay 收購 Joa 獲法國競爭主管機關無條件核准",
-   "gp": ""
-  },
-  {
-   "key": "pragmaticplay獲sigmaitalia2026最佳真人賭場供應商|",
-   "date": "2026-11-08",
-   "cat": "cat3",
-   "title": "Pragmatic Play 獲 SiGMA Italia 2026 最佳真人賭場供應商",
-   "gp": ""
-  },
-  {
-   "key": "lightwonder任命matthieulabbat為sciplay執行長|",
-   "date": "2026-11-08",
-   "cat": "cat3",
-   "title": "Light & Wonder 任命 Matthieu Labbat 為 SciPlay 執行長",
-   "gp": ""
-  },
-  {
-   "key": "betconstructai確認參加111213宿霧spiceinternational2026|",
-   "date": "2026-11-08",
-   "cat": "cat4",
-   "title": "BetConstruct AI 確認參加 11/12–13 宿霧 SPiCE International 2026",
-   "gp": ""
-  },
-  {
-   "key": "supergroup下修2026財測體育賽果拖累約4000萬美元|",
-   "date": "2026-11-08",
-   "cat": "cat5",
-   "title": "Super Group 下修 2026 財測：體育賽果拖累約 4,000 萬美元",
-   "gp": ""
-  },
-  {
-   "key": "penn第三季營收增7至184億美元互動業務增17|",
-   "date": "2026-11-08",
-   "cat": "cat5",
-   "title": "PENN 第三季營收增 7% 至 18.4 億美元，互動業務增 17%",
-   "gp": ""
-  },
-  {
-   "key": "ogq哥倫比亞2026q3線上老虎機數量luckia居冠|",
-   "date": "2026-11-08",
-   "cat": "cat5",
-   "title": "OGQ：哥倫比亞 2026 Q3 線上老虎機數量 Luckia 居冠",
-   "gp": ""
-  },
   {
    "key": "chronossandsofeternity|pragmaticplay",
    "date": "2026-11-09",
@@ -3706,6 +3523,111 @@
    "date": "2026-12-08",
    "cat": "cat5",
    "title": "澳門訪客人次破 4,000 萬",
+   "gp": ""
+  },
+  {
+   "key": "fruitburst|tadagaming",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "Fruit Burst",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "stairwaytosevensstackcollect|greentube",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "Stairway to Sevens Stack & Collect",
+   "gp": "Greentube"
+  },
+  {
+   "key": "snowflakefortune|fantasmagames",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "Snowflake Fortune",
+   "gp": "Fantasma Games"
+  },
+  {
+   "key": "newyearrushexpress|gamesglobal",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "New Year Rush Express",
+   "gp": "Games Global"
+  },
+  {
+   "key": "donnydoughog|hacksawgaming",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "Donny Dough OG",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "xmessholdnwin|playnetic",
+   "date": "2026-12-09",
+   "cat": "cat1",
+   "title": "xMess: Hold n' Win",
+   "gp": "Playnetic"
+  },
+  {
+   "key": "mysterychickensmartsoftgaming|",
+   "date": "2026-12-09",
+   "cat": "cat2",
+   "title": "Mystery Chicken — SmartSoft Gaming",
+   "gp": ""
+  },
+  {
+   "key": "australianpokertour一月賽事crownmelbourne|",
+   "date": "2026-12-09",
+   "cat": "cat2",
+   "title": "Australian Poker Tour 一月賽事 Crown Melbourne",
+   "gp": ""
+  },
+  {
+   "key": "aristocratmonopolybigboardbucks登上msc郵輪|",
+   "date": "2026-12-09",
+   "cat": "cat3",
+   "title": "Aristocrat MONOPOLY Big Board Bucks 登上 MSC 郵輪",
+   "gp": ""
+  },
+  {
+   "key": "pragmaticplay透過torrero擴大秘魯betmaster合作|",
+   "date": "2026-12-09",
+   "cat": "cat3",
+   "title": "Pragmatic Play 透過 Torrero 擴大秘魯 Betmaster 合作",
+   "gp": ""
+  },
+  {
+   "key": "entain批評stake簽下anthonyjoshua|",
+   "date": "2026-12-09",
+   "cat": "cat3",
+   "title": "Entain 批評 Stake 簽下 Anthony Joshua",
+   "gp": ""
+  },
+  {
+   "key": "iag馬尼拉manilaafterdark贊助lwaristocrat|",
+   "date": "2026-12-09",
+   "cat": "cat4",
+   "title": "IAG 馬尼拉 Manila After Dark 贊助 L&W、Aristocrat",
+   "gp": ""
+  },
+  {
+   "key": "bgaming2026年度回顧ggr增47|",
+   "date": "2026-12-09",
+   "cat": "cat5",
+   "title": "BGaming 2026 年度回顧 GGR 增 47%",
+   "gp": ""
+  },
+  {
+   "key": "aga調查博彩占美國可支配支出67|",
+   "date": "2026-12-09",
+   "cat": "cat5",
+   "title": "AGA 調查博彩占美國可支配支出 6.7%",
+   "gp": ""
+  },
+  {
+   "key": "macquarie預測市場11月成交量創308億美元新高|",
+   "date": "2026-12-09",
+   "cat": "cat5",
+   "title": "Macquarie：預測市場 11 月成交量創 308 億美元新高",
    "gp": ""
   }
  ],
