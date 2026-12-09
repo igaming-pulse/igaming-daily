@@ -1,37 +1,43 @@
-🎰 iGaming 市場日報 2026-12-09（週三）
-🎰 Slot 6 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-10（週四）
+🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Fruit Burst／TaDa Gaming：Coin 入寶箱後 Base Game 再撒 1～14 枚 Coin
-・菲律賓：IAG 馬尼拉業界活動，L&W、Aristocrat 擔任贊助
-・市場：BGaming 2026 年 GGR 增 47%、新作 90 款
+・MAHJONG 5 PHOENIXES（5G Games）：Mahjong Ways 系，基礎遊戲隨機 Phoenix 事件補金框
+・PAGCOR 公布陸上賭場五級牌照，最高級至少 10 億美元投資
+・Blask：加密賭場 487.9 億美元存款，過半來自不到 5,000 個錢包
 
 🎰 Slot 新遊戲
-01 [N+1] Fruit Burst – TaDa Gaming
-02 [原創] Stairway to Sevens Stack & Collect – Greentube
-・換皮／資料不足：Snowflake Fortune、New Year Rush Express、Donny Dough OG、🆕 xMess: Hold n' Win（12/10 上線）
+01 [N+1] MAHJONG 5 PHOENIXES – 5G Games
+02 [原創] Belly Smackdown Golden Gains – Play'n GO
+03 [原創] Red Hot Chili Clovers – Hacksaw Gaming
+04 [原創] Game of Thrones The Houses of Power – Blueprint Gaming
+・換皮／資料不足：Chicken Arena、Gift of the Gods、Aventura en el Tiempo
 
 🕹️ 非 Slot 新內容
-01 Mystery Chicken – SmartSoft Gaming
-02 Australian Poker Tour 一月賽事 – Crown Melbourne
+01 Game Night – Evolution
+02 Ruleta Dinámica 500x – Amusnet
+03 BC Game Lounge 結合直播與 Live 賭桌
 
-🤝 主流 GP／平台
-01 Aristocrat MONOPOLY Big Board Bucks 登上 MSC 郵輪 12 艘船
-02 Pragmatic Play 透過 Torrero 擴大秘魯 Betmaster 合作
-03 🔁 Entain 批評 Stake 簽下 Anthony Joshua
+🤝 動態：主流 GP／平台
+01 Konami Solstice 27 登上多螢幕直立機台排名第一
+02 IGT 與 Everi 和亞利桑那 BlueWater 簽多年期合約
+03 Wazdan 經 FanDuel 進入加拿大 Alberta
+04 Peter & Sons 經 FunkySpins 擴大瑞典佈局
 
-🇵🇭 菲律賓 GP／平台
-01 IAG 馬尼拉 Manila After Dark：L&W、Aristocrat 等擔任贊助
+🇵🇭 動態：菲律賓 GP／平台
+01 PAGCOR 公布陸上賭場五級牌照架構
+02 Villar 集團 Atlas Casino 以 Casino Filipino 品牌開幕
+03 🔁 BingoPlus Alex Eala Live 現場吸引逾 3.1 萬人
 
 📊 市場數據 & 趨勢
-01 BGaming 公布 2026 年度回顧：GGR 增 47%、新作 90 款
-02 AGA 調查：博彩占美國可比可支配支出 6.7%
-03 📦 Macquarie：預測市場 11 月成交量創 308 億美元新高
+01 Games Global：成熟系列與可擴張機制比新點子更重要
+02 Blask：加密賭場存款過半來自不到 5,000 個錢包
+03 伊利諾州 11 月賭場收入年增 13%
 
 📝 品質備註（本次爬找判斷）
-1. 收錄 15 則；菲律賓區窗內只有 1 則可用（品牌 Google News 候選皆為無關或窗外），EEZE 今日無窗內消息，未收。
-2. Slot 完整卡片僅 2 款：SlotsLaunch 的 Cherry Bombs Deluxe、Tesoro d'Oro Triple Boost、Lucky Twins Rush Link&Merge、Genie Triple Wish! 查不到遊戲頁或新聞稿，未收；Donny Dough OG 上線日 SlotsLaunch 12/8 與 iGamingToday 12/16 不一。
-3. 亞洲廠商官網（YellowBat、JILI、OMNIPLAY）與 BigWinBoard 來源抓取失敗；Entain 批評 Stake 疑與 12/8 重疊，已標 🔁 並寫新進展。
+1. 部分 Slot 無新聞稿（Red Hot Chili Clovers、GoT The Houses of Power），主來源為 SlotsLaunch 上線日曆；BigWinBoard、JILI、OMNIPLAY、Yellow Bat 官網今日抓取失敗。
+2. DigiPlus「2027 年 100 款新遊戲」疑似與 12/4 已收事件重疊且各媒體數字不一，未收；Alex Eala 活動因實際落地標 🔁。
+3. 今日窗內無 EEZE 消息，未收；菲律賓區 3 則、PlayTime／ArenaPlus 在地新聞較少。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（54 天）、GiocoNews（40 天）、JILI 官網新作（21 天）、OMNIPLAY（尊博）官網新作（9 天）、YellowBat（8 天） 等 7 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（55 天）、GiocoNews（41 天）、JILI 官網新作（22 天）、OMNIPLAY（尊博）官網新作（10 天）、YellowBat（9 天） 等 7 個；請檢查網址或改抓取方式

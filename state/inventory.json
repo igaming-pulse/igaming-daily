@@ -31,6 +31,21 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Sugar Mania 8000 2",
+   "gp": "Microgaming",
+   "b": 1,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/microgaming/sugar-mania-8000-2",
+     "published": "2026-12-09"
+    }
+   ],
+   "key": "sugarmania80002|microgaming"
   }
  ],
  "others": [
@@ -85,107 +100,65 @@
     }
    ],
    "key": "blask法國英國西班牙igaming需求下滑德國與波蘭成長|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Jackpot.com 推出 Jackpot Arena 開包玩法",
+   "first_seen": "2026-12-10",
+   "b": 1,
+   "sources": [
+    {
+     "name": "EGR Intel",
+     "url": "https://www.egr.global/intel/news/jackpot-com-moves-into-pack-ripping-with-jackpot-arena/",
+     "published": "2026-12-10 00:53"
+    }
+   ],
+   "key": "jackpotcom推出jackpotarena開包玩法|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Booming Games 經 Lottoland 擴大全球通路",
+   "first_seen": "2026-12-10",
+   "b": 1,
+   "sources": [
+    {
+     "name": "EEGaming",
+     "url": "https://eegaming.org/latest-news/2026/12/09/54116/booming-games-takes-slot-portfolio-to-lottoland-markets/",
+     "published": "2026-12-09 15:35"
+    }
+   ],
+   "key": "boominggames經lottoland擴大全球通路|"
+  },
+  {
+   "cat": "cat4",
+   "title": "Alvin Teo 加入 NUSTAR 擔任賭場行銷資深副總",
+   "first_seen": "2026-12-10",
+   "b": 1,
+   "sources": [
+    {
+     "name": "GGRAsia",
+     "url": "https://www.ggrasia.com/alvin-teo-joins-nustar-as-senior-vice-president-of-casino-marketing",
+     "published": "2026-12-09 12:00"
+    }
+   ],
+   "key": "alvinteo加入nustar擔任賭場行銷資深副總|"
+  },
+  {
+   "cat": "cat5",
+   "title": "義大利 11 月線上賭場支出年增 12.6%",
+   "first_seen": "2026-12-10",
+   "b": 1,
+   "sources": [
+    {
+     "name": "AGIMEG",
+     "url": "https://www.agimeg.it/casino-online-a-novembre-spesa-a-126-un-terzo-del-mercato-in-mano-a-lottomatica-sul-podio-anche-sisal-ed-eurobet-i-dati-di-tutti-gli-operatori/",
+     "published": "2026-12-09 20:47"
+    }
+   ],
+   "key": "義大利11月線上賭場支出年增126|"
   }
  ],
  "history": [
-  {
-   "key": "chronossandsofeternity|pragmaticplay",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "Chronos - Sands of Eternity",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "krakenslayer|paperclipgaming",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "Kraken Slayer",
-   "gp": "Paperclip Gaming"
-  },
-  {
-   "key": "theblizzardlineholdhit3x3|spinomenal",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "The Blizzard Line - Hold & Hit 3X3",
-   "gp": "Spinomenal"
-  },
-  {
-   "key": "jokermask|bgaming",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "Joker Mask",
-   "gp": "BGaming"
-  },
-  {
-   "key": "bigbasschristmasblast1000|pragmaticplay",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "Big Bass Christmas Blast 1000",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "4powerdiamondsholdandwin|enjoygaming",
-   "date": "2026-11-09",
-   "cat": "cat1",
-   "title": "4 Power Diamonds: Hold and Win",
-   "gp": "ENJOY Gaming"
-  },
-  {
-   "key": "melco賽普勒斯度假村創單季ebitda新高澳門疲弱拖累集團獲利|",
-   "date": "2026-11-09",
-   "cat": "cat3",
-   "title": "Melco 賽普勒斯度假村創單季 EBITDA 新高，澳門疲弱拖累集團獲利",
-   "gp": ""
-  },
-  {
-   "key": "allwyn重整領導層以加速數位成長|",
-   "date": "2026-11-09",
-   "cat": "cat3",
-   "title": "Allwyn 重整領導層以加速數位成長",
-   "gp": ""
-  },
-  {
-   "key": "gamezone與gloc9合作opm單曲taraggloc9|",
-   "date": "2026-11-09",
-   "cat": "cat4",
-   "title": "GameZone 與 Gloc-9 合作 OPM 單曲 Tara G Gloc 9",
-   "gp": ""
-  },
-  {
-   "key": "spiceinternationaleventusawards2026公布宿霧決賽名單|",
-   "date": "2026-11-09",
-   "cat": "cat4",
-   "title": "SPiCE International Eventus Awards 2026 公布宿霧決賽名單",
-   "gp": ""
-  },
-  {
-   "key": "供應商圓桌社交互動與沉浸感須內建於玩法crash疲勞看法分歧|",
-   "date": "2026-11-09",
-   "cat": "cat5",
-   "title": "供應商圓桌：社交互動與沉浸感須內建於玩法，Crash 疲勞看法分歧",
-   "gp": ""
-  },
-  {
-   "key": "segasammy上半年獲利年增299博彩部門持平|",
-   "date": "2026-11-09",
-   "cat": "cat5",
-   "title": "Sega Sammy 上半年獲利年增 299%，博彩部門持平",
-   "gp": ""
-  },
-  {
-   "key": "澳門第三季非博彩消費年增133當日往返客暴增736|",
-   "date": "2026-11-09",
-   "cat": "cat5",
-   "title": "澳門第三季非博彩消費年增 13.3%，當日往返客暴增 73.6%",
-   "gp": ""
-  },
-  {
-   "key": "pollardbanknote第三季營收增2ebitda降12|",
-   "date": "2026-11-09",
-   "cat": "cat5",
-   "title": "Pollard Banknote 第三季營收增 2%，EBITDA 降 12%",
-   "gp": ""
-  },
   {
    "key": "buriedbynight|hacksawgaming",
    "date": "2026-11-10",
@@ -3628,6 +3601,146 @@
    "date": "2026-12-09",
    "cat": "cat5",
    "title": "Macquarie：預測市場 11 月成交量創 308 億美元新高",
+   "gp": ""
+  },
+  {
+   "key": "mahjong5phoenixes|5ggames",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "MAHJONG 5 PHOENIXES",
+   "gp": "5G Games"
+  },
+  {
+   "key": "bellysmackdowngoldengains|playngo",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Belly Smackdown Golden Gains",
+   "gp": "Play'n GO"
+  },
+  {
+   "key": "redhotchiliclovers|hacksawgaming",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Red Hot Chili Clovers",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "gameofthronesthehousesofpower|blueprintgaming",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Game of Thrones The Houses of Power",
+   "gp": "Blueprint Gaming"
+  },
+  {
+   "key": "chickenarena|thunderkick",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Chicken Arena",
+   "gp": "Thunderkick"
+  },
+  {
+   "key": "giftofthegods|yggdrasil",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Gift of the Gods",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "aventuraeneltiempo|mgagames",
+   "date": "2026-12-10",
+   "cat": "cat1",
+   "title": "Aventura en el Tiempo",
+   "gp": "MGA Games"
+  },
+  {
+   "key": "gamenightevolution|",
+   "date": "2026-12-10",
+   "cat": "cat2",
+   "title": "Game Night — Evolution",
+   "gp": ""
+  },
+  {
+   "key": "ruletadinmica500xamusnet|",
+   "date": "2026-12-10",
+   "cat": "cat2",
+   "title": "Ruleta Dinámica 500x — Amusnet",
+   "gp": ""
+  },
+  {
+   "key": "bcgamelounge結合直播與live賭桌|",
+   "date": "2026-12-10",
+   "cat": "cat2",
+   "title": "BC Game Lounge 結合直播與 Live 賭桌",
+   "gp": ""
+  },
+  {
+   "key": "konamisolstice27登上多螢幕直立機台排名第一|",
+   "date": "2026-12-10",
+   "cat": "cat3",
+   "title": "Konami Solstice 27 登上多螢幕直立機台排名第一",
+   "gp": ""
+  },
+  {
+   "key": "igt與everi和bluewater簽多年期合約|",
+   "date": "2026-12-10",
+   "cat": "cat3",
+   "title": "IGT 與 Everi 和 BlueWater 簽多年期合約",
+   "gp": ""
+  },
+  {
+   "key": "wazdan經fanduel進入alberta|",
+   "date": "2026-12-10",
+   "cat": "cat3",
+   "title": "Wazdan 經 FanDuel 進入 Alberta",
+   "gp": ""
+  },
+  {
+   "key": "petersons經funkyspins擴大瑞典佈局|",
+   "date": "2026-12-10",
+   "cat": "cat3",
+   "title": "Peter & Sons 經 FunkySpins 擴大瑞典佈局",
+   "gp": ""
+  },
+  {
+   "key": "pagcor公布陸上賭場五級牌照架構|",
+   "date": "2026-12-10",
+   "cat": "cat4",
+   "title": "PAGCOR 公布陸上賭場五級牌照架構",
+   "gp": ""
+  },
+  {
+   "key": "villar集團atlascasino開幕|",
+   "date": "2026-12-10",
+   "cat": "cat4",
+   "title": "Villar 集團 Atlas Casino 開幕",
+   "gp": ""
+  },
+  {
+   "key": "bingoplusalexealalive現場吸引逾31萬人|",
+   "date": "2026-12-10",
+   "cat": "cat4",
+   "title": "BingoPlus Alex Eala Live 現場吸引逾 3.1 萬人",
+   "gp": ""
+  },
+  {
+   "key": "gamesglobal成熟系列與可擴張機制|",
+   "date": "2026-12-10",
+   "cat": "cat5",
+   "title": "Games Global 成熟系列與可擴張機制",
+   "gp": ""
+  },
+  {
+   "key": "blask加密賭場存款集中度|",
+   "date": "2026-12-10",
+   "cat": "cat5",
+   "title": "Blask 加密賭場存款集中度",
+   "gp": ""
+  },
+  {
+   "key": "伊利諾州11月賭場收入年增13|",
+   "date": "2026-12-10",
+   "cat": "cat5",
+   "title": "伊利諾州 11 月賭場收入年增 13%",
    "gp": ""
   }
  ],
