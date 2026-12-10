@@ -1,43 +1,46 @@
-🎰 iGaming 市場日報 2026-12-10（週四）
-🎰 Slot 7 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-11（週五）
+🎰 Slot 11 ・ 🕹️ 非 Slot 4 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・MAHJONG 5 PHOENIXES（5G Games）：Mahjong Ways 系，基礎遊戲隨機 Phoenix 事件補金框
-・PAGCOR 公布陸上賭場五級牌照，最高級至少 10 億美元投資
-・Blask：加密賭場 487.9 億美元存款，過半來自不到 5,000 個錢包
+・Clover Cascades／Yggdrasil：Wild 帶命數跨消除保留，每次消除轉獎勵輪
+・Blask：菲律賓 9–11 月 iGaming 需求年增 84.3%，但 PAGCOR 九個月收入年減 23%
+・Evenbeter：營運商轉向專屬遊戲與獨家內容，供應商議價要納入獨家授權
 
 🎰 Slot 新遊戲
-01 [N+1] MAHJONG 5 PHOENIXES – 5G Games
-02 [原創] Belly Smackdown Golden Gains – Play'n GO
-03 [原創] Red Hot Chili Clovers – Hacksaw Gaming
-04 [原創] Game of Thrones The Houses of Power – Blueprint Gaming
-・換皮／資料不足：Chicken Arena、Gift of the Gods、Aventura en el Tiempo
+01 [N+1] Clover Cascades – Yggdrasil
+02 [N+1] Kong Crush x2500 – Playson
+03 [原創] Royal Link – TaDa Gaming
+04 [原創] Mars Vegas – Million Games
+05 [原創] Atlantis Throne: Hold and Win – Elysium Studios
+06 [原創] Mega Choco Blocko – AvatarUX
+・換皮／資料不足：3 Pots of the King、Royal Nutcracker、Golden Till X-mas、Express Fortune Surge、Mega Eagle 2 Ultra Link&Win
 
 🕹️ 非 Slot 新內容
-01 Game Night – Evolution
-02 Ruleta Dinámica 500x – Amusnet
-03 BC Game Lounge 結合直播與 Live 賭桌
+01 Eeze × Yggdrasil Studio in a Box 首款上線
+02 Prize Pursuit – BetGames
+03 Blast the Mines – Belatra Games
+04 Paddy Power Bingo、Sky Bingo 遷移到 tombola 平台
 
 🤝 動態：主流 GP／平台
-01 Konami Solstice 27 登上多螢幕直立機台排名第一
-02 IGT 與 Everi 和亞利桑那 BlueWater 簽多年期合約
-03 Wazdan 經 FanDuel 進入加拿大 Alberta
-04 Peter & Sons 經 FunkySpins 擴大瑞典佈局
+01 Stake 停止美國 sweepstakes 站新註冊
+02 Entain 澳洲洗錢防制缺失被罰 1.85 億澳元
+03 奧地利通過線上賭博開放改革
 
 🇵🇭 動態：菲律賓 GP／平台
-01 PAGCOR 公布陸上賭場五級牌照架構
-02 Villar 集團 Atlas Casino 以 Casino Filipino 品牌開幕
-03 🔁 BingoPlus Alex Eala Live 現場吸引逾 3.1 萬人
+01 GameZone 與 Shake, Rattle & Roll 合作
+02 Blask：菲律賓需求年增 84.3%
+03 ArenaPlus 提供 Gilas 資格賽投注資料
+04 釜山警方破獲馬尼拉非法賭博網站
 
 📊 市場數據 & 趨勢
-01 Games Global：成熟系列與可擴張機制比新點子更重要
-02 Blask：加密賭場存款過半來自不到 5,000 個錢包
-03 伊利諾州 11 月賭場收入年增 13%
+01 Evenbeter iGaming Trends 2027
+02 SmartSoft 談 JetX 改版
+03 Nevada 10 月博彩收入年增 3.52%
 
 📝 品質備註（本次爬找判斷）
-1. 部分 Slot 無新聞稿（Red Hot Chili Clovers、GoT The Houses of Power），主來源為 SlotsLaunch 上線日曆；BigWinBoard、JILI、OMNIPLAY、Yellow Bat 官網今日抓取失敗。
-2. DigiPlus「2027 年 100 款新遊戲」疑似與 12/4 已收事件重疊且各媒體數字不一，未收；Alex Eala 活動因實際落地標 🔁。
-3. 今日窗內無 EEZE 消息，未收；菲律賓區 3 則、PlayTime／ArenaPlus 在地新聞較少。
+1. 第二層 Firecrawl 列表頁與 FA CHAI、Yellow Bat、JILI、OMNIPLAY、BigWinBoard 抓取失敗（Firecrawl 舊版 /v1 API 已棄用，需改 /v2），本次亞洲廠商新作幾乎沒有候選。
+2. 窗內與 12/10 日報重疊，已剔除 DigiPlus 2027 年 100 款遊戲（無新進展）；Genie Triple Wish、Parthenon 2、Hacked Hand of Anubis 等僅 SlotsLaunch 有列，查不到新聞稿未收。
+3. 總量 25 則超過 22 則上限（含 5 款精簡卡片）。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（55 天）、GiocoNews（41 天）、JILI 官網新作（22 天）、OMNIPLAY（尊博）官網新作（10 天）、YellowBat（9 天） 等 7 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（56 天）、GiocoNews（42 天）、JILI 官網新作（23 天）、OMNIPLAY（尊博）官網新作（11 天）、YellowBat（10 天） 等 7 個；請檢查網址或改抓取方式

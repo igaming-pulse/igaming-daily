@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-10",
+ "available": 1,
+ "chosen": [
+  {
+   "cat": "cat1",
+   "title": "Sugar Mania 8000 2",
+   "gp": "Microgaming",
+   "b": 1,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/microgaming/sugar-mania-8000-2",
+     "published": "2026-12-09"
+    }
+   ],
+   "key": "sugarmania80002|microgaming"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-11",
+ "md": "state/2026-12-11-igaming-report.md",
+ "html": "reports/2026-12-11.html",
+ "items": 25,
+ "counts": {
+  "cat1": 11,
+  "cat2": 4,
+  "cat3": 3,
+  "cat4": 4,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 57,
+  "ok": 54,
+  "broken": 0,
+  "blocked": 3,
+  "images_dropped": 0,
+  "images": 25
+ },
+ "errors": [],
+ "warnings": [
+  "cat2-01 Eeze × Yggdrasil「Studio ｜與 cat1-01 Clover Cascades – Yggdra 用了同一個來源連結",
+  "cat2-01 Eeze × Yggdrasil「Studio ｜與 cat1-01 Clover Cascades – Yggdra 用了同一個來源連結",
+  "總量｜共 25 則，超過上限 22",
+  "cat1-06 Mega Choco Blocko – Avat｜來源連結無法自動驗證（403，多半是網站擋機器人）：AvatarUX https://avatarux.com/avatarux-serves-up-mega-choco-blocko-bringing-5x5-giant-wild-blocks-and-15000x-max-win-potential/",
+  "cat3-01 Stake 自 12/11 起停止美國 swee｜來源連結無法自動驗證（403，多半是網站擋機器人）：SBC Americas https://sbcamericas.com/2026/12/09/stake-us-sweepstakes-shutdown/",
+  "cat4-02 Blask：菲律賓 9–11 月 iGaming｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/philippines-led-major-market-demand-for-igaming-in-sept-nov-blask"
+ ],
+ "fixes": [
+  "文末｜資料來源數 40 → 30（程式依來源連結去重計算）"
+ ]
+}

@@ -46,22 +46,39 @@
     }
    ],
    "key": "sugarmania80002|microgaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Runefang",
+   "gp": "Just Slots",
+   "b": 1,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "name": "EEGaming",
+     "url": "https://eegaming.org/latest-news/2026/12/10/54151/just-slots-launches-runefang-slot-with-5-000x-maximum-win/",
+     "published": "2026-12-10 17:05"
+    }
+   ],
+   "key": "runefang|justslots"
+  },
+  {
+   "cat": "cat1",
+   "title": "Eagle Coins",
+   "gp": "ENJOY",
+   "b": 1,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "name": "EEGaming",
+     "url": "https://eegaming.org/latest-news/2026/12/10/54150/enjoy-launches-eagle-coins-with-multi-jackpot-free-spins-feature/",
+     "published": "2026-12-10 17:02"
+    }
+   ],
+   "key": "eaglecoins|enjoy"
   }
  ],
  "others": [
-  {
-   "cat": "cat5",
-   "title": "加密貨幣信心下滑威脅加密賭場",
-   "first_seen": "2026-12-07",
-   "sources": [
-    {
-     "name": "Business of iGaming",
-     "url": "https://www.businessofigaming.com/crypto-casino-boom-market-downturn/",
-     "published": "2026-12-07 01:18"
-    }
-   ],
-   "key": "加密貨幣信心下滑威脅加密賭場|"
-  },
   {
    "cat": "cat3",
    "title": "OpenBet 完成收購 OmniLogic，擴大 WLA 客戶",
@@ -156,128 +173,51 @@
     }
    ],
    "key": "義大利11月線上賭場支出年增126|"
+  },
+  {
+   "cat": "cat2",
+   "title": "ONLYPLAY 推出 4 Royal Pots X-MAS 與 3 Crowned Pots X-MAS",
+   "b": 1,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "name": "Focus Gaming News",
+     "url": "https://focusgn.com/onlyplay-christmas-slots",
+     "published": "2026-12-10 19:07"
+    }
+   ],
+   "key": "onlyplay推出4royalpotsxmas與3crownedpotsxmas|"
+  },
+  {
+   "cat": "cat3",
+   "title": "IG Group 完成收購 Underdog，價值降至約 9 億美元",
+   "b": 1,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "name": "SBC News",
+     "url": "https://sbcnews.co.uk/latestnews/2026/12/10/ig-group-completes-underdog-acquistion/",
+     "published": "2026-12-10 23:39"
+    }
+   ],
+   "key": "iggroup完成收購underdog價值降至約9億美元|"
+  },
+  {
+   "cat": "cat5",
+   "title": "立陶宛線上博彩占 78%，前九個月營收 2.29 億歐元",
+   "b": 1,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "name": "Agipronews",
+     "url": "https://www.agipronews.it/giochi-lituania-il-settore-online-raggiunge-il-78-del-mercato-ricavi-per-229-milioni-di-euro-nei-primi-nove-mesi-del-2026",
+     "published": "2026-12-11 00:00"
+    }
+   ],
+   "key": "立陶宛線上博彩占78前九個月營收229億歐元|"
   }
  ],
  "history": [
-  {
-   "key": "buriedbynight|hacksawgaming",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "Buried By Night",
-   "gp": "Hacksaw Gaming"
-  },
-  {
-   "key": "carameldrops|amusnet",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "Caramel Drops",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "spellrealm|zitro",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "Spell Realm",
-   "gp": "Zitro"
-  },
-  {
-   "key": "xwheeldeal|24karot",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "X Wheel Deal",
-   "gp": "24Karot"
-  },
-  {
-   "key": "3wildgods|sokogames",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "3 Wild Gods",
-   "gp": "Soko Games"
-  },
-  {
-   "key": "junglelootleague|arcanepixel",
-   "date": "2026-11-10",
-   "cat": "cat1",
-   "title": "Jungle Loot League",
-   "gp": "Arcane Pixel"
-  },
-  {
-   "key": "英國高等法院延長spribe在aviator糾紛中的臨時保護|",
-   "date": "2026-11-10",
-   "cat": "cat2",
-   "title": "英國高等法院延長 Spribe 在 Aviator 糾紛中的臨時保護",
-   "gp": ""
-  },
-  {
-   "key": "igt再獲澳門批准三款rise55機台遊戲|",
-   "date": "2026-11-10",
-   "cat": "cat3",
-   "title": "IGT 再獲澳門批准三款 RISE55 機台遊戲",
-   "gp": ""
-  },
-  {
-   "key": "tadagaming與肯亞odibets合作擴大非洲營運商覆蓋|",
-   "date": "2026-11-10",
-   "cat": "cat3",
-   "title": "TaDa Gaming 與肯亞 OdiBets 合作，擴大非洲營運商覆蓋",
-   "gp": ""
-  },
-  {
-   "key": "evoplay經st8擴大安大略省分銷|",
-   "date": "2026-11-10",
-   "cat": "cat3",
-   "title": "Evoplay 經 St8 擴大安大略省分銷",
-   "gp": ""
-  },
-  {
-   "key": "endorphina加入kanggiten聚合生態系|",
-   "date": "2026-11-10",
-   "cat": "cat3",
-   "title": "Endorphina 加入 Kanggiten 聚合生態系",
-   "gp": ""
-  },
-  {
-   "key": "支付服務商paycools取得pagcor認證鎖定菲律賓博彩客群|",
-   "date": "2026-11-10",
-   "cat": "cat4",
-   "title": "支付服務商 PayCools 取得 PAGCOR 認證，鎖定菲律賓博彩客群",
-   "gp": ""
-  },
-  {
-   "key": "spiceinternational2026將於111213在宿霧舉行|",
-   "date": "2026-11-10",
-   "cat": "cat4",
-   "title": "SPiCE International 2026 將於 11/12–13 在宿霧舉行",
-   "gp": ""
-  },
-  {
-   "key": "egr全球slotstrackerpragmaticplay三款遊戲擠進前20|",
-   "date": "2026-11-10",
-   "cat": "cat5",
-   "title": "EGR 全球 Slots Tracker：Pragmatic Play 三款遊戲擠進前 20",
-   "gp": ""
-  },
-  {
-   "key": "egr拉美slotstrackerpgsoft10月排名大幅下滑|",
-   "date": "2026-11-10",
-   "cat": "cat5",
-   "title": "EGR 拉美 Slots Tracker：PG Soft 10 月排名大幅下滑",
-   "gp": ""
-  },
-  {
-   "key": "egtdigital的40superhotbelllink登頂歐洲老虎機榜|",
-   "date": "2026-11-10",
-   "cat": "cat5",
-   "title": "EGT Digital 的 40 Super Hot Bell Link 登頂歐洲老虎機榜",
-   "gp": ""
-  },
-  {
-   "key": "紐約州賭場10月收入年增248至1949億美元|",
-   "date": "2026-11-10",
-   "cat": "cat5",
-   "title": "紐約州賭場 10 月收入年增 248% 至 1.949 億美元",
-   "gp": ""
-  },
   {
    "key": "gijoe|redtigergaming",
    "date": "2026-11-11",
@@ -3741,6 +3681,181 @@
    "date": "2026-12-10",
    "cat": "cat5",
    "title": "伊利諾州 11 月賭場收入年增 13%",
+   "gp": ""
+  },
+  {
+   "key": "clovercascades|yggdrasil",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Clover Cascades",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "kongcrushx2500|playson",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Kong Crush x2500",
+   "gp": "Playson"
+  },
+  {
+   "key": "royallink|tadagaming",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Royal Link",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "marsvegas|milliongames",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Mars Vegas",
+   "gp": "Million Games"
+  },
+  {
+   "key": "atlantisthroneholdandwin|elysiumstudios",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Atlantis Throne: Hold and Win",
+   "gp": "Elysium Studios"
+  },
+  {
+   "key": "megachocoblocko|avatarux",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Mega Choco Blocko",
+   "gp": "AvatarUX"
+  },
+  {
+   "key": "3potsoftheking|betsoftgaming",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "3 Pots of the King",
+   "gp": "Betsoft Gaming"
+  },
+  {
+   "key": "royalnutcracker|bgaming",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Royal Nutcracker",
+   "gp": "BGaming"
+  },
+  {
+   "key": "goldentillxmas|elagames",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Golden Till X-mas",
+   "gp": "ELA Games"
+  },
+  {
+   "key": "expressfortunesurge|boominggames",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Express Fortune Surge",
+   "gp": "Booming Games"
+  },
+  {
+   "key": "megaeagle2ultralinkwin|gamesglobal",
+   "date": "2026-12-11",
+   "cat": "cat1",
+   "title": "Mega Eagle 2 Ultra Link&Win",
+   "gp": "Games Global"
+  },
+  {
+   "key": "eezeyggdrasilstudioinabox首款上線|",
+   "date": "2026-12-11",
+   "cat": "cat2",
+   "title": "Eeze × Yggdrasil Studio in a Box 首款上線",
+   "gp": ""
+  },
+  {
+   "key": "prizepursuitbetgames|",
+   "date": "2026-12-11",
+   "cat": "cat2",
+   "title": "Prize Pursuit — BetGames",
+   "gp": ""
+  },
+  {
+   "key": "blasttheminesbelatragames|",
+   "date": "2026-12-11",
+   "cat": "cat2",
+   "title": "Blast the Mines — Belatra Games",
+   "gp": ""
+  },
+  {
+   "key": "flutter旗下paddypowerbingoskybingo遷移到tombola平台|",
+   "date": "2026-12-11",
+   "cat": "cat2",
+   "title": "Flutter 旗下 Paddy Power Bingo、Sky Bingo 遷移到 tombola 平台",
+   "gp": ""
+  },
+  {
+   "key": "stake停止美國sweepstakes站新註冊|",
+   "date": "2026-12-11",
+   "cat": "cat3",
+   "title": "Stake 停止美國 sweepstakes 站新註冊",
+   "gp": ""
+  },
+  {
+   "key": "entain澳洲因洗錢防制缺失被罰185億澳元|",
+   "date": "2026-12-11",
+   "cat": "cat3",
+   "title": "Entain 澳洲因洗錢防制缺失被罰 1.85 億澳元",
+   "gp": ""
+  },
+  {
+   "key": "奧地利通過線上賭博開放改革|",
+   "date": "2026-12-11",
+   "cat": "cat3",
+   "title": "奧地利通過線上賭博開放改革",
+   "gp": ""
+  },
+  {
+   "key": "gamezone與shakerattleroll合作|",
+   "date": "2026-12-11",
+   "cat": "cat4",
+   "title": "GameZone 與 Shake, Rattle & Roll 合作",
+   "gp": ""
+  },
+  {
+   "key": "blask菲律賓911月igaming需求年增843|",
+   "date": "2026-12-11",
+   "cat": "cat4",
+   "title": "Blask 菲律賓 9–11 月 iGaming 需求年增 84.3%",
+   "gp": ""
+  },
+  {
+   "key": "arenaplus提供gilas世界盃資格賽投注資料|",
+   "date": "2026-12-11",
+   "cat": "cat4",
+   "title": "ArenaPlus 提供 Gilas 世界盃資格賽投注資料",
+   "gp": ""
+  },
+  {
+   "key": "釜山警方破獲馬尼拉非法賭博網站|",
+   "date": "2026-12-11",
+   "cat": "cat4",
+   "title": "釜山警方破獲馬尼拉非法賭博網站",
+   "gp": ""
+  },
+  {
+   "key": "evenbeterigamingtrends2027|",
+   "date": "2026-12-11",
+   "cat": "cat5",
+   "title": "Evenbeter iGaming Trends 2027",
+   "gp": ""
+  },
+  {
+   "key": "smartsoft談jetx改版|",
+   "date": "2026-12-11",
+   "cat": "cat5",
+   "title": "SmartSoft 談 JetX 改版",
+   "gp": ""
+  },
+  {
+   "key": "nevada10月博彩收入年增352|",
+   "date": "2026-12-11",
+   "cat": "cat5",
+   "title": "Nevada 10 月博彩收入年增 3.52%",
    "gp": ""
   }
  ],
