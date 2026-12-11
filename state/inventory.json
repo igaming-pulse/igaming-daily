@@ -46,52 +46,9 @@
     }
    ],
    "key": "sugarmania80002|microgaming"
-  },
-  {
-   "cat": "cat1",
-   "title": "Runefang",
-   "gp": "Just Slots",
-   "b": 1,
-   "first_seen": "2026-12-11",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/12/10/54151/just-slots-launches-runefang-slot-with-5-000x-maximum-win/",
-     "published": "2026-12-10 17:05"
-    }
-   ],
-   "key": "runefang|justslots"
-  },
-  {
-   "cat": "cat1",
-   "title": "Eagle Coins",
-   "gp": "ENJOY",
-   "b": 1,
-   "first_seen": "2026-12-11",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/12/10/54150/enjoy-launches-eagle-coins-with-multi-jackpot-free-spins-feature/",
-     "published": "2026-12-10 17:02"
-    }
-   ],
-   "key": "eaglecoins|enjoy"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "OpenBet 完成收購 OmniLogic，擴大 WLA 客戶",
-   "sources": [
-    {
-     "name": "Focus Gaming News",
-     "url": "https://europeangaming.eu/portal/press-release/2026/12/07/219502/openbet-completes-omnilogic-acquisition/",
-     "published": "2026-12-07 18:55"
-    }
-   ],
-   "first_seen": "2026-12-08",
-   "key": "openbet完成收購omnilogic擴大wla客戶|"
-  },
   {
    "cat": "cat2",
    "title": "Betfred 在英國推出 ThrillTech 邊注彩金",
@@ -117,20 +74,6 @@
     }
    ],
    "key": "blask法國英國西班牙igaming需求下滑德國與波蘭成長|"
-  },
-  {
-   "cat": "cat2",
-   "title": "Jackpot.com 推出 Jackpot Arena 開包玩法",
-   "first_seen": "2026-12-10",
-   "b": 1,
-   "sources": [
-    {
-     "name": "EGR Intel",
-     "url": "https://www.egr.global/intel/news/jackpot-com-moves-into-pack-ripping-with-jackpot-arena/",
-     "published": "2026-12-10 00:53"
-    }
-   ],
-   "key": "jackpotcom推出jackpotarena開包玩法|"
   },
   {
    "cat": "cat3",
@@ -203,126 +146,20 @@
    "key": "iggroup完成收購underdog價值降至約9億美元|"
   },
   {
-   "cat": "cat5",
-   "title": "立陶宛線上博彩占 78%，前九個月營收 2.29 億歐元",
-   "b": 1,
-   "first_seen": "2026-12-11",
+   "cat": "cat4",
+   "title": "PAGCOR 與 IKON 合作安置 Casino Filipino 員工赴 Wynn Al Marjan",
+   "first_seen": "2026-12-12",
    "sources": [
     {
-     "name": "Agipronews",
-     "url": "https://www.agipronews.it/giochi-lituania-il-settore-online-raggiunge-il-78-del-mercato-ricavi-per-229-milioni-di-euro-nei-primi-nove-mesi-del-2026",
-     "published": "2026-12-11 00:00"
+     "name": "AGB",
+     "url": "https://agbrief.com/news/philippines/11/12/2026/pagcor-partners-with-recruiter-ikon-to-place-casino-filipino-staff-at-wynn-al-marjan-island/",
+     "published": "2026-12-11 15:29"
     }
    ],
-   "key": "立陶宛線上博彩占78前九個月營收229億歐元|"
+   "key": "pagcor與ikon合作安置casinofilipino員工赴wynnalmarjan|"
   }
  ],
  "history": [
-  {
-   "key": "gijoe|redtigergaming",
-   "date": "2026-11-11",
-   "cat": "cat1",
-   "title": "G.I. Joe",
-   "gp": "Red Tiger Gaming"
-  },
-  {
-   "key": "thousandlanterns|zitro",
-   "date": "2026-11-11",
-   "cat": "cat1",
-   "title": "Thousand Lanterns",
-   "gp": "Zitro"
-  },
-  {
-   "key": "bookofdizzy|degenstudios",
-   "date": "2026-11-11",
-   "cat": "cat1",
-   "title": "Book of Dizzy",
-   "gp": "DEGEN Studios"
-  },
-  {
-   "key": "flippinfish|gamomat",
-   "date": "2026-11-11",
-   "cat": "cat1",
-   "title": "Flippin' Fish",
-   "gp": "GAMOMAT"
-  },
-  {
-   "key": "smartsoft推出crashslot混合遊戲popx|",
-   "date": "2026-11-11",
-   "cat": "cat2",
-   "title": "SmartSoft 推出 Crash×Slot 混合遊戲 PopX",
-   "gp": ""
-  },
-  {
-   "key": "playtechzingobingochampionship總獎金675萬英鎊|",
-   "date": "2026-11-11",
-   "cat": "cat2",
-   "title": "Playtech Zingo Bingo Championship 總獎金 67.5 萬英鎊",
-   "gp": ""
-  },
-  {
-   "key": "mondogaming新撲克平台與語音下注方案|",
-   "date": "2026-11-11",
-   "cat": "cat2",
-   "title": "Mondogaming 新撲克平台與語音下注方案",
-   "gp": ""
-  },
-  {
-   "key": "allwyn向kambi取得運動博彩原始碼授權並全資收購iwg|",
-   "date": "2026-11-11",
-   "cat": "cat3",
-   "title": "Allwyn 向 Kambi 取得運動博彩原始碼授權並全資收購 IWG",
-   "gp": ""
-  },
-  {
-   "key": "octoplay經hollywoodbets進入南非|",
-   "date": "2026-11-11",
-   "cat": "cat3",
-   "title": "Octoplay 經 Hollywoodbets 進入南非",
-   "gp": ""
-  },
-  {
-   "key": "tadagaming說明tadajackpot留存設計|",
-   "date": "2026-11-11",
-   "cat": "cat3",
-   "title": "TaDa Gaming 說明 TaDa Jackpot 留存設計",
-   "gp": ""
-  },
-  {
-   "key": "dstgaming成為spiceinternational2026主入口贊助商|",
-   "date": "2026-11-11",
-   "cat": "cat4",
-   "title": "DSTGAMING 成為 SPiCE International 2026 主入口贊助商",
-   "gp": ""
-  },
-  {
-   "key": "菲律賓2026年外國旅客突破500萬人次|",
-   "date": "2026-11-11",
-   "cat": "cat4",
-   "title": "菲律賓 2026 年外國旅客突破 500 萬人次",
-   "gp": ""
-  },
-  {
-   "key": "playtech上調2026ebitda至3億歐元以上|",
-   "date": "2026-11-11",
-   "cat": "cat5",
-   "title": "Playtech 上調 2026 EBITDA 至 3 億歐元以上",
-   "gp": ""
-  },
-  {
-   "key": "ballys第三季營收年增217至8076億美元|",
-   "date": "2026-11-11",
-   "cat": "cat5",
-   "title": "Bally's 第三季營收年增 21.7% 至 8.076 億美元",
-   "gp": ""
-  },
-  {
-   "key": "gr8tech2027年關鍵是ai速度個人化與留存|",
-   "date": "2026-11-11",
-   "cat": "cat5",
-   "title": "GR8_TECH：2027 年關鍵是 AI、速度、個人化與留存",
-   "gp": ""
-  },
   {
    "key": "mexicanstandoff|netent",
    "date": "2026-11-12",
@@ -3856,6 +3693,104 @@
    "date": "2026-12-11",
    "cat": "cat5",
    "title": "Nevada 10 月博彩收入年增 3.52%",
+   "gp": ""
+  },
+  {
+   "key": "runefang|justslots",
+   "date": "2026-12-12",
+   "cat": "cat1",
+   "title": "Runefang",
+   "gp": "Just Slots"
+  },
+  {
+   "key": "hackedhandofanubis|hacksawgaming",
+   "date": "2026-12-12",
+   "cat": "cat1",
+   "title": "Hacked Hand of Anubis",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "kongitupgorillaspinner|inspiredentertainment",
+   "date": "2026-12-12",
+   "cat": "cat1",
+   "title": "Kong It Up! Gorilla Spinner",
+   "gp": "Inspired Entertainment"
+  },
+  {
+   "key": "eaglecoins|enjoy",
+   "date": "2026-12-12",
+   "cat": "cat1",
+   "title": "Eagle Coins",
+   "gp": "ENJOY"
+  },
+  {
+   "key": "nolimitcitybattles對戰功能|",
+   "date": "2026-12-12",
+   "cat": "cat2",
+   "title": "Nolimit City Battles 對戰功能",
+   "gp": ""
+  },
+  {
+   "key": "jackpotcom推出jackpotarena開包玩法|",
+   "date": "2026-12-12",
+   "cat": "cat2",
+   "title": "Jackpot.com 推出 Jackpot Arena 開包玩法",
+   "gp": ""
+  },
+  {
+   "key": "lightwonder公布ice2027陣容|",
+   "date": "2026-12-12",
+   "cat": "cat3",
+   "title": "Light & Wonder 公布 ICE 2027 陣容",
+   "gp": ""
+  },
+  {
+   "key": "igt規劃2027年擴大wheeloffortune|",
+   "date": "2026-12-12",
+   "cat": "cat3",
+   "title": "IGT 規劃 2027 年擴大 Wheel of Fortune",
+   "gp": ""
+  },
+  {
+   "key": "tadagaming經notixgames進入西班牙1xbet|",
+   "date": "2026-12-12",
+   "cat": "cat3",
+   "title": "TaDa Gaming 經 Notix.Games 進入西班牙 1xBet",
+   "gp": ""
+  },
+  {
+   "key": "digiplus規劃2027年推出100款新遊戲|",
+   "date": "2026-12-12",
+   "cat": "cat4",
+   "title": "DigiPlus 規劃 2027 年推出 100 款新遊戲",
+   "gp": ""
+  },
+  {
+   "key": "bingoplus推出改版mybingoplusapp|",
+   "date": "2026-12-12",
+   "cat": "cat4",
+   "title": "BingoPlus 推出改版 MyBingoPlus App",
+   "gp": ""
+  },
+  {
+   "key": "casinopluspaskongp10000kadapanalo活動|",
+   "date": "2026-12-12",
+   "cat": "cat4",
+   "title": "Casino Plus Paskong P10,000 Kada Panalo 活動",
+   "gp": ""
+  },
+  {
+   "key": "澳門前11個月博彩稅收年增36|",
+   "date": "2026-12-12",
+   "cat": "cat5",
+   "title": "澳門前 11 個月博彩稅收年增 3.6%",
+   "gp": ""
+  },
+  {
+   "key": "立陶宛線上博彩占78前九個月營收229億歐元|",
+   "date": "2026-12-12",
+   "cat": "cat5",
+   "title": "立陶宛線上博彩占 78%，前九個月營收 2.29 億歐元",
    "gp": ""
   }
  ],

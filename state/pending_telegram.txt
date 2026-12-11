@@ -1,46 +1,37 @@
-🎰 iGaming 市場日報 2026-12-11（週五）
-🎰 Slot 11 ・ 🕹️ 非 Slot 4 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-12（週六）
+🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Clover Cascades／Yggdrasil：Wild 帶命數跨消除保留，每次消除轉獎勵輪
-・Blask：菲律賓 9–11 月 iGaming 需求年增 84.3%，但 PAGCOR 九個月收入年減 23%
-・Evenbeter：營運商轉向專屬遊戲與獨家內容，供應商議價要納入獨家授權
+・Runefang／Just Slots：基礎遊戲可選 HotSpin、HotReels 進場，最高 5,000x
+・DigiPlus 2027 年規劃 100 款新遊戲，60 款為在地化 Slot；BingoPlus App 改版
+・L&W ICE 2027 陣容含 Huff N' Puff Open House 等新版，上線日未公布
 
 🎰 Slot 新遊戲
-01 [N+1] Clover Cascades – Yggdrasil
-02 [N+1] Kong Crush x2500 – Playson
-03 [原創] Royal Link – TaDa Gaming
-04 [原創] Mars Vegas – Million Games
-05 [原創] Atlantis Throne: Hold and Win – Elysium Studios
-06 [原創] Mega Choco Blocko – AvatarUX
-・換皮／資料不足：3 Pots of the King、Royal Nutcracker、Golden Till X-mas、Express Fortune Surge、Mega Eagle 2 Ultra Link&Win
+01 [原創] 📦 Runefang – Just Slots
+・換皮／資料不足：Hacked Hand of Anubis（Hacksaw）、Kong It Up! Gorilla Spinner（Inspired）、📦 Eagle Coins（ENJOY）
 
 🕹️ 非 Slot 新內容
-01 Eeze × Yggdrasil Studio in a Box 首款上線
-02 Prize Pursuit – BetGames
-03 Blast the Mines – Belatra Games
-04 Paddy Power Bingo、Sky Bingo 遷移到 tombola 平台
+01 Nolimit City Battles 對戰功能
+02 📦 Jackpot.com Jackpot Arena 開包玩法
 
 🤝 動態：主流 GP／平台
-01 Stake 停止美國 sweepstakes 站新註冊
-02 Entain 澳洲洗錢防制缺失被罰 1.85 億澳元
-03 奧地利通過線上賭博開放改革
+01 Light & Wonder 公布 ICE 2027 陣容
+02 IGT 規劃 2027 年擴大 Wheel of Fortune
+03 TaDa Gaming 經 Notix.Games 進入西班牙 1xBet
 
 🇵🇭 動態：菲律賓 GP／平台
-01 GameZone 與 Shake, Rattle & Roll 合作
-02 Blask：菲律賓需求年增 84.3%
-03 ArenaPlus 提供 Gilas 資格賽投注資料
-04 釜山警方破獲馬尼拉非法賭博網站
+01 DigiPlus 規劃 2027 年推出 100 款新遊戲
+02 BingoPlus 推出改版 MyBingoPlus App
+03 Casino Plus 聖誕活動送 100 台 Tesla
 
 📊 市場數據 & 趨勢
-01 Evenbeter iGaming Trends 2027
-02 SmartSoft 談 JetX 改版
-03 Nevada 10 月博彩收入年增 3.52%
+01 澳門前 11 個月博彩稅收年增 3.6%
+02 立陶宛線上博彩占 78%
 
 📝 品質備註（本次爬找判斷）
-1. 第二層 Firecrawl 列表頁與 FA CHAI、Yellow Bat、JILI、OMNIPLAY、BigWinBoard 抓取失敗（Firecrawl 舊版 /v1 API 已棄用，需改 /v2），本次亞洲廠商新作幾乎沒有候選。
-2. 窗內與 12/10 日報重疊，已剔除 DigiPlus 2027 年 100 款遊戲（無新進展）；Genie Triple Wish、Parthenon 2、Hacked Hand of Anubis 等僅 SlotsLaunch 有列，查不到新聞稿未收。
-3. 總量 25 則超過 22 則上限（含 5 款精簡卡片）。
+1. 今日第二層 Firecrawl 列表頁全部失敗（程式仍呼叫已棄用的 v1 API，須改 v2；我手動測 v2 可用），BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網來源也失敗，Weekend Reels 改用免費方式讀取。
+2. 週末新作少，完整卡片只有 1 款，其餘 3 款因創新只在 Free Game 或資料不足改放精簡卡片；Sugar Mania 8000 2 查不到上線資料未用。
+3. 12/11 的 Clover Cascades、Gift of the Gods、Game of Thrones 等已出現，未重複收錄。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（56 天）、GiocoNews（42 天）、JILI 官網新作（23 天）、OMNIPLAY（尊博）官網新作（11 天）、YellowBat（10 天） 等 7 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（57 天）、GiocoNews（43 天）、JILI 官網新作（24 天）、OMNIPLAY（尊博）官網新作（12 天）、YellowBat（11 天） 等 6 個；請檢查網址或改抓取方式

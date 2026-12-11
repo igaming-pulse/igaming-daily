@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "md": "state/2026-12-12-igaming-report.md",
+ "html": "reports/2026-12-12.html",
+ "items": 14,
+ "counts": {
+  "cat1": 4,
+  "cat2": 2,
+  "cat3": 3,
+  "cat4": 3,
+  "cat5": 2
+ },
+ "links": {
+  "checked": 30,
+  "ok": 27,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 1,
+  "images": 13
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-精簡3 Eagle Coins – ENJOY｜主來源 2026-12-10 是前兩天的當地日期，確認台北時間仍在窗內",
+  "cat1-01 Runefang – Just Slots｜微創新 33 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）",
+  "cat4-01 DigiPlus 規劃 2027 年推出 100｜來源連結無法自動驗證（520，多半是網站擋機器人）：iGamingToday https://www.igamingtoday.com/digiplus-plans-100-new-games-for-2027-with-localized-slots-leading-the-lineup/",
+  "cat5-01 澳門前 11 個月博彩稅收約 111 億美元，年｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/macau-gaming-tax-revenue-at-us11-1bln-in-first-11-months-of-2026-up-3-6pct-y-o-y",
+  "cat5-01 澳門前 11 個月博彩稅收約 111 億美元，年｜各來源都找不到可用的配圖"
+ ],
+ "fixes": [
+  "cat5-01 澳門前 11 個月博彩稅收約 111 億美元，年｜配圖打不開（403 text/html），已自動拿掉：https://www.ggrasia.com/wp-content/uploads/2024/07/baccarat-table-casino-table-games-dealer-croupier-3.jpg",
+  "文末｜資料來源數 20 → 16（程式依來源連結去重計算）"
+ ]
+}
