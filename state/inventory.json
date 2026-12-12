@@ -31,50 +31,9 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Sugar Mania 8000 2",
-   "gp": "Microgaming",
-   "b": 1,
-   "first_seen": "2026-12-10",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/microgaming/sugar-mania-8000-2",
-     "published": "2026-12-09"
-    }
-   ],
-   "key": "sugarmania80002|microgaming"
   }
  ],
  "others": [
-  {
-   "cat": "cat2",
-   "title": "Betfred 在英國推出 ThrillTech 邊注彩金",
-   "first_seen": "2026-12-09",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/12/08/54097/betfred-launches-thrilltech-side-bet-jackpots-in-uk/",
-     "published": "2026-12-08 17:04"
-    }
-   ],
-   "key": "betfred在英國推出thrilltech邊注彩金|"
-  },
-  {
-   "cat": "cat5",
-   "title": "Blask：法國、英國、西班牙 iGaming 需求下滑，德國與波蘭成長",
-   "first_seen": "2026-12-09",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/08/219528/europe-igaming-demand-autumn-2026-blask/",
-     "published": "2026-12-08 14:56"
-    }
-   ],
-   "key": "blask法國英國西班牙igaming需求下滑德國與波蘭成長|"
-  },
   {
    "cat": "cat3",
    "title": "Booming Games 經 Lottoland 擴大全球通路",
@@ -160,139 +119,6 @@
   }
  ],
  "history": [
-  {
-   "key": "mexicanstandoff|netent",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Mexican Standoff",
-   "gp": "NetEnt"
-  },
-  {
-   "key": "croesuscurse|tadagaming",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Croesus Curse",
-   "gp": "TaDa Gaming"
-  },
-  {
-   "key": "jewelsofra|pragmaticplay",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Jewels of Ra",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "wrappinchristmasgold|playngo",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Wrappin' Christmas Gold",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "royalhunt|petersons",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Royal Hunt",
-   "gp": "Peter & Sons"
-  },
-  {
-   "key": "25magicplums|wazdan",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "25 Magic Plums",
-   "gp": "Wazdan"
-  },
-  {
-   "key": "willywildwing|hacksawgaming",
-   "date": "2026-11-12",
-   "cat": "cat1",
-   "title": "Willy Wildwing",
-   "gp": "Hacksaw Gaming"
-  },
-  {
-   "key": "solpoker推出玩家自開牌桌支援dealerschoice與盲注投票|",
-   "date": "2026-11-12",
-   "cat": "cat2",
-   "title": "SolPoker 推出玩家自開牌桌，支援 Dealer's Choice 與盲注投票",
-   "gp": ""
-  },
-  {
-   "key": "merkurspielbanksiegburg開幕週末三場免費遊戲節目|",
-   "date": "2026-11-12",
-   "cat": "cat2",
-   "title": "Merkur Spielbank Siegburg 開幕週末三場免費遊戲節目",
-   "gp": ""
-  },
-  {
-   "key": "hardrock賽馬結果遊戲帶動playtech美國成長igt與lightwonder跟進|",
-   "date": "2026-11-12",
-   "cat": "cat3",
-   "title": "Hard Rock 賽馬結果遊戲帶動 Playtech 美國成長，IGT 與 Light & Wonder 跟進",
-   "gp": ""
-  },
-  {
-   "key": "傳betfair義大利站2026年不會關閉是否退出2027年初才決定|",
-   "date": "2026-11-12",
-   "cat": "cat3",
-   "title": "傳 Betfair 義大利站 2026 年不會關閉，是否退出 2027 年初才決定",
-   "gp": ""
-  },
-  {
-   "key": "egt羅馬辦公室與展示廳開幕加深義大利布局|",
-   "date": "2026-11-12",
-   "cat": "cat3",
-   "title": "EGT 羅馬辦公室與展示廳開幕，加深義大利布局",
-   "gp": ""
-  },
-  {
-   "key": "casinoplus與evolution首度線下合作試玩新遊戲節目gamenight|",
-   "date": "2026-11-12",
-   "cat": "cat4",
-   "title": "Casino Plus 與 Evolution 首度線下合作，試玩新遊戲節目 Game Night",
-   "gp": ""
-  },
-  {
-   "key": "rgb在馬尼拉開設展示廳強化實體機與線上服務|",
-   "date": "2026-11-12",
-   "cat": "cat4",
-   "title": "RGB 在馬尼拉開設展示廳，強化實體機與線上服務",
-   "gp": ""
-  },
-  {
-   "key": "fbm推出第五季merrymillions近300間賓果館參與總獎金3600萬披索|",
-   "date": "2026-11-12",
-   "cat": "cat4",
-   "title": "FBM 推出第五季 Merry Millions，近 300 間賓果館參與、總獎金 3,600 萬披索",
-   "gp": ""
-  },
-  {
-   "key": "ardenconsultpagcor現行規範未涵蓋ai演算法鎖定玩家|",
-   "date": "2026-11-12",
-   "cat": "cat4",
-   "title": "Arden Consult：PAGCOR 現行規範未涵蓋 AI 演算法鎖定玩家",
-   "gp": ""
-  },
-  {
-   "key": "德國受監理市場以老虎機為主crash等品類讓境外業者坐大|",
-   "date": "2026-11-12",
-   "cat": "cat5",
-   "title": "德國受監理市場以老虎機為主，Crash 等品類讓境外業者坐大",
-   "gp": ""
-  },
-  {
-   "key": "澳門前10個月博彩稅收8153億澳門元年增52|",
-   "date": "2026-11-12",
-   "cat": "cat5",
-   "title": "澳門前 10 個月博彩稅收 815.3 億澳門元，年增 5.2%",
-   "gp": ""
-  },
-  {
-   "key": "丹麥9月賭博收入年增25至685億丹麥克朗投注帶動|",
-   "date": "2026-11-12",
-   "cat": "cat5",
-   "title": "丹麥 9 月賭博收入年增 25% 至 6.85 億丹麥克朗，投注帶動",
-   "gp": ""
-  },
   {
    "key": "fortunegems500|tadagaming",
    "date": "2026-11-13",
@@ -3791,6 +3617,76 @@
    "date": "2026-12-12",
    "cat": "cat5",
    "title": "立陶宛線上博彩占 78%，前九個月營收 2.29 億歐元",
+   "gp": ""
+  },
+  {
+   "key": "madsantatriplechristmas|bgaming",
+   "date": "2026-12-13",
+   "cat": "cat1",
+   "title": "Mad Santa Triple Christmas",
+   "gp": "BGaming"
+  },
+  {
+   "key": "burstingcrowns20|gameart",
+   "date": "2026-12-13",
+   "cat": "cat1",
+   "title": "Bursting Crowns 20",
+   "gp": "GameArt"
+  },
+  {
+   "key": "sugarmania80002|microgaming",
+   "date": "2026-12-13",
+   "cat": "cat1",
+   "title": "Sugar Mania 8000 2",
+   "gp": "Microgaming"
+  },
+  {
+   "key": "bsoponline送出三個bsopone套票pokerstars|",
+   "date": "2026-12-13",
+   "cat": "cat2",
+   "title": "BSOP Online 送出三個 BSOP One 套票（PokerStars）",
+   "gp": ""
+  },
+  {
+   "key": "fdjunited退出荷蘭市場zebet與zeturf不續約|",
+   "date": "2026-12-13",
+   "cat": "cat3",
+   "title": "FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 不續約",
+   "gp": ""
+  },
+  {
+   "key": "novomatic董事會談2026與2027近三年投入約3億歐元研發|",
+   "date": "2026-12-13",
+   "cat": "cat3",
+   "title": "NOVOMATIC 董事會談 2026 與 2027：近三年投入約 3 億歐元研發",
+   "gp": ""
+  },
+  {
+   "key": "gamezone以jili遊戲館藏為主打推廣|",
+   "date": "2026-12-13",
+   "cat": "cat4",
+   "title": "GameZone 以 Jili 遊戲館藏為主打推廣",
+   "gp": ""
+  },
+  {
+   "key": "pagcor與ikon合作協助casinofilipino員工赴wynnalmarjan就業|",
+   "date": "2026-12-13",
+   "cat": "cat4",
+   "title": "PAGCOR 與 IKON 合作，協助 Casino Filipino 員工赴 Wynn Al Marjan 就業",
+   "gp": ""
+  },
+  {
+   "key": "巴西政府數據禁令後每日送請封鎖的網站由146個增至1185個|",
+   "date": "2026-12-13",
+   "cat": "cat5",
+   "title": "巴西政府數據：禁令後每日送請封鎖的網站由 146 個增至 1,185 個",
+   "gp": ""
+  },
+  {
+   "key": "betblocker調查近四成未授權網站使用者沒有查過執照|",
+   "date": "2026-12-13",
+   "cat": "cat5",
+   "title": "BetBlocker 調查：近四成未授權網站使用者沒有查過執照",
    "gp": ""
   }
  ],

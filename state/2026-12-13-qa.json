@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-13",
+ "md": "state/2026-12-13-igaming-report.md",
+ "html": "reports/2026-12-13.html",
+ "items": 10,
+ "counts": {
+  "cat1": 3,
+  "cat2": 1,
+  "cat3": 2,
+  "cat4": 2,
+  "cat5": 2
+ },
+ "links": {
+  "checked": 23,
+  "ok": 21,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 1,
+  "images": 10
+ },
+ "errors": [],
+ "warnings": [
+  "cat4-02 PAGCOR 與 IKON 合作，協助 Casi｜來源連結無法自動驗證（403，多半是網站擋機器人）：GGRAsia https://www.ggrasia.com/pagcor-links-to-recruitment-agency-to-propose-filipinos-as-workers-for-wynn-al-marjan-island"
+ ],
+ "fixes": [
+  "cat5-01 巴西政府數據：禁令後每日送請封鎖的網站由 146｜配圖打不開（404 text/html），已自動拿掉：https://bnldata.com.br/wp-content/uploads/2026/12/dados-do-governo-pedidos-de-bloqueio-de-sites-ilegais-de-apostas-sobem-cerca-de-700-apos-a-proibicao",
+  "cat5-01 巴西政府數據：禁令後每日送請封鎖的網站由 146｜自動補上配圖（取自 BNLData）：https://bnldata.com.br/wp-content/uploads/2026/12/dados-do-governo-pedidos-de-bloqueio-de-sites-ilegais-de-apostas-sobem-cerca-de-700-apos-a-proibicao-5.png",
+  "文末｜資料來源數 12 → 13（程式依來源連結去重計算）"
+ ]
+}

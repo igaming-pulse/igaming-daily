@@ -1,37 +1,34 @@
-🎰 iGaming 市場日報 2026-12-12（週六）
-🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 2
+🎰 iGaming 市場日報 2026-12-13（週日）
+🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Runefang／Just Slots：基礎遊戲可選 HotSpin、HotReels 進場，最高 5,000x
-・DigiPlus 2027 年規劃 100 款新遊戲，60 款為在地化 Slot；BingoPlus App 改版
-・L&W ICE 2027 陣容含 Huff N' Puff Open House 等新版，上線日未公布
+・Mad Santa Triple Christmas／BGaming：三色禮物各開一種獎勵，單轉最多三種同觸發
+・PAGCOR 與 IKON 合作安置 Casino Filipino 員工，監理與商業營運分離持續推進
+・FDJ 因荷蘭稅負退出 ZEbet、ZEturf；巴西禁令後封鎖請求暴增 700%
 
 🎰 Slot 新遊戲
-01 [原創] 📦 Runefang – Just Slots
-・換皮／資料不足：Hacked Hand of Anubis（Hacksaw）、Kong It Up! Gorilla Spinner（Inspired）、📦 Eagle Coins（ENJOY）
+01 [原創] 📦 Mad Santa Triple Christmas – BGaming
+・換皮／資料不足：Bursting Crowns 20、📦 Sugar Mania 8000 2
 
 🕹️ 非 Slot 新內容
-01 Nolimit City Battles 對戰功能
-02 📦 Jackpot.com Jackpot Arena 開包玩法
+01 BSOP Online 送出三個 BSOP One 套票 – PokerStars
 
-🤝 動態：主流 GP／平台
-01 Light & Wonder 公布 ICE 2027 陣容
-02 IGT 規劃 2027 年擴大 Wheel of Fortune
-03 TaDa Gaming 經 Notix.Games 進入西班牙 1xBet
+🤝 主流 GP／平台
+01 FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 不續約
+02 NOVOMATIC 董事會談 2026 與 2027：近三年投入約 3 億歐元研發
 
-🇵🇭 動態：菲律賓 GP／平台
-01 DigiPlus 規劃 2027 年推出 100 款新遊戲
-02 BingoPlus 推出改版 MyBingoPlus App
-03 Casino Plus 聖誕活動送 100 台 Tesla
+🇵🇭 菲律賓 GP／平台
+01 GameZone 以 Jili 遊戲館藏為主打推廣（商業稿）
+02 📦 PAGCOR 與 IKON 合作，協助 Casino Filipino 員工赴 Wynn Al Marjan 就業
 
 📊 市場數據 & 趨勢
-01 澳門前 11 個月博彩稅收年增 3.6%
-02 立陶宛線上博彩占 78%
+01 巴西政府數據：禁令後每日送請封鎖的網站由 146 個增至 1,185 個
+02 BetBlocker 調查：近四成未授權網站使用者沒有查過執照
 
 📝 品質備註（本次爬找判斷）
-1. 今日第二層 Firecrawl 列表頁全部失敗（程式仍呼叫已棄用的 v1 API，須改 v2；我手動測 v2 可用），BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網來源也失敗，Weekend Reels 改用免費方式讀取。
-2. 週末新作少，完整卡片只有 1 款，其餘 3 款因創新只在 Free Game 或資料不足改放精簡卡片；Sugar Mania 8000 2 查不到上線資料未用。
-3. 12/11 的 Clover Cascades、Gift of the Gods、Game of Thrones 等已出現，未重複收錄。
+1. 週日窗內候選偏少，共收 10 則；Slot 窗內新作僅 2 款（Mad Santa 為週報首見、Bursting Crowns 20 無新聞稿），Sugar Mania 8000 2 為庫存補位，資料不足。
+2. 來源異常：BigWinBoard、JILI／Yellow Bat／OMNIPLAY／FA CHAI 官網與 iGamingToday 等 Firecrawl 列表頁失敗（Firecrawl 回報 /v1 已棄用，需改 /v2），第一級 N+1 候選可能因此漏抓；本次查證改用 /v2 手動呼叫，僅用 1 次。
+3. 衝刺級額度（292 次）因窗內新聞少、免費 page_meta 多半夠用，只用了約 1 次，點數未用完。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（57 天）、GiocoNews（43 天）、JILI 官網新作（24 天）、OMNIPLAY（尊博）官網新作（12 天）、YellowBat（11 天） 等 6 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（58 天）、GiocoNews（44 天）、JILI 官網新作（25 天）、OMNIPLAY（尊博）官網新作（13 天）、YellowBat（12 天） 等 9 個；請檢查網址或改抓取方式
