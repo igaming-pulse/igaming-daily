@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-14",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（59 天）、GiocoNews（45 天）、JILI 官網新作（26 天）、OMNIPLAY（尊博）官網新作（14 天）、YellowBat（13 天） 等 9 個；請檢查網址或改抓取方式"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 759,
+   "plan": 1000,
+   "period_end": "2026-12-14",
+   "today_use": 6,
+   "daily_use": 5,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 0,
+   "need_until_reset": 0
+  },
+  "tier": {
+   "tier": "🔥 衝刺",
+   "budget": 755,
+   "remaining": 765,
+   "period_end": "2026-12-14",
+   "days_to_reset": 1,
+   "reserve": 10,
+   "note": "週期末衝刺：重置前把點數用完——輪掃加倍；每則 Slot／重點新聞都用 Firecrawl 讀原文＋第二來源全文交叉查證，配圖、發布時間、規格表抓不到就用 Firecrawl，不必先省",
+   "lists_spent": 11,
+   "article_limit": 688,
+   "image_extra": 15,
+   "prefetched": 41,
+   "prefetched_ok": 0
+  },
+  "sources": {
+   "total": 116,
+   "failed_today": [
+    "YellowBat",
+    "GiocoNews",
+    "BigWinBoard 新作列表",
+    "Yellow Bat 官網新作",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "FA CHAI 官網新作",
+    "iGamingToday",
+    "PiDEA X",
+    "パチンコビレッジ",
+    "情報島",
+    "PlayGraph",
+    "Pachinko Media Portal",
+    "Macau Business",
+    "Coljuegos Sala de Prensa",
+    "MINCETUR Perú",
+    "NSW Gaming Research Reports"
+   ],
+   "streak_3d": [
+    "BigWinBoard 新作列表",
+    "GiocoNews",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "YellowBat",
+    "Yellow Bat 官網新作",
+    "iGamingToday",
+    "PlayGraph",
+    "FA CHAI 官網新作"
+   ]
+  },
+  "candidates": {
+   "today": 41,
+   "median_same_type": 52,
+   "basis_days": 5,
+   "type": "週末窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 2,
+   "fixes": 1
+  }
+ }
+}

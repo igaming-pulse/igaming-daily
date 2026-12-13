@@ -1,34 +1,35 @@
-🎰 iGaming 市場日報 2026-12-13（週日）
-🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
+🎰 iGaming 市場日報 2026-12-14（週一）
+🎰 Slot 6 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Mad Santa Triple Christmas／BGaming：三色禮物各開一種獎勵，單轉最多三種同觸發
-・PAGCOR 與 IKON 合作安置 Casino Filipino 員工，監理與商業營運分離持續推進
-・FDJ 因荷蘭稅負退出 ZEbet、ZEturf；巴西禁令後封鎖請求暴增 700%
+・Gold Mine Express（TaDa Gaming）：火車橫越盤面收集現金，Base Game 就觸發
+・菲律賓：GameZone 與 SRR 聯名 27 夜短篇恐怖劇；PAGCOR 主席談 Atlas Casino 開幕
+・市場：亞塞拜然草案禁 21 歲以下進賭場、限制廣告；Kalshi 紐約占未平倉 28%
 
 🎰 Slot 新遊戲
-01 [原創] 📦 Mad Santa Triple Christmas – BGaming
-・換皮／資料不足：Bursting Crowns 20、📦 Sugar Mania 8000 2
+01 [原創] 📦 Gold Mine Express – TaDa Gaming
+02 [原創] 📦 Winter Hot Sevens – Evoplay
+・換皮／資料不足：Great Great Ghosts、The Reindeer Express、Power Strike Power Balls、Rakin' Bacon! Ultra
 
 🕹️ 非 Slot 新內容
-01 BSOP Online 送出三個 BSOP One 套票 – PokerStars
+01 🔁 BetGames 專訪：Prize Pursuit 保留真人主持
 
-🤝 主流 GP／平台
-01 FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 不續約
-02 NOVOMATIC 董事會談 2026 與 2027：近三年投入約 3 億歐元研發
+🤝 動態：主流 GP／平台
+01 亞塞拜然提出賭場管制草案：21 歲以下禁入、廣告限制
+02 日本 Spicy Company 洽談塞班賭場執照，為日本 IR 鋪路
 
-🇵🇭 菲律賓 GP／平台
-01 GameZone 以 Jili 遊戲館藏為主打推廣（商業稿）
-02 📦 PAGCOR 與 IKON 合作，協助 Casino Filipino 員工赴 Wynn Al Marjan 就業
+🇵🇭 動態：菲律賓 GP／平台
+01 🔁 GameZone × Shake, Rattle, and Roll 推出 27 夜短篇恐怖劇與 8 款遊戲
+02 🔁 PAGCOR 主席談 Atlas Casino 開幕：實體賭場仍有吸引力
 
 📊 市場數據 & 趨勢
-01 巴西政府數據：禁令後每日送請封鎖的網站由 146 個增至 1,185 個
-02 BetBlocker 調查：近四成未授權網站使用者沒有查過執照
+01 Kalshi 向法院報告：紐約州用戶占未平倉部位 28%
+02 義大利 11 月虛擬賭注投注額破 5.1 億歐元，payout 86.36%
 
 📝 品質備註（本次爬找判斷）
-1. 週日窗內候選偏少，共收 10 則；Slot 窗內新作僅 2 款（Mad Santa 為週報首見、Bursting Crowns 20 無新聞稿），Sugar Mania 8000 2 為庫存補位，資料不足。
-2. 來源異常：BigWinBoard、JILI／Yellow Bat／OMNIPLAY／FA CHAI 官網與 iGamingToday 等 Firecrawl 列表頁失敗（Firecrawl 回報 /v1 已棄用，需改 /v2），第一級 N+1 候選可能因此漏抓；本次查證改用 /v2 手動呼叫，僅用 1 次。
-3. 衝刺級額度（292 次）因窗內新聞少、免費 page_meta 多半夠用，只用了約 1 次，點數未用完。
+1. 抓取異常：harvest 的 Firecrawl 列表頁全數失敗（API v1 已停用，需改 /v2/scrape）；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作也抓取失敗。今天 Firecrawl 預算 688 次幾乎未用，不是真實淡季。
+2. 週一窗內新作僅 SlotsLaunch 12 款，多數只有上線日、無機制資料；Slot 以 12/10 的 2 款補位，4 款資料不足列精簡卡片，第一級 N+1 為 0 款。
+3. 疑似重疊：GameZone SRR（12/11）、Atlas Casino（12/10）、Prize Pursuit（12/11）皆有新進展，標 🔁 收錄；IG Group Underdog 因超過 3 天保鮮期剔除。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（58 天）、GiocoNews（44 天）、JILI 官網新作（25 天）、OMNIPLAY（尊博）官網新作（13 天）、YellowBat（12 天） 等 9 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（59 天）、GiocoNews（45 天）、JILI 官網新作（26 天）、OMNIPLAY（尊博）官網新作（14 天）、YellowBat（13 天） 等 9 個；請檢查網址或改抓取方式
