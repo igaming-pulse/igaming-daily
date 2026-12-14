@@ -1,35 +1,38 @@
-🎰 iGaming 市場日報 2026-12-14（週一）
-🎰 Slot 6 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
+🎰 iGaming 市場日報 2026-12-15（週二）
+🎰 Slot 6 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Gold Mine Express（TaDa Gaming）：火車橫越盤面收集現金，Base Game 就觸發
-・菲律賓：GameZone 與 SRR 聯名 27 夜短篇恐怖劇；PAGCOR 主席談 Atlas Casino 開幕
-・市場：亞塞拜然草案禁 21 歲以下進賭場、限制廣告；Kalshi 紐約占未平倉 28%
+・Ready Play Gaming《Tarzan Reel Crash》：Base Game 疊加 Crash 飛機層
+・菲律賓眾議員 Gomez 提全面禁止線上賭博法案（HB 3766），仍在委員會階段
+・Morgan Stanley 預估澳門 2027 GGR 年減 3%，與政府預估相反
 
 🎰 Slot 新遊戲
-01 [原創] 📦 Gold Mine Express – TaDa Gaming
-02 [原創] 📦 Winter Hot Sevens – Evoplay
-・換皮／資料不足：Great Great Ghosts、The Reindeer Express、Power Strike Power Balls、Rakin' Bacon! Ultra
+01 [原創] Tarzan Reel Crash – Ready Play Gaming
+・換皮／資料不足：Rowdy Rabbits Collect & Win、Wolf It Up! Howlin' Wheel、Eclipse Princess、Fender & Bender ClusterBreaker、Wasted
 
 🕹️ 非 Slot 新內容
-01 🔁 BetGames 專訪：Prize Pursuit 保留真人主持
+01 Pump+ – Pragmatic Play
+02 CrashX – BC.GAME
 
 🤝 動態：主流 GP／平台
-01 亞塞拜然提出賭場管制草案：21 歲以下禁入、廣告限制
-02 日本 Spicy Company 洽談塞班賭場執照，為日本 IR 鋪路
+01 Light & Wonder《Kong: Skull Island》在 Caesars 線上平台獨家首發
+02 Wazdan 經 Agreegain 擴大英國布局
+03 Peter & Sons 經 win2day 進入奧地利
 
 🇵🇭 動態：菲律賓 GP／平台
-01 🔁 GameZone × Shake, Rattle, and Roll 推出 27 夜短篇恐怖劇與 8 款遊戲
-02 🔁 PAGCOR 主席談 Atlas Casino 開幕：實體賭場仍有吸引力
+01 菲律賓眾議員 Richard Gomez 提案全面禁止線上賭博
+02 FBM 在菲律賓與墨西哥推出四款 Lucky Wheel 老虎機
+03 DFNN：未經授權的投資揭露影響洽談
 
 📊 市場數據 & 趨勢
-01 Kalshi 向法院報告：紐約州用戶占未平倉部位 28%
-02 義大利 11 月虛擬賭注投注額破 5.1 億歐元，payout 86.36%
+01 Morgan Stanley 下調澳門博彩業看法，預估 2027 年 GGR 年減 3%
+02 西班牙評估報告：廣告限制讓新註冊月流量減少約 58%
+03 紐約州 11 月賭場收入 1.874 億美元，年增 221.4%
 
 📝 品質備註（本次爬找判斷）
-1. 抓取異常：harvest 的 Firecrawl 列表頁全數失敗（API v1 已停用，需改 /v2/scrape）；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作也抓取失敗。今天 Firecrawl 預算 688 次幾乎未用，不是真實淡季。
-2. 週一窗內新作僅 SlotsLaunch 12 款，多數只有上線日、無機制資料；Slot 以 12/10 的 2 款補位，4 款資料不足列精簡卡片，第一級 N+1 為 0 款。
-3. 疑似重疊：GameZone SRR（12/11）、Atlas Casino（12/10）、Prize Pursuit（12/11）皆有新進展，標 🔁 收錄；IG Group Underdog 因超過 3 天保鮮期剔除。
+1. 窗內 Slot 新作多為資料不足或換皮，第一、二級只有 1 款，其餘放精簡卡片；庫存 B1 兩款因無玩法資料未補。
+2. harvest 的 Firecrawl 列表頁全數失敗（/v1/scrape 已棄用，需改 /v2）；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作抓取失敗，Slot 覆蓋可能偏低。
+3. 今日無 EEZE 消息，未收；菲律賓平台（BingoPlus 等）窗內無新聞，僅收 3 則政策／廠商／財務。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（59 天）、GiocoNews（45 天）、JILI 官網新作（26 天）、OMNIPLAY（尊博）官網新作（14 天）、YellowBat（13 天） 等 9 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（60 天）、GiocoNews（46 天）、JILI 官網新作（27 天）、OMNIPLAY（尊博）官網新作（15 天）、YellowBat（14 天） 等 9 個；請檢查網址或改抓取方式

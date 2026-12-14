@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-15",
+ "md": "state/2026-12-15-igaming-report.md",
+ "html": "reports/2026-12-15.html",
+ "items": 17,
+ "counts": {
+  "cat1": 6,
+  "cat2": 2,
+  "cat3": 3,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 40,
+  "ok": 39,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 0,
+  "images": 17
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-01 Tarzan Reel Crash – Read｜微創新 32 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）",
+  "cat3-03 Peter & Sons 經 win2day 進｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/14/219843/supplier-deals-win2day-st8-agreegain/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 25 → 23（程式依來源連結去重計算）"
+ ]
+}

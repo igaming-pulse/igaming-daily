@@ -61,37 +61,54 @@
     }
    ],
    "key": "10wildcrownbellpower|redstone"
+  },
+  {
+   "cat": "cat1",
+   "title": "African Thunder King",
+   "gp": "TaDa Gaming",
+   "b": 6,
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/tada-gaming/african-thunder-king",
+     "published": "2026-12-15 00:00"
+    }
+   ],
+   "key": "africanthunderking|tadagaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Jingle King Jackpot",
+   "gp": "TaDa Gaming",
+   "b": 6,
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/tada-gaming/jingle-king-jackpot",
+     "published": "2026-12-15 00:00"
+    }
+   ],
+   "key": "jinglekingjackpot|tadagaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "3 Crowned Pots X-MAS",
+   "gp": "ONLYPLAY",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/14/127718-onlyplay-launches-3-crowned-pots-xmas-and-4-royal-pots-xmas-for-the-holiday-season",
+     "published": "2026-12-14 19:00"
+    }
+   ],
+   "key": "3crownedpotsxmas|onlyplay"
   }
  ],
  "others": [
-  {
-   "cat": "cat2",
-   "title": "ONLYPLAY 推出 4 Royal Pots X-MAS 與 3 Crowned Pots X-MAS",
-   "b": 1,
-   "first_seen": "2026-12-11",
-   "sources": [
-    {
-     "name": "Focus Gaming News",
-     "url": "https://focusgn.com/onlyplay-christmas-slots",
-     "published": "2026-12-10 19:07"
-    }
-   ],
-   "key": "onlyplay推出4royalpotsxmas與3crownedpotsxmas|"
-  },
-  {
-   "cat": "cat3",
-   "title": "IG Group 完成收購 Underdog，價值降至約 9 億美元",
-   "b": 1,
-   "first_seen": "2026-12-11",
-   "sources": [
-    {
-     "name": "SBC News",
-     "url": "https://sbcnews.co.uk/latestnews/2026/12/10/ig-group-completes-underdog-acquistion/",
-     "published": "2026-12-10 23:39"
-    }
-   ],
-   "key": "iggroup完成收購underdog價值降至約9億美元|"
-  },
   {
    "cat": "cat4",
    "title": "PAGCOR 與 IKON 合作安置 Casino Filipino 員工赴 Wynn Al Marjan",
@@ -104,114 +121,51 @@
     }
    ],
    "key": "pagcor與ikon合作安置casinofilipino員工赴wynnalmarjan|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Hell Walk — VoltPlay",
+   "b": 1,
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/14/127747-voltplay-launches-hell-walk-crash-game-with-quantum-resistant-security-retro-pixel-art",
+     "published": "2026-12-15 00:25"
+    }
+   ],
+   "key": "hellwalkvoltplay|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Backseat Gaming 與 St8 合作擴大全球觸及",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "G3 Newswire",
+     "url": "https://g3newswire.com/backseat-gaming-partners-with-st8-to-further-increase-global-reach/",
+     "published": "2026-12-14 21:28"
+    }
+   ],
+   "key": "backseatgaming與st8合作擴大全球觸及|"
+  },
+  {
+   "cat": "cat5",
+   "title": "Mohegan 2026 財年營收 17.4 億美元",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "Gaming Intelligence",
+     "url": "https://www.gamingintelligence.com/finance/239810-mohegan-revenue-climbs-to-1-74-billion-in-fy-2026/",
+     "published": "2026-12-14 17:45"
+    }
+   ],
+   "key": "mohegan2026財年營收174億美元|"
   }
  ],
  "history": [
-  {
-   "key": "merrymultipliersdreamdrop|relaxgaming",
-   "date": "2026-11-14",
-   "cat": "cat1",
-   "title": "Merry Multipliers Dream Drop",
-   "gp": "Relax Gaming"
-  },
-  {
-   "key": "thecollector|betsoft",
-   "date": "2026-11-14",
-   "cat": "cat1",
-   "title": "THE COLLECTOR",
-   "gp": "Betsoft"
-  },
-  {
-   "key": "sharkpark|thunderkick",
-   "date": "2026-11-14",
-   "cat": "cat1",
-   "title": "Shark Park",
-   "gp": "Thunderkick"
-  },
-  {
-   "key": "readyplaygaming以blaznbuffaloreelcrash推廣slotcrash混合玩法|",
-   "date": "2026-11-14",
-   "cat": "cat2",
-   "title": "Ready Play Gaming 以 Blaz'n Buffalo Reel Crash 推廣 Slot＋Crash 混合玩法",
-   "gp": ""
-  },
-  {
-   "key": "smartsoft強調jetxballoonplinkox的玩法創新|",
-   "date": "2026-11-14",
-   "cat": "cat2",
-   "title": "SmartSoft 強調 JetX、Balloon、PlinkoX 的玩法創新",
-   "gp": ""
-  },
-  {
-   "key": "義大利forzaitalia修正案擬把賓果獎金訂在售價7075|",
-   "date": "2026-11-14",
-   "cat": "cat2",
-   "title": "義大利 Forza Italia 修正案擬把賓果獎金訂在售價 70%–75%",
-   "gp": ""
-  },
-  {
-   "key": "betfury推出turbobet單次最多100000注|",
-   "date": "2026-11-14",
-   "cat": "cat3",
-   "title": "BetFury 推出 Turbo Bet，單次最多 100,000 注",
-   "gp": ""
-  },
-  {
-   "key": "tadagaming檢討sigmaworld加碼slot在地化內容與goldmineexpress成績|",
-   "date": "2026-11-14",
-   "cat": "cat3",
-   "title": "TaDa Gaming 檢討 SiGMA World：加碼 Slot、在地化內容與 Gold Mine Express 成績",
-   "gp": ""
-  },
-  {
-   "key": "stake加拿大負責人阿爾伯塔10月上線後數千名玩家註冊|",
-   "date": "2026-11-14",
-   "cat": "cat3",
-   "title": "Stake 加拿大負責人：阿爾伯塔 10 月上線後數千名玩家註冊",
-   "gp": ""
-  },
-  {
-   "key": "yellowbatgaming與bingoplus合作開發本地題材遊戲首款為reynaahas|",
-   "date": "2026-11-14",
-   "cat": "cat4",
-   "title": "Yellow Bat Gaming 與 BingoPlus 合作開發本地題材遊戲，首款為 Reyna Ahas",
-   "gp": ""
-  },
-  {
-   "key": "philweb第三季營收年增1529數位解決方案占比635|",
-   "date": "2026-11-14",
-   "cat": "cat4",
-   "title": "PhilWeb 第三季營收年增 152.9%，數位解決方案占比 63.5%",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus在lavieresortcasinomanila開設賓果廳|",
-   "date": "2026-11-14",
-   "cat": "cat4",
-   "title": "BingoPlus 在 LaVie Resort & Casino Manila 開設賓果廳",
-   "gp": ""
-  },
-  {
-   "key": "softswiss發布第五版igaming趨勢報告ai進入正式營運即時監理成形|",
-   "date": "2026-11-14",
-   "cat": "cat5",
-   "title": "SOFTSWISS 發布第五版 iGaming 趨勢報告：AI 進入正式營運、即時監理成形",
-   "gp": ""
-  },
-  {
-   "key": "義大利astrocgia報告2025年線上slot投注額約4997億歐元|",
-   "date": "2026-11-14",
-   "cat": "cat5",
-   "title": "義大利 As.Tro-CGIA 報告：2025 年線上 Slot 投注額約 499.7 億歐元",
-   "gp": ""
-  },
-  {
-   "key": "bragg第三季營收年減23至2060萬歐元調整後ebitda降33|",
-   "date": "2026-11-14",
-   "cat": "cat5",
-   "title": "Bragg 第三季營收年減 23% 至 2,060 萬歐元，調整後 EBITDA 降 33%",
-   "gp": ""
-  },
   {
    "key": "supergems5000|5ggames",
    "date": "2026-11-15",
@@ -3626,6 +3580,125 @@
    "date": "2026-12-14",
    "cat": "cat5",
    "title": "義大利 11 月虛擬賭注投注額破 5.1 億歐元",
+   "gp": ""
+  },
+  {
+   "key": "tarzanreelcrash|readyplaygaming",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Tarzan Reel Crash",
+   "gp": "Ready Play Gaming"
+  },
+  {
+   "key": "rowdyrabbitscollectwin|playngo",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Rowdy Rabbits Collect & Win",
+   "gp": "Play'n GO"
+  },
+  {
+   "key": "wolfituphowlinwheel|inspiredentertainment",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Wolf It Up! Howlin' Wheel",
+   "gp": "Inspired Entertainment"
+  },
+  {
+   "key": "eclipseprincess|hacksawgaming",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Eclipse Princess",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "fenderbenderclusterbreaker|relaxgaming",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Fender & Bender ClusterBreaker",
+   "gp": "Relax Gaming"
+  },
+  {
+   "key": "wasted|nolimitcity",
+   "date": "2026-12-15",
+   "cat": "cat1",
+   "title": "Wasted",
+   "gp": "Nolimit City"
+  },
+  {
+   "key": "pumppragmaticplay|",
+   "date": "2026-12-15",
+   "cat": "cat2",
+   "title": "Pump+ — Pragmatic Play",
+   "gp": ""
+  },
+  {
+   "key": "crashxbcgame|",
+   "date": "2026-12-15",
+   "cat": "cat2",
+   "title": "CrashX — BC.GAME",
+   "gp": ""
+  },
+  {
+   "key": "lightwonderkongskullisland在caesars線上平台獨家首發|",
+   "date": "2026-12-15",
+   "cat": "cat3",
+   "title": "Light & Wonder《Kong: Skull Island》在 Caesars 線上平台獨家首發",
+   "gp": ""
+  },
+  {
+   "key": "wazdan經agreegain擴大英國布局|",
+   "date": "2026-12-15",
+   "cat": "cat3",
+   "title": "Wazdan 經 Agreegain 擴大英國布局",
+   "gp": ""
+  },
+  {
+   "key": "petersons經win2day進入奧地利|",
+   "date": "2026-12-15",
+   "cat": "cat3",
+   "title": "Peter & Sons 經 win2day 進入奧地利",
+   "gp": ""
+  },
+  {
+   "key": "菲律賓眾議員richardgomez提案全面禁止線上賭博|",
+   "date": "2026-12-15",
+   "cat": "cat4",
+   "title": "菲律賓眾議員 Richard Gomez 提案全面禁止線上賭博",
+   "gp": ""
+  },
+  {
+   "key": "fbm在菲律賓與墨西哥推出四款luckywheel老虎機|",
+   "date": "2026-12-15",
+   "cat": "cat4",
+   "title": "FBM 在菲律賓與墨西哥推出四款 Lucky Wheel 老虎機",
+   "gp": ""
+  },
+  {
+   "key": "dfnn未經授權的投資揭露影響洽談|",
+   "date": "2026-12-15",
+   "cat": "cat4",
+   "title": "DFNN：未經授權的投資揭露影響洽談",
+   "gp": ""
+  },
+  {
+   "key": "morganstanley下調澳門博彩業看法預估2027年ggr年減3|",
+   "date": "2026-12-15",
+   "cat": "cat5",
+   "title": "Morgan Stanley 下調澳門博彩業看法，預估 2027 年 GGR 年減 3%",
+   "gp": ""
+  },
+  {
+   "key": "西班牙評估報告廣告限制讓新註冊月流量減少約58|",
+   "date": "2026-12-15",
+   "cat": "cat5",
+   "title": "西班牙評估報告：廣告限制讓新註冊月流量減少約 58%",
+   "gp": ""
+  },
+  {
+   "key": "紐約州11月賭場收入1874億美元年增2214|",
+   "date": "2026-12-15",
+   "cat": "cat5",
+   "title": "紐約州 11 月賭場收入 1.874 億美元，年增 221.4%",
    "gp": ""
   }
  ],
