@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-16",
+ "md": "state/2026-12-16-igaming-report.md",
+ "html": "reports/2026-12-16.html",
+ "items": 24,
+ "counts": {
+  "cat1": 10,
+  "cat2": 3,
+  "cat3": 5,
+  "cat4": 4,
+  "cat5": 2
+ },
+ "links": {
+  "checked": 61,
+  "ok": 59,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 0,
+  "images": 24
+ },
+ "errors": [],
+ "warnings": [
+  "總量｜共 24 則，超過上限 22",
+  "cat1-04 Bass Cash X UP Cashingo ｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/press-release/2026/12/15/219943/games-global-alchemy-gaming-bass-cash-x-up-cashingo/",
+  "cat3-01 TaDa Gaming 與 Mexico 的 J｜來源連結無法自動驗證（403，多半是網站擋機器人）：iGaming Brazil https://igamingbrazil.com/online/2026/12/15/tada-gaming-acelera-crescimento-no-mexico-em-parceria-com-a-juegalotto/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 30 → 37（程式依來源連結去重計算）"
+ ]
+}

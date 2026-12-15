@@ -1,38 +1,45 @@
-🎰 iGaming 市場日報 2026-12-15（週二）
-🎰 Slot 6 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-16（週三）
+🎰 Slot 10 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 5 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Ready Play Gaming《Tarzan Reel Crash》：Base Game 疊加 Crash 飛機層
-・菲律賓眾議員 Gomez 提全面禁止線上賭博法案（HB 3766），仍在委員會階段
-・Morgan Stanley 預估澳門 2027 GGR 年減 3%，與政府預估相反
+・Spin O'Reely Gigablox／Yggdrasil：Base Game 每轉保證出現 Gigablox 大符號
+・DigiPlus 脫鉤電子錢包後獲客變貴，轉向留存；PAGCOR 試行無現金錢包
+・西班牙 Q3 線上 GGR +14.1%，老虎機占 43.5%、年增 25.4%
 
 🎰 Slot 新遊戲
-01 [原創] Tarzan Reel Crash – Ready Play Gaming
-・換皮／資料不足：Rowdy Rabbits Collect & Win、Wolf It Up! Howlin' Wheel、Eclipse Princess、Fender & Bender ClusterBreaker、Wasted
+01 [原創] Spin O'Reely Gigablox – Yggdrasil
+02 [原創] African Thunder King – TaDa Gaming
+03 [原創] El Dogo Street Ball – Yggdrasil
+04 [原創] Bass Cash X UP Cashingo – Games Global
+05 [原創] Shocked – Popiplay
+・換皮／資料不足：Leprechaun's Jackpots、Flame Star Fortune X-MAS、Book of Dino、Jingle King Jackpot、Lion Cash Supreme
 
 🕹️ 非 Slot 新內容
-01 Pump+ – Pragmatic Play
-02 CrashX – BC.GAME
+01 Christmas Hop – GoldenRace
+02 Chicken Slalom／Santa Astronaut – BetOnGames
+03 Virtual Host Quantum Roulette – Playtech Live
 
 🤝 動態：主流 GP／平台
-01 Light & Wonder《Kong: Skull Island》在 Caesars 線上平台獨家首發
-02 Wazdan 經 Agreegain 擴大英國布局
-03 Peter & Sons 經 win2day 進入奧地利
+01 TaDa Gaming × JuegaLotto（墨西哥）
+02 Delaware North 擴大與 Aristocrat 合作（Ember Casino）
+03 CP Games 更名 Compass Gaming
+04 EveryMatrix × Mohegan Digital（Fantasma Games）
+05 Playtech × Sunbet（南非）
 
 🇵🇭 動態：菲律賓 GP／平台
-01 菲律賓眾議員 Richard Gomez 提案全面禁止線上賭博
-02 FBM 在菲律賓與墨西哥推出四款 Lucky Wheel 老虎機
-03 DFNN：未經授權的投資揭露影響洽談
+01 GameZone 上架 Google Play
+02 📦（12/14）DigiPlus 轉向留存
+03 PAGCOR 無現金錢包試行
+04 Arden Consult：管制過度恐推向離岸
 
 📊 市場數據 & 趨勢
-01 Morgan Stanley 下調澳門博彩業看法，預估 2027 年 GGR 年減 3%
-02 西班牙評估報告：廣告限制讓新註冊月流量減少約 58%
-03 紐約州 11 月賭場收入 1.874 億美元，年增 221.4%
+01 羅馬尼亞無牌業者占 GGR 64%（FEDBET 研究）
+02 西班牙 Q3 線上 GGR 4.6 億歐元 +14.1%
 
 📝 品質備註（本次爬找判斷）
-1. 窗內 Slot 新作多為資料不足或換皮，第一、二級只有 1 款，其餘放精簡卡片；庫存 B1 兩款因無玩法資料未補。
-2. harvest 的 Firecrawl 列表頁全數失敗（/v1/scrape 已棄用，需改 /v2）；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作抓取失敗，Slot 覆蓋可能偏低。
-3. 今日無 EEZE 消息，未收；菲律賓平台（BingoPlus 等）窗內無新聞，僅收 3 則政策／廠商／財務。
+1. 第一級（N+1）0 款；Slot 皆為第二級或第三級。多數款式 RTP／波動查 SlotsLaunch 與媒體稿仍無，寫未公布。
+2. 抓取異常：Firecrawl 仍呼叫 /v1（官方已改 /v2），iGamingToday 與 3 個輪掃列表頁失敗；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作解析失敗。第三層 WebSearch 結果偏薄，本日未用 Firecrawl。
+3. 總量 24 則（含 5 款精簡卡片）超過 22 則上限警告；EEZE 當日無獨立消息，El Dogo Street Ball 已列 Slot 區。DigiPlus 留存稿主來源 12/14，標 📦。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（60 天）、GiocoNews（46 天）、JILI 官網新作（27 天）、OMNIPLAY（尊博）官網新作（15 天）、YellowBat（14 天） 等 9 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（61 天）、GiocoNews（47 天）、JILI 官網新作（28 天）、OMNIPLAY（尊博）官網新作（16 天）、YellowBat（15 天） 等 8 個；請檢查網址或改抓取方式

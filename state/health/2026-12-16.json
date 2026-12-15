@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-16",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（61 天）、GiocoNews（47 天）、JILI 官網新作（28 天）、OMNIPLAY（尊博）官網新作（16 天）、YellowBat（15 天） 等 8 個；請檢查網址或改抓取方式"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 1049,
+   "plan": 1000,
+   "period_end": "2027-01-14",
+   "today_use": 0,
+   "daily_use": 3,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 29,
+   "need_until_reset": 87
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 35,
+   "remaining": 1049,
+   "period_end": "2027-01-14",
+   "days_to_reset": 29,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 5,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 110,
+   "failed_today": [
+    "YellowBat",
+    "Gamingsoft Blog",
+    "GiocoNews",
+    "BigWinBoard 新作列表",
+    "Yellow Bat 官網新作",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "FA CHAI 官網新作",
+    "iGamingToday",
+    "Gambling Research Australia",
+    "Australian Gambling Research Centre",
+    "SLEC Africa Insights"
+   ],
+   "streak_3d": [
+    "BigWinBoard 新作列表",
+    "GiocoNews",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "YellowBat",
+    "Yellow Bat 官網新作",
+    "iGamingToday",
+    "FA CHAI 官網新作"
+   ]
+  },
+  "candidates": {
+   "today": 578,
+   "median_same_type": 463,
+   "basis_days": 5,
+   "type": "平日窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 3,
+   "fixes": 1
+  }
+ }
+}

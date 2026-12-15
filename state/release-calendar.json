@@ -32,7 +32,7 @@
 "gp": "Amusnet",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "100luckywildshotmysterypotamusnet": {
 "name": "100 Lucky Wilds Hot Mystery Pot",
@@ -53,7 +53,7 @@
 "gp": "Felix Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "10wildcrownbellpowerredstone": {
 "name": "10 Wild Crown Bell Power",
@@ -102,7 +102,7 @@
 "gp": "Amusnet",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "243phoenixrespiniceexcellentreel": {
 "name": "243 Phoenix Respin Ice",
@@ -207,7 +207,7 @@
 "gp": "Play'n GO",
 "release": "2027-01-07",
 "source": "Play'n GO",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "3immortalteaspowerblitzhotrisegames": {
 "name": "3 Immortal Teas Power Blitz",
@@ -454,6 +454,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-04"
 },
+"adventuremeowrb7": {
+"name": "Adventure Meow",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "aeromastersturbogames": {
 "name": "Aeromasters",
 "gp": "Turbo Games",
@@ -466,7 +473,7 @@
 "gp": "TaDa Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "aladdinswishes2rtgslots": {
 "name": "Aladdin's Wishes 2",
@@ -474,6 +481,13 @@
 "release": "2026-11-25",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-26"
+},
+"alienfarmrb7": {
+"name": "Alien Farm",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "allaboardpolarexpressgamingcorps": {
 "name": "All-Aboard: Polar Express",
@@ -487,7 +501,7 @@
 "gp": "Amusnet",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "amazingbuildernutcrackerspinplaygames": {
 "name": "Amazing Builder Nutcracker",
@@ -501,7 +515,7 @@
 "gp": "Gaming Corps",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "ammitunderworldwishbone": {
 "name": "Ammit Underworld",
@@ -509,6 +523,27 @@
 "release": "2026-11-25",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-26"
+},
+"apollosrichesrb7": {
+"name": "Apollo's Riches",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
+"aquafortunerb7": {
+"name": "Aqua Fortune",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
+"aquaworldfancyrb7": {
+"name": "Aqua World Fancy",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "arcaderaiderbullsharkgames": {
 "name": "Arcade Raider",
@@ -531,12 +566,26 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-27"
 },
+"aztecplinkorb7": {
+"name": "Aztec Plinko",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "aztectempleawakeningadvantplay": {
 "name": "Aztec: Temple Awakening",
 "gp": "Advantplay",
 "release": "2026-11-30",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-01"
+},
+"balloonblastrb7": {
+"name": "Balloon Blast",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "balloonrushurgentgames": {
 "name": "Balloon Rush",
@@ -573,6 +622,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-11"
 },
+"beachheadrb7": {
+"name": "Beach Head",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "bellbang3oaksgaming": {
 "name": "Bell Bang",
 "gp": "3 Oaks Gaming",
@@ -585,7 +641,7 @@
 "gp": "Play'n GO",
 "release": "2026-12-10",
 "source": "Play'n GO",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "bewareofbearthunderkick": {
 "name": "Beware of Bear",
@@ -697,7 +753,7 @@
 "gp": "Swintt",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "bookoftransylvaniahollegames": {
 "name": "Book of Transylvania",
@@ -739,7 +795,7 @@
 "gp": "Galaxsys",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "bulders7ringsgaming": {
 "name": "Bulders",
@@ -837,7 +893,7 @@
 "gp": "FAZI",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "chillidoublechristmasredstone": {
 "name": "Chilli Double Christmas",
@@ -874,12 +930,26 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-10"
 },
+"christmasfortunerb7": {
+"name": "Christmas Fortune",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "christmasgoldheistplayngo": {
 "name": "Christmas Gold Heist",
 "gp": "Play'n GO",
 "release": "2026-11-24",
 "source": "Play'n GO",
 "seen": "2026-12-01"
+},
+"christmasholidayrb7": {
+"name": "Christmas Holiday",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "christmaspotsofgoldexpressgoldblitzgameburgerstudios": {
 "name": "Christmas Pots of Gold Express Gold Blitz",
@@ -914,7 +984,7 @@
 "gp": "Dragon Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "cleopatrasfirepopiplay": {
 "name": "Cleopatra's Fire",
@@ -956,7 +1026,7 @@
 "gp": "Amusnet",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "coinpandamaxxilabs": {
 "name": "Coin Panda",
@@ -1215,14 +1285,14 @@
 "gp": "Hacksaw Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "eldogostreetballeeze": {
 "name": "El Dogo Streetball",
 "gp": "Eeze",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "electricchipextremexmasskywind": {
 "name": "Electric Chip Extreme Xmas",
@@ -1285,7 +1355,7 @@
 "gp": "Gaming Corps",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "expressfortunesurgeboominggames": {
 "name": "Express Fortune Surge",
@@ -1313,7 +1383,7 @@
 "gp": "Relax Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "festadocarameloslotmart": {
 "name": "Festa do Caramelo",
@@ -1376,7 +1446,7 @@
 "gp": "Onlyplay",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "flipthebirdchaosclinic": {
 "name": "Flip The Bird",
@@ -1474,7 +1544,7 @@
 "gp": "Degen Studios",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "gangsteritosversusbattlegalaxsys": {
 "name": "Gangsteritos: Versus Battle",
@@ -1560,6 +1630,20 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-27"
 },
+"goblinaztecrb7": {
+"name": "Goblin Aztec",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
+"godofegyptrb7": {
+"name": "God of Egypt",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "goldblitzinfinitefortunefactorystudios": {
 "name": "Gold Blitz Infinite",
 "gp": "Fortune Factory Studios",
@@ -1593,7 +1677,7 @@
 "gp": "5G Games",
 "release": "2026-11-25",
 "source": "5G Games 官網新作",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "goldenfruitcoinrfranco": {
 "name": "Golden Fruitcoin",
@@ -1609,6 +1693,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-20"
 },
+"goldenrush168rb7": {
+"name": "Golden Rush 168",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "goldentillxmaselagames": {
 "name": "Golden Till Xmas",
 "gp": "ElaGames",
@@ -1621,7 +1712,7 @@
 "gp": "Slotopia",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "goldoceanicafortune1spin4win": {
 "name": "Gold Oceanica Fortune",
@@ -1845,7 +1936,7 @@
 "gp": "Greentube",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "icefishergalaxsys": {
 "name": "Ice Fisher",
@@ -1866,7 +1957,7 @@
 "gp": "CT Interactive",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "jingledeluxe7airdice": {
 "name": "Jingle Deluxe 7",
@@ -1887,7 +1978,7 @@
 "gp": "TaDa Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "jinglereelscaletagaming": {
 "name": "Jingle Reels",
@@ -2085,6 +2176,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-04"
 },
+"luckychickenrb7": {
+"name": "Lucky Chicken",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "luckycubabracadabra": {
 "name": "Lucky Cub",
 "gp": "AbraCadabra",
@@ -2160,7 +2258,7 @@
 "gp": "5G Games",
 "release": "2026-12-09",
 "source": "5G Games 官網新作",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "mahjongreelsdeluxemicrogaming": {
 "name": "Mahjong Reels Deluxe",
@@ -2342,7 +2440,7 @@
 "gp": "Amusnet",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "mythologymedusaaxolotlgames": {
 "name": "Mythology: Medusa",
@@ -2524,7 +2622,7 @@
 "gp": "Play'n GO",
 "release": "2026-12-17",
 "source": "Play'n GO",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "pigsontherunpopiplay": {
 "name": "Pigs on the Run",
@@ -2755,7 +2853,7 @@
 "gp": "Play'n GO",
 "release": "2026-12-15",
 "source": "Play'n GO",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "royallinktadagaming": {
 "name": "Royal Link",
@@ -2769,7 +2867,7 @@
 "gp": "PG Soft",
 "release": "2026-11-24",
 "source": "PG Soft 官網新作",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "royalnudgedreamspin": {
 "name": "Royal Nudge",
@@ -3023,6 +3121,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-20"
 },
+"sk8sk8goldrb7": {
+"name": "Sk8Sk8 Gold",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "skullbayrichesarrr": {
 "name": "Skull Bay Riches",
 "gp": "Arrr!",
@@ -3049,7 +3154,14 @@
 "gp": "PG Soft",
 "release": "2026-12-07",
 "source": "PG Soft 官網新作",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
+},
+"slothdeliveryrb7": {
+"name": "Sloth Delivery",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "smoremallowswildsurgepearfiction": {
 "name": "Smore Mallows Wild Surge",
@@ -3085,6 +3197,13 @@
 "release": "2026-12-10",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-11"
+},
+"spiderwebrb7": {
+"name": "Spider Web",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "spinfluencertriavgaming": {
 "name": "Spinfluencer",
@@ -3135,12 +3254,26 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-26"
 },
+"streetpartyrb7": {
+"name": "Street Party",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "strikingblitzpoweruprunningwinsfugaso": {
 "name": "Striking Blitz: Power Up Running Wins",
 "gp": "Fugaso",
 "release": "2026-11-26",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-27"
+},
+"subwayrunnerrb7": {
+"name": "Subway Runner",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "sugarmania80002microgaming": {
 "name": "Sugar Mania 8000 2",
@@ -3162,6 +3295,20 @@
 "release": "2026-11-19",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-20"
+},
+"summerfruitsrb7": {
+"name": "Summer Fruits",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
+"summerwaverb7": {
+"name": "Summer Wave",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "sunofthenilejackpottiptop": {
 "name": "Sun of the Nile Jackpot",
@@ -3198,6 +3345,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-04"
 },
+"sweetbakerybonanzarb7": {
+"name": "Sweet Bakery Bonanza",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "sweetbonanzaxmas2500pragmaticplay": {
 "name": "Sweet Bonanza Xmas 2500",
 "gp": "Pragmatic Play",
@@ -3211,6 +3365,13 @@
 "release": "2026-12-02",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-03"
+},
+"swordclashrb7": {
+"name": "Sword Clash",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "take5deluxegamomat": {
 "name": "Take 5 Deluxe",
@@ -3275,6 +3436,13 @@
 "source": "Play'n GO",
 "seen": "2026-12-03"
 },
+"thehunterrb7": {
+"name": "The Hunter",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "thejokeresshohohoplaytech": {
 "name": "The Jokeress Ho Ho Ho",
 "gp": "Playtech",
@@ -3288,6 +3456,20 @@
 "release": "2026-11-19",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-20"
+},
+"themoneymanhuntrb7": {
+"name": "The Money Manhunt",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
+"theoceantreasurerb7": {
+"name": "The Ocean Treasure",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "thepickaxeofdestinyr3spin": {
 "name": "The Pickaxe of Destiny",
@@ -3337,6 +3519,13 @@
 "release": "2026-12-08",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-09"
+},
+"threekingdomsrb7": {
+"name": "Three Kingdoms",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "thundercoinsxxxlplayson": {
 "name": "Thunder Coins XXXL",
@@ -3406,7 +3595,7 @@
 "gp": "PearFiction",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "treasuretrailurgentgames": {
 "name": "Treasure Trail",
@@ -3420,7 +3609,7 @@
 "gp": "R3SPIN",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "tripleactionfirewheelblueprintgaming": {
 "name": "Triple Action Fire Wheel",
@@ -3478,6 +3667,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-27"
 },
+"uncle168rb7": {
+"name": "Uncle 168",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "underwaterluckagtsoftware": {
 "name": "Underwater Luck",
 "gp": "AGT Software",
@@ -3490,7 +3686,7 @@
 "gp": "Qora Games",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "valhallacrazysummerbullsharkgames": {
 "name": "Valhalla: Crazy Summer",
@@ -3534,6 +3730,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-27"
 },
+"vikingvalhallarb7": {
+"name": "Viking Valhalla",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "volcaniclootavatarux": {
 "name": "Volcanic Loot",
 "gp": "AvatarUX",
@@ -3541,12 +3744,19 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-21"
 },
+"warriorrevengerrb7": {
+"name": "Warrior Revenger",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "wastednolimitcity": {
 "name": "Wasted",
 "gp": "Nolimit City",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "wetwillyevileye": {
 "name": "Wet Willy",
@@ -3646,6 +3856,13 @@
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-12"
 },
+"wingkwairb7": {
+"name": "Wing Kwai",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
+},
 "winstorm10ctinteractive": {
 "name": "Win Storm 10",
 "gp": "CT Interactive",
@@ -3680,6 +3897,13 @@
 "release": "2026-12-01",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-12-02"
+},
+"wizardshoprb7": {
+"name": "Wizard Shop",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 },
 "wolfpeakhotrolljackpotskingshowgames": {
 "name": "Wolf Peak Hot Roll Jackpots",
@@ -3763,7 +3987,7 @@
 "gp": "Mancala Gaming",
 "release": "2026-12-15",
 "source": "SlotsLaunch 上線日曆",
-"seen": "2026-12-15"
+"seen": "2026-12-16"
 },
 "zeusvshadespoppragmaticplay": {
 "name": "Zeus vs Hades POP",
@@ -3771,5 +3995,12 @@
 "release": "2026-11-17",
 "source": "SlotsLaunch 上線日曆",
 "seen": "2026-11-18"
+},
+"zombiewarrb7": {
+"name": "Zombie War",
+"gp": "RB7",
+"release": "2026-12-15",
+"source": "SlotsLaunch 上線日曆",
+"seen": "2026-12-16"
 }
 }

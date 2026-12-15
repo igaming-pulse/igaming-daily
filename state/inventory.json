@@ -64,36 +64,6 @@
   },
   {
    "cat": "cat1",
-   "title": "African Thunder King",
-   "gp": "TaDa Gaming",
-   "b": 6,
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/tada-gaming/african-thunder-king",
-     "published": "2026-12-15 00:00"
-    }
-   ],
-   "key": "africanthunderking|tadagaming"
-  },
-  {
-   "cat": "cat1",
-   "title": "Jingle King Jackpot",
-   "gp": "TaDa Gaming",
-   "b": 6,
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/tada-gaming/jingle-king-jackpot",
-     "published": "2026-12-15 00:00"
-    }
-   ],
-   "key": "jinglekingjackpot|tadagaming"
-  },
-  {
-   "cat": "cat1",
    "title": "3 Crowned Pots X-MAS",
    "gp": "ONLYPLAY",
    "b": 1,
@@ -106,22 +76,24 @@
     }
    ],
    "key": "3crownedpotsxmas|onlyplay"
+  },
+  {
+   "cat": "cat1",
+   "title": "10,000 X Gold（Reflex Gaming 實體機版）",
+   "gp": "4ThePlayer",
+   "b": 1,
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "name": "4ThePlayer",
+     "url": "https://www.4theplayer.com/news-game-release/4theplayer-brings-the-xcitement-to-british-gaming-venues/",
+     "published": "2026-12-15 21:00"
+    }
+   ],
+   "key": "10000xgoldreflexgaming實體機版|4theplayer"
   }
  ],
  "others": [
-  {
-   "cat": "cat4",
-   "title": "PAGCOR 與 IKON 合作安置 Casino Filipino 員工赴 Wynn Al Marjan",
-   "first_seen": "2026-12-12",
-   "sources": [
-    {
-     "name": "AGB",
-     "url": "https://agbrief.com/news/philippines/11/12/2026/pagcor-partners-with-recruiter-ikon-to-place-casino-filipino-staff-at-wynn-al-marjan-island/",
-     "published": "2026-12-11 15:29"
-    }
-   ],
-   "key": "pagcor與ikon合作安置casinofilipino員工赴wynnalmarjan|"
-  },
   {
    "cat": "cat2",
    "title": "Hell Walk — VoltPlay",
@@ -163,93 +135,51 @@
     }
    ],
    "key": "mohegan2026財年營收174億美元|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Light & Wonder Obsidian 機台在路易斯安那州首發",
+   "b": 4,
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "name": "G3 Newswire",
+     "url": "https://g3newswire.com/light-wonders-obsidian-makes-louisiana-debut-at-paragon-casino-resort/",
+     "published": "2026-12-15 21:19"
+    }
+   ],
+   "key": "lightwonderobsidian機台在路易斯安那州首發|"
+  },
+  {
+   "cat": "cat4",
+   "title": "PAGCOR：新 Bacoor 賭場是投資人信心的表現",
+   "b": 6,
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "name": "G3 Newswire",
+     "url": "https://g3newswire.com/new-bacoor-casino-is-a-vote-of-investor-confidence-according-to-pagcor/",
+     "published": "2026-12-15 18:54"
+    }
+   ],
+   "key": "pagcor新bacoor賭場是投資人信心的表現|"
+  },
+  {
+   "cat": "cat5",
+   "title": "突尼西亞 2027 年遊戲稅由 40% 升至 60%",
+   "b": 1,
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "name": "iGaming Business",
+     "url": "https://igamingbusiness.com/finance/tunisia-approves-rise-games-competitions-tax/",
+     "published": "2026-12-15 18:51"
+    }
+   ],
+   "key": "突尼西亞2027年遊戲稅由40升至60|"
   }
  ],
  "history": [
-  {
-   "key": "supergems5000|5ggames",
-   "date": "2026-11-15",
-   "cat": "cat1",
-   "title": "SUPER GEMS 5000",
-   "gp": "5G Games"
-  },
-  {
-   "key": "giftrushmergeup|bgaming",
-   "date": "2026-11-15",
-   "cat": "cat1",
-   "title": "Gift Rush Merge Up",
-   "gp": "BGaming"
-  },
-  {
-   "key": "elfrogxmascruise|bgaming",
-   "date": "2026-11-15",
-   "cat": "cat1",
-   "title": "El Frog X-Mas Cruise",
-   "gp": "BGaming"
-  },
-  {
-   "key": "vivafiesta|redrakegaming",
-   "date": "2026-11-15",
-   "cat": "cat1",
-   "title": "Viva Fiesta",
-   "gp": "Red Rake Gaming"
-  },
-  {
-   "key": "justwin|ctinteractive",
-   "date": "2026-11-15",
-   "cat": "cat1",
-   "title": "Just Win",
-   "gp": "CT Interactive"
-  },
-  {
-   "key": "義大利線上現金撲克10月投注額2477億歐元|",
-   "date": "2026-11-15",
-   "cat": "cat2",
-   "title": "義大利線上現金撲克 10 月投注額 2.477 億歐元",
-   "gp": ""
-  },
-  {
-   "key": "義大利線上賓果10月投注額2309萬歐元玩家支出636萬歐元|",
-   "date": "2026-11-15",
-   "cat": "cat2",
-   "title": "義大利線上賓果 10 月投注額 2,309 萬歐元，玩家支出 636 萬歐元",
-   "gp": ""
-  },
-  {
-   "key": "伊比利美洲彩券協會與sigma簽合作備忘錄|",
-   "date": "2026-11-15",
-   "cat": "cat3",
-   "title": "伊比利美洲彩券協會與 SiGMA 簽合作備忘錄",
-   "gp": ""
-  },
-  {
-   "key": "amusnet透過eldoradocasinoes擴大西班牙數位布局|",
-   "date": "2026-11-15",
-   "cat": "cat3",
-   "title": "Amusnet 透過 Eldoradocasino.es 擴大西班牙數位布局",
-   "gp": ""
-  },
-  {
-   "key": "原創機制比高頻換皮更重要exco以專屬機制進入阿根廷市場|",
-   "date": "2026-11-15",
-   "cat": "cat5",
-   "title": "原創機制比高頻換皮更重要：EXCO 以專屬機制進入阿根廷市場",
-   "gp": ""
-  },
-  {
-   "key": "歐洲博彩協會成員2025年對歐洲社會貢獻逾55億歐元|",
-   "date": "2026-11-15",
-   "cat": "cat5",
-   "title": "歐洲博彩協會：成員 2025 年對歐洲社會貢獻逾 55 億歐元",
-   "gp": ""
-  },
-  {
-   "key": "愛爾蘭推進1營業額社會影響基金2027年4月1日起徵收|",
-   "date": "2026-11-15",
-   "cat": "cat5",
-   "title": "愛爾蘭推進 1% 營業額社會影響基金，2027 年 4 月 1 日起徵收",
-   "gp": ""
-  },
   {
    "key": "eurekalegends|pgsoft",
    "date": "2026-11-16",
@@ -3699,6 +3629,174 @@
    "date": "2026-12-15",
    "cat": "cat5",
    "title": "紐約州 11 月賭場收入 1.874 億美元，年增 221.4%",
+   "gp": ""
+  },
+  {
+   "key": "spinoreelygigablox|yggdrasil",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Spin O'Reely Gigablox",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "africanthunderking|tadagaming",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "African Thunder King",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "eldogostreetball|yggdrasil",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "El Dogo Street Ball",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "basscashxupcashingo|gamesglobal",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Bass Cash X UP Cashingo",
+   "gp": "Games Global"
+  },
+  {
+   "key": "shocked|popiplay",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Shocked",
+   "gp": "Popiplay"
+  },
+  {
+   "key": "leprechaunsjackpots|betgames",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Leprechaun's Jackpots",
+   "gp": "BetGames"
+  },
+  {
+   "key": "flamestarfortunexmas|onlyplay",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Flame Star Fortune X-MAS",
+   "gp": "ONLYPLAY"
+  },
+  {
+   "key": "bookofdino|swintt",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Book of Dino",
+   "gp": "Swintt"
+  },
+  {
+   "key": "jinglekingjackpot|tadagaming",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Jingle King Jackpot",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "lioncashsupreme|ags",
+   "date": "2026-12-16",
+   "cat": "cat1",
+   "title": "Lion Cash Supreme",
+   "gp": "AGS"
+  },
+  {
+   "key": "christmashopgoldenrace|",
+   "date": "2026-12-16",
+   "cat": "cat2",
+   "title": "Christmas Hop — GoldenRace",
+   "gp": ""
+  },
+  {
+   "key": "chickenslalomsantaastronautbetongames|",
+   "date": "2026-12-16",
+   "cat": "cat2",
+   "title": "Chicken Slalom／Santa Astronaut — BetOnGames",
+   "gp": ""
+  },
+  {
+   "key": "virtualhostquantumrouletteplaytechlivebetflag|",
+   "date": "2026-12-16",
+   "cat": "cat2",
+   "title": "Virtual Host Quantum Roulette — Playtech Live（BetFlag）",
+   "gp": ""
+  },
+  {
+   "key": "tadagaming與juegalotto簽約進入墨西哥|",
+   "date": "2026-12-16",
+   "cat": "cat3",
+   "title": "TaDa Gaming 與 JuegaLotto 簽約進入墨西哥",
+   "gp": ""
+  },
+  {
+   "key": "delawarenorth擴大與aristocrat合作embercasino上線|",
+   "date": "2026-12-16",
+   "cat": "cat3",
+   "title": "Delaware North 擴大與 Aristocrat 合作，Ember Casino 上線",
+   "gp": ""
+  },
+  {
+   "key": "cpgames更名compassgaming|",
+   "date": "2026-12-16",
+   "cat": "cat3",
+   "title": "CP Games 更名 Compass Gaming",
+   "gp": ""
+  },
+  {
+   "key": "everymatrix與mohegandigital合作引入fantasmagames|",
+   "date": "2026-12-16",
+   "cat": "cat3",
+   "title": "EveryMatrix 與 Mohegan Digital 合作引入 Fantasma Games",
+   "gp": ""
+  },
+  {
+   "key": "playtech與南非sunbet簽供應合約|",
+   "date": "2026-12-16",
+   "cat": "cat3",
+   "title": "Playtech 與南非 Sunbet 簽供應合約",
+   "gp": ""
+  },
+  {
+   "key": "gamezone上架googleplay|",
+   "date": "2026-12-16",
+   "cat": "cat4",
+   "title": "GameZone 上架 Google Play",
+   "gp": ""
+  },
+  {
+   "key": "digiplus轉向留存獲客成本上升|",
+   "date": "2026-12-16",
+   "cat": "cat4",
+   "title": "DigiPlus 轉向留存，獲客成本上升",
+   "gp": ""
+  },
+  {
+   "key": "pagcor在casinofilipinocitystate試行無現金錢包|",
+   "date": "2026-12-16",
+   "cat": "cat4",
+   "title": "PAGCOR 在 Casino Filipino Citystate 試行無現金錢包",
+   "gp": ""
+  },
+  {
+   "key": "ardenconsult管制過度恐把玩家推向離岸站|",
+   "date": "2026-12-16",
+   "cat": "cat4",
+   "title": "Arden Consult：管制過度恐把玩家推向離岸站",
+   "gp": ""
+  },
+  {
+   "key": "fedbet研究羅馬尼亞無牌業者占64|",
+   "date": "2026-12-16",
+   "cat": "cat5",
+   "title": "FEDBET 研究：羅馬尼亞無牌業者占 64%",
+   "gp": ""
+  },
+  {
+   "key": "西班牙線上博彩q3ggr年增141|",
+   "date": "2026-12-16",
+   "cat": "cat5",
+   "title": "西班牙線上博彩 Q3 GGR 年增 14.1%",
    "gp": ""
   }
  ],
