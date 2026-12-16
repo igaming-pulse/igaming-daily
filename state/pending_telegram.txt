@@ -1,45 +1,43 @@
-🎰 iGaming 市場日報 2026-12-16（週三）
-🎰 Slot 10 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 5 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 2
+🎰 iGaming 市場日報 2026-12-17（週四）
+🎰 Slot 9 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Spin O'Reely Gigablox／Yggdrasil：Base Game 每轉保證出現 Gigablox 大符號
-・DigiPlus 脫鉤電子錢包後獲客變貴，轉向留存；PAGCOR 試行無現金錢包
-・西班牙 Q3 線上 GGR +14.1%，老虎機占 43.5%、年增 25.4%
+・5G Games《PIÑATA 2000 JACKPOT》：Pinata 系加單轉累積倍數 2x～2,000x，N+1 首選
+・BPI Vybe 用戶回報款項被轉入 Casino Plus，BPI 暫停 Vybe；PAGCOR 把 MGF 調升延後六個月
+・義大利擬設供應商強制登記，每平台每特許 2 萬歐元；巴西禁令後資金疑轉往非法市場
 
 🎰 Slot 新遊戲
-01 [原創] Spin O'Reely Gigablox – Yggdrasil
-02 [原創] African Thunder King – TaDa Gaming
-03 [原創] El Dogo Street Ball – Yggdrasil
-04 [原創] Bass Cash X UP Cashingo – Games Global
-05 [原創] Shocked – Popiplay
-・換皮／資料不足：Leprechaun's Jackpots、Flame Star Fortune X-MAS、Book of Dino、Jingle King Jackpot、Lion Cash Supreme
+01 [N+1] PIÑATA 2000 JACKPOT – 5G Games
+02 [N+1] Gangs of Doublin – DEGEN Studios
+03 [原創] Piggy Heist II – Play'n GO
+04 [原創] Gutter Kings – Triple Cherry
+・換皮／資料不足：Mystic Urns、Santa Hyper Coin、Jester Powers、El Frog X-Mas Cruise、WrathFire Coin Grid
 
 🕹️ 非 Slot 新內容
-01 Christmas Hop – GoldenRace
-02 Chicken Slalom／Santa Astronaut – BetOnGames
-03 Virtual Host Quantum Roulette – Playtech Live
+01 📦 Hell Walk – VoltPlay
+02 BC Rips – BC Game
+03 Avanti 數位荷官 Live 桌（AdmiralBet.es）
 
-🤝 動態：主流 GP／平台
-01 TaDa Gaming × JuegaLotto（墨西哥）
-02 Delaware North 擴大與 Aristocrat 合作（Ember Casino）
-03 CP Games 更名 Compass Gaming
-04 EveryMatrix × Mohegan Digital（Fantasma Games）
-05 Playtech × Sunbet（南非）
+🤝 主流 GP／平台
+01 Yggdrasil 經 VeliGames 上架全產品線
+02 Light & Wonder Obsidian 電子賭桌路易斯安那首發
+03 Play'n GO 加入聯合國全球盟約
 
-🇵🇭 動態：菲律賓 GP／平台
-01 GameZone 上架 Google Play
-02 📦（12/14）DigiPlus 轉向留存
-03 PAGCOR 無現金錢包試行
-04 Arden Consult：管制過度恐推向離岸
+🇵🇭 菲律賓
+01 BPI Vybe 用戶回報未經授權轉入 Casino Plus
+02 ArenaPlus 在 BGC 辦 VIP Holla-Day 演唱會
+03 PAGCOR 把 MGF 調升延後六個月
+04 Cebu 市通過博彩廣告限制條例
 
-📊 市場數據 & 趨勢
-01 羅馬尼亞無牌業者占 GGR 64%（FEDBET 研究）
-02 西班牙 Q3 線上 GGR 4.6 億歐元 +14.1%
+📊 市場數據
+01 義大利擬設線上遊戲供應商強制登記
+02 Klavi 研究：巴西禁令後投注支出降 96.5%
+03 澳洲線上博彩收入 52% 流向離岸業者
 
 📝 品質備註（本次爬找判斷）
-1. 第一級（N+1）0 款；Slot 皆為第二級或第三級。多數款式 RTP／波動查 SlotsLaunch 與媒體稿仍無，寫未公布。
-2. 抓取異常：Firecrawl 仍呼叫 /v1（官方已改 /v2），iGamingToday 與 3 個輪掃列表頁失敗；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作解析失敗。第三層 WebSearch 結果偏薄，本日未用 Firecrawl。
-3. 總量 24 則（含 5 款精簡卡片）超過 22 則上限警告；EEZE 當日無獨立消息，El Dogo Street Ball 已列 Slot 區。DigiPlus 留存稿主來源 12/14，標 📦。
+1. 抓取異常：BigWinBoard、JILI／OMNIPLAY／Yellow Bat／FA CHAI 官網、iGamingToday 等來源失敗，其中 Firecrawl 列表頁全因程式仍呼叫已棄用的 /v1/scrape（應改 /v2）；亞洲廠商新作覆蓋偏低，不代表當日沒有新作。
+2. Slot 當天完整卡片 4 款（≤5 款），庫存 4 款皆換皮／資料不足而未補位；第三級精簡卡片 5 款。EEZE 窗內無新議題，今日從缺。
+3. Hell Walk 為 📦 補位；BC Rips 疑似與 12/12 Jackpot Arena 同類，但為不同平台新產品。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（61 天）、GiocoNews（47 天）、JILI 官網新作（28 天）、OMNIPLAY（尊博）官網新作（16 天）、YellowBat（15 天） 等 8 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（62 天）、GiocoNews（48 天）、JILI 官網新作（29 天）、OMNIPLAY（尊博）官網新作（17 天）、YellowBat（16 天） 等 8 個；請檢查網址或改抓取方式
