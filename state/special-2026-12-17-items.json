@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-17",
+ "available": 4,
+ "chosen": [
+  {
+   "cat": "cat1",
+   "title": "10 Wild Crown Bell Power",
+   "gp": "REDSTONE",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/redstone/10-wild-crown-bell-power",
+     "published": "2026-12-14"
+    }
+   ],
+   "key": "10wildcrownbellpower|redstone"
+  },
+  {
+   "cat": "cat1",
+   "title": "3 Crowned Pots X-MAS",
+   "gp": "ONLYPLAY",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/14/127718-onlyplay-launches-3-crowned-pots-xmas-and-4-royal-pots-xmas-for-the-holiday-season",
+     "published": "2026-12-14 19:00"
+    }
+   ],
+   "key": "3crownedpotsxmas|onlyplay"
+  },
+  {
+   "cat": "cat1",
+   "title": "Bass Masters Xmas Edition",
+   "gp": "Excellent Reel",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/excellent-reel/bass-masters-xmas-edition",
+     "published": "2026-12-14"
+    }
+   ],
+   "key": "bassmastersxmasedition|excellentreel"
+  },
+  {
+   "cat": "cat1",
+   "title": "10,000 X Gold（Reflex Gaming 實體機版）",
+   "gp": "4ThePlayer",
+   "b": 1,
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "name": "4ThePlayer",
+     "url": "https://www.4theplayer.com/news-game-release/4theplayer-brings-the-xcitement-to-british-gaming-venues/",
+     "published": "2026-12-15 21:00"
+    }
+   ],
+   "key": "10000xgoldreflexgaming實體機版|4theplayer"
+  }
+ ]
+}

@@ -1,43 +1,44 @@
-🎰 iGaming 市場日報 2026-12-17（週四）
-🎰 Slot 9 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-18（週五）
+🎰 Slot 10 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・5G Games《PIÑATA 2000 JACKPOT》：Pinata 系加單轉累積倍數 2x～2,000x，N+1 首選
-・BPI Vybe 用戶回報款項被轉入 Casino Plus，BPI 暫停 Vybe；PAGCOR 把 MGF 調升延後六個月
-・義大利擬設供應商強制登記，每平台每特許 2 萬歐元；巴西禁令後資金疑轉往非法市場
+・Gold Mine Express 2／TaDa：火車車廂疊 2–5 倍與彩金礦球，最高 10,000x
+・DigiPlus 轉換 IEC 票據取得約 53.89% 股權，線上平台補上實體賭場
+・荷蘭合規通路升至 59%，另在草擬跨業者共用存款上限
 
 🎰 Slot 新遊戲
-01 [N+1] PIÑATA 2000 JACKPOT – 5G Games
-02 [N+1] Gangs of Doublin – DEGEN Studios
-03 [原創] Piggy Heist II – Play'n GO
-04 [原創] Gutter Kings – Triple Cherry
-・換皮／資料不足：Mystic Urns、Santa Hyper Coin、Jester Powers、El Frog X-Mas Cruise、WrathFire Coin Grid
+01 [N+1] Gold Mine Express 2 – TaDa Gaming
+02 [原創] 777 Turbo Gold GigaBlox – Yggdrasil
+03 [原創] Man vs Ape – Pragmatic Play
+04 [原創] Lead for Lunch – Hacksaw Gaming
+05 [原創] Mighty Hot: Congo – Wazdan
+06 🆕 [原創] Professor Nudge – AvatarUX（12/18 上線）
+・換皮／資料不足：Gold Surge、Gold Blitz Infinite、Titans of Olympus、Blazin' Bingo Trio
 
 🕹️ 非 Slot 新內容
-01 📦 Hell Walk – VoltPlay
-02 BC Rips – BC Game
-03 Avanti 數位荷官 Live 桌（AdmiralBet.es）
+01 Santa Run – Amusnet
+02 Land of Gold – Playtech（evoke 專屬 Live）
+03 Craps Live／Crapless Craps Live – ICONIC21
 
-🤝 主流 GP／平台
-01 Yggdrasil 經 VeliGames 上架全產品線
-02 Light & Wonder Obsidian 電子賭桌路易斯安那首發
-03 Play'n GO 加入聯合國全球盟約
+🤝 動態：主流 GP／平台
+01 Aristocrat Interactive 在 Svenska Spel 上線 NeoGames Studio 內容
+02 Stake 聖誕直播 Drake 200 萬美元最高贏分
+03 加拿大彩券機構告 bet365 未經授權營運
 
-🇵🇭 菲律賓
-01 BPI Vybe 用戶回報未經授權轉入 Casino Plus
-02 ArenaPlus 在 BGC 辦 VIP Holla-Day 演唱會
-03 PAGCOR 把 MGF 調升延後六個月
-04 Cebu 市通過博彩廣告限制條例
+🇵🇭 動態：菲律賓 GP／平台
+01 DigiPlus 轉換 IEC 票據取得過半股權
+02 ArenaPlus 新任負責人轉向平台表現與玩家信任
+03 菲律賓遣返 114 名 POGO 相關中國籍人士
 
-📊 市場數據
-01 義大利擬設線上遊戲供應商強制登記
-02 Klavi 研究：巴西禁令後投注支出降 96.5%
-03 澳洲線上博彩收入 52% 流向離岸業者
+📊 市場數據 & 趨勢
+01 bet365 11 月榜單：釣魚遊戲回升
+02 賓州 11 月線上賭場收入 2.688 億美元
+03 荷蘭擬訂共用存款上限、合規通路升至 59%
 
 📝 品質備註（本次爬找判斷）
-1. 抓取異常：BigWinBoard、JILI／OMNIPLAY／Yellow Bat／FA CHAI 官網、iGamingToday 等來源失敗，其中 Firecrawl 列表頁全因程式仍呼叫已棄用的 /v1/scrape（應改 /v2）；亞洲廠商新作覆蓋偏低，不代表當日沒有新作。
-2. Slot 當天完整卡片 4 款（≤5 款），庫存 4 款皆換皮／資料不足而未補位；第三級精簡卡片 5 款。EEZE 窗內無新議題，今日從缺。
-3. Hell Walk 為 📦 補位；BC Rips 疑似與 12/12 Jackpot Arena 同類，但為不同平台新產品。
+1. 窗內候選 582 則；來源健檢失敗 8 個（YellowBat、JILI、OMNIPLAY、BigWinBoard 列表、FA CHAI 官網等），亞洲廠商官網新作今日未能抓到。
+2. Firecrawl 的 /v1/scrape 已被官方標示棄用，harvest 的 FA CHAI 與輪掃抓取因此失敗，本次查證改用 /v2/scrape（正常），程式需改版。
+3. 今日無第一級 N+1 以外的補位；Man vs Ape、Lead for Lunch 無新聞稿，以 SlotsLaunch 上線日曆為主來源。EEZE 窗內無消息，今日跳過。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（62 天）、GiocoNews（48 天）、JILI 官網新作（29 天）、OMNIPLAY（尊博）官網新作（17 天）、YellowBat（16 天） 等 8 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（63 天）、GiocoNews（49 天）、JILI 官網新作（30 天）、OMNIPLAY（尊博）官網新作（18 天）、YellowBat（17 天） 等 8 個；請檢查網址或改抓取方式

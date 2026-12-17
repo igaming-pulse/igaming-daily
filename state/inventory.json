@@ -91,37 +91,39 @@
     }
    ],
    "key": "10000xgoldreflexgaming實體機版|4theplayer"
+  },
+  {
+   "cat": "cat1",
+   "title": "Capy's Xmas",
+   "gp": "DELULU Gaming",
+   "b": 1,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/17/127823-delulu-gaming-launches-featurefilled-festive-slot-game-capys-xmas",
+     "published": "2026-12-17 22:42"
+    }
+   ],
+   "key": "capysxmas|delulugaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Mad Buck$",
+   "gp": "Belatra",
+   "b": 1,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "iGaming Future",
+     "url": "https://igamingfuture.com/belatra-embraces-the-mayhem-with-mad-buck/",
+     "published": "2026-12-17 16:00"
+    }
+   ],
+   "key": "madbuck|belatra"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Backseat Gaming 與 St8 合作擴大全球觸及",
-   "b": 1,
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "name": "G3 Newswire",
-     "url": "https://g3newswire.com/backseat-gaming-partners-with-st8-to-further-increase-global-reach/",
-     "published": "2026-12-14 21:28"
-    }
-   ],
-   "key": "backseatgaming與st8合作擴大全球觸及|"
-  },
-  {
-   "cat": "cat5",
-   "title": "Mohegan 2026 財年營收 17.4 億美元",
-   "b": 1,
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "name": "Gaming Intelligence",
-     "url": "https://www.gamingintelligence.com/finance/239810-mohegan-revenue-climbs-to-1-74-billion-in-fy-2026/",
-     "published": "2026-12-14 17:45"
-    }
-   ],
-   "key": "mohegan2026財年營收174億美元|"
-  },
   {
    "cat": "cat3",
    "title": "Light & Wonder Obsidian 機台在路易斯安那州首發",
@@ -176,142 +178,65 @@
     }
    ],
    "key": "thrilltech與entain合作擴大北歐jackpot技術|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Slingo The Crystal Maze 與 Flutter 獨家上線",
+   "b": 1,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "EEGaming",
+     "url": "https://eegaming.org/latest-news/2026/12/17/54290/gaming-realms-launches-slingo-the-crystal-maze-exclusively-with-flutter/",
+     "published": "2026-12-17 16:44"
+    }
+   ],
+   "key": "slingothecrystalmaze與flutter獨家上線|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Scientific Games 與 Loto-Québec 延長即開票合作兩年",
+   "b": 3,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "CDC Gaming",
+     "url": "https://cdcgaming.com/scientific-games-extends-partnership-with-loto-quebec/",
+     "published": "2026-12-18 01:52"
+    }
+   ],
+   "key": "scientificgames與lotoqubec延長即開票合作兩年|"
+  },
+  {
+   "cat": "cat4",
+   "title": "BingoPlus 應用程式下載中心提供行動版資訊（品牌發布）",
+   "b": 6,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/bingoplus-app-download-center-provides-mobile-access-informationbingoplus-app-download-center-provides-mobile-access-information/2493327",
+     "published": "2026-12-18 00:06"
+    }
+   ],
+   "key": "bingoplus應用程式下載中心提供行動版資訊品牌發布|"
+  },
+  {
+   "cat": "cat5",
+   "title": "愛沙尼亞通過法案：2027 年 7 月起線上博彩稅維持 5.5%",
+   "b": 1,
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/17/220163/estonia-gambling-tax-law-adopted/",
+     "published": "2026-12-17 20:55"
+    }
+   ],
+   "key": "愛沙尼亞通過法案2027年7月起線上博彩稅維持55|"
   }
  ],
  "history": [
-  {
-   "key": "fireinthehole4|nolimitcity",
-   "date": "2026-11-17",
-   "cat": "cat1",
-   "title": "Fire in the Hole 4",
-   "gp": "Nolimit City"
-  },
-  {
-   "key": "bigbasschristmasblast1000|pragmaticplay",
-   "date": "2026-11-17",
-   "cat": "cat1",
-   "title": "Big Bass Christmas Blast 1000",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "kakusei|zitro",
-   "date": "2026-11-17",
-   "cat": "cat1",
-   "title": "Kakusei",
-   "gp": "Zitro"
-  },
-  {
-   "key": "worldeaters2|elkstudios",
-   "date": "2026-11-17",
-   "cat": "cat1",
-   "title": "World Eaters 2",
-   "gp": "ELK Studios"
-  },
-  {
-   "key": "pureecstasyxmas|pateplay",
-   "date": "2026-11-17",
-   "cat": "cat1",
-   "title": "Pure Ecstasy Xmas",
-   "gp": "Pateplay"
-  },
-  {
-   "key": "twomoonsbaccarat|creedroomz",
-   "date": "2026-11-17",
-   "cat": "cat2",
-   "title": "Two Moons Baccarat",
-   "gp": "CreedRoomz"
-  },
-  {
-   "key": "luckycoelhojackpotfortunes|nekogames",
-   "date": "2026-11-17",
-   "cat": "cat2",
-   "title": "Lucky Coelho: Jackpot Fortunes",
-   "gp": "Neko Games"
-  },
-  {
-   "key": "runittwice現金桌功能|pokerstarsfanduel",
-   "date": "2026-11-17",
-   "cat": "cat2",
-   "title": "Run It Twice 現金桌功能",
-   "gp": "PokerStars（FanDuel）"
-  },
-  {
-   "key": "tadagaming上架秘魯新品牌betmasterpehacksawwazdangamingrealms同日跟進|",
-   "date": "2026-11-17",
-   "cat": "cat3",
-   "title": "TaDa Gaming 上架秘魯新品牌 Betmaster.pe，Hacksaw、Wazdan、Gaming Realms 同日跟進",
-   "gp": ""
-  },
-  {
-   "key": "聚合商st8簽下pushgaming內容進入九個受監理市場|",
-   "date": "2026-11-17",
-   "cat": "cat3",
-   "title": "聚合商 St8 簽下 Push Gaming，內容進入九個受監理市場",
-   "gp": ""
-  },
-  {
-   "key": "flutter取消義大利品牌別管理層sisal執行長tiso離任|",
-   "date": "2026-11-17",
-   "cat": "cat3",
-   "title": "Flutter 取消義大利品牌別管理層，Sisal 執行長 Tiso 離任",
-   "gp": ""
-  },
-  {
-   "key": "ainsworth小股東報告eldoradolink數學模型近似novomatic產品公司被迫考慮修改|",
-   "date": "2026-11-17",
-   "cat": "cat3",
-   "title": "Ainsworth 小股東報告：El Dorado Link 數學模型近似 Novomatic 產品，公司被迫考慮修改",
-   "gp": ""
-  },
-  {
-   "key": "bloomberry第三季淨損縮小到48億披索博彩總收入增5|",
-   "date": "2026-11-17",
-   "cat": "cat4",
-   "title": "Bloomberry 第三季淨損縮小到 4.8 億披索，博彩總收入增 5%",
-   "gp": ""
-  },
-  {
-   "key": "okadamanila母公司娛樂城賭場市場已經觸底線上博彩收入持續增加|",
-   "date": "2026-11-17",
-   "cat": "cat4",
-   "title": "Okada Manila 母公司：娛樂城賭場市場已經觸底，線上博彩收入持續增加",
-   "gp": ""
-  },
-  {
-   "key": "qtech在宿霧spiceinternational獲選年度技術供應商|",
-   "date": "2026-11-17",
-   "cat": "cat4",
-   "title": "QTech 在宿霧 SPiCE International 獲選年度技術供應商",
-   "gp": ""
-  },
-  {
-   "key": "arenaplus以代言人migueltabuena專訪做品牌內容多家媒體同步刊出|",
-   "date": "2026-11-17",
-   "cat": "cat4",
-   "title": "ArenaPlus 以代言人 Miguel Tabuena 專訪做品牌內容，多家媒體同步刊出",
-   "gp": ""
-  },
-  {
-   "key": "iconic21換一張聖誕皮不等於聖誕策略節慶內容7月就該開始規劃|",
-   "date": "2026-11-17",
-   "cat": "cat5",
-   "title": "ICONIC21：換一張聖誕皮不等於聖誕策略，節慶內容 7 月就該開始規劃",
-   "gp": ""
-  },
-  {
-   "key": "預測市場第三季交易量季增75品牌搜尋需求卻掉41|",
-   "date": "2026-11-17",
-   "cat": "cat5",
-   "title": "預測市場第三季交易量季增 75%，品牌搜尋需求卻掉 41%",
-   "gp": ""
-  },
-  {
-   "key": "法國博彩市場2026betclic居首線上賭場類搜尋興趣年減276|",
-   "date": "2026-11-17",
-   "cat": "cat5",
-   "title": "法國博彩市場 2026：Betclic 居首，線上賭場類搜尋興趣年減 27.6%",
-   "gp": ""
-  },
   {
    "key": "fenderbenderclusterbreaker|relaxgaming",
    "date": "2026-11-18",
@@ -3782,6 +3707,160 @@
    "date": "2026-12-17",
    "cat": "cat5",
    "title": "澳洲線上博彩收入 52% 流向離岸業者",
+   "gp": ""
+  },
+  {
+   "key": "goldmineexpress2|tadagaming",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Gold Mine Express 2",
+   "gp": "TaDa Gaming"
+  },
+  {
+   "key": "777turbogoldgigablox|yggdrasil",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "777 Turbo Gold GigaBlox",
+   "gp": "Yggdrasil"
+  },
+  {
+   "key": "manvsape|pragmaticplay",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Man vs Ape",
+   "gp": "Pragmatic Play"
+  },
+  {
+   "key": "leadforlunch|hacksawgaming",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Lead for Lunch",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "mightyhotcongo|wazdan",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Mighty Hot: Congo",
+   "gp": "Wazdan"
+  },
+  {
+   "key": "professornudge|avatarux",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Professor Nudge",
+   "gp": "AvatarUX"
+  },
+  {
+   "key": "goldsurge|betsoft",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Gold Surge",
+   "gp": "Betsoft"
+  },
+  {
+   "key": "goldblitzinfinite|gamesglobal",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Gold Blitz Infinite",
+   "gp": "Games Global"
+  },
+  {
+   "key": "titansofolympus|evoplay",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Titans of Olympus",
+   "gp": "Evoplay"
+  },
+  {
+   "key": "blazinbingotrio|boominggames",
+   "date": "2026-12-18",
+   "cat": "cat1",
+   "title": "Blazin' Bingo Trio",
+   "gp": "Booming Games"
+  },
+  {
+   "key": "santarunamusnet|",
+   "date": "2026-12-18",
+   "cat": "cat2",
+   "title": "Santa Run — Amusnet",
+   "gp": ""
+  },
+  {
+   "key": "landofgoldplaytech|",
+   "date": "2026-12-18",
+   "cat": "cat2",
+   "title": "Land of Gold — Playtech",
+   "gp": ""
+  },
+  {
+   "key": "crapslivecraplesscrapsliveiconic21|",
+   "date": "2026-12-18",
+   "cat": "cat2",
+   "title": "Craps Live／Crapless Craps Live — ICONIC21",
+   "gp": ""
+  },
+  {
+   "key": "aristocratinteractive在svenskaspel上線neogamesstudio內容|",
+   "date": "2026-12-18",
+   "cat": "cat3",
+   "title": "Aristocrat Interactive 在 Svenska Spel 上線 NeoGames Studio 內容",
+   "gp": ""
+  },
+  {
+   "key": "stake聖誕直播drake200萬美元最高贏分|",
+   "date": "2026-12-18",
+   "cat": "cat3",
+   "title": "Stake 聖誕直播 Drake 200 萬美元最高贏分",
+   "gp": ""
+  },
+  {
+   "key": "加拿大彩券機構告bet365未經授權營運|",
+   "date": "2026-12-18",
+   "cat": "cat3",
+   "title": "加拿大彩券機構告 bet365 未經授權營運",
+   "gp": ""
+  },
+  {
+   "key": "digiplus轉換iec票據取得過半股權|",
+   "date": "2026-12-18",
+   "cat": "cat4",
+   "title": "DigiPlus 轉換 IEC 票據取得過半股權",
+   "gp": ""
+  },
+  {
+   "key": "arenaplus新任負責人轉向平台表現與玩家信任|",
+   "date": "2026-12-18",
+   "cat": "cat4",
+   "title": "ArenaPlus 新任負責人轉向平台表現與玩家信任",
+   "gp": ""
+  },
+  {
+   "key": "菲律賓遣返114名pogo相關中國籍人士|",
+   "date": "2026-12-18",
+   "cat": "cat4",
+   "title": "菲律賓遣返 114 名 POGO 相關中國籍人士",
+   "gp": ""
+  },
+  {
+   "key": "bet36511月榜單釣魚遊戲回升|",
+   "date": "2026-12-18",
+   "cat": "cat5",
+   "title": "bet365 11 月榜單：釣魚遊戲回升",
+   "gp": ""
+  },
+  {
+   "key": "賓州11月線上賭場收入2688億美元|",
+   "date": "2026-12-18",
+   "cat": "cat5",
+   "title": "賓州 11 月線上賭場收入 2.688 億美元",
+   "gp": ""
+  },
+  {
+   "key": "荷蘭擬訂共用存款上限合規通路升至59|",
+   "date": "2026-12-18",
+   "cat": "cat5",
+   "title": "荷蘭擬訂共用存款上限、合規通路升至 59%",
    "gp": ""
   }
  ],
