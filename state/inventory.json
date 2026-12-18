@@ -64,21 +64,6 @@
   },
   {
    "cat": "cat1",
-   "title": "3 Crowned Pots X-MAS",
-   "gp": "ONLYPLAY",
-   "b": 1,
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/12/14/127718-onlyplay-launches-3-crowned-pots-xmas-and-4-royal-pots-xmas-for-the-holiday-season",
-     "published": "2026-12-14 19:00"
-    }
-   ],
-   "key": "3crownedpotsxmas|onlyplay"
-  },
-  {
-   "cat": "cat1",
    "title": "10,000 X Gold（Reflex Gaming 實體機版）",
    "gp": "4ThePlayer",
    "b": 1,
@@ -91,36 +76,6 @@
     }
    ],
    "key": "10000xgoldreflexgaming實體機版|4theplayer"
-  },
-  {
-   "cat": "cat1",
-   "title": "Capy's Xmas",
-   "gp": "DELULU Gaming",
-   "b": 1,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/12/17/127823-delulu-gaming-launches-featurefilled-festive-slot-game-capys-xmas",
-     "published": "2026-12-17 22:42"
-    }
-   ],
-   "key": "capysxmas|delulugaming"
-  },
-  {
-   "cat": "cat1",
-   "title": "Mad Buck$",
-   "gp": "Belatra",
-   "b": 1,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "iGaming Future",
-     "url": "https://igamingfuture.com/belatra-embraces-the-mayhem-with-mad-buck/",
-     "published": "2026-12-17 16:00"
-    }
-   ],
-   "key": "madbuck|belatra"
   }
  ],
  "others": [
@@ -194,20 +149,6 @@
    "key": "slingothecrystalmaze與flutter獨家上線|"
   },
   {
-   "cat": "cat3",
-   "title": "Scientific Games 與 Loto-Québec 延長即開票合作兩年",
-   "b": 3,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "CDC Gaming",
-     "url": "https://cdcgaming.com/scientific-games-extends-partnership-with-loto-quebec/",
-     "published": "2026-12-18 01:52"
-    }
-   ],
-   "key": "scientificgames與lotoqubec延長即開票合作兩年|"
-  },
-  {
    "cat": "cat4",
    "title": "BingoPlus 應用程式下載中心提供行動版資訊（品牌發布）",
    "b": 6,
@@ -234,114 +175,65 @@
     }
    ],
    "key": "愛沙尼亞通過法案2027年7月起線上博彩稅維持55|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Interblock Destroyer Naval Strike 在 Hippodrome Casino 首發",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Gaming Intelligence",
+     "url": "https://www.gamingintelligence.com/sectors/land-based-gaming/240062-interblock-debuts-destroyer-naval-strike-at-the-hippodrome-casino/",
+     "published": "2026-12-18 22:57"
+    }
+   ],
+   "key": "interblockdestroyernavalstrike在hippodromecasino首發|"
+  },
+  {
+   "cat": "cat3",
+   "title": "FDJ United 取得芬蘭 2027 年五張執照",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/18/127853-fdj-united-secures-five-licences-for-finland-39s-2027-gambling-market",
+     "published": "2026-12-18 23:09"
+    }
+   ],
+   "key": "fdjunited取得芬蘭2027年五張執照|"
+  },
+  {
+   "cat": "cat4",
+   "title": "BingoPlus 升級數位平台、擴大負責任博彩（BusinessMirror 品牌稿）",
+   "first_seen": "2026-12-18",
+   "b": 6,
+   "sources": [
+    {
+     "name": "BusinessMirror",
+     "url": "https://businessmirror.com.ph/2026/12/18/bingoplus-upgrades-digital-platform-expands-responsible-gaming-efforts/",
+     "published": "2026-12-18 15:00"
+    }
+   ],
+   "key": "bingoplus升級數位平台擴大負責任博彩businessmirror品牌稿|"
+  },
+  {
+   "cat": "cat5",
+   "title": "哥倫比亞通過線上與實體博彩新稅制",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Sector del Juego",
+     "url": "https://sectordeljuego.com/2026/12/18/colombia-aprueba-una-nueva-estructura-fiscal-para-el-juego-online-y-presencial/",
+     "published": "2026-12-18 15:00"
+    }
+   ],
+   "key": "哥倫比亞通過線上與實體博彩新稅制|"
   }
  ],
  "history": [
-  {
-   "key": "fenderbenderclusterbreaker|relaxgaming",
-   "date": "2026-11-18",
-   "cat": "cat1",
-   "title": "Fender & Bender ClusterBreaker",
-   "gp": "Relax Gaming"
-  },
-  {
-   "key": "runebeastssharppeaks|jinxgaming",
-   "date": "2026-11-18",
-   "cat": "cat1",
-   "title": "Rune Beasts! Sharp Peaks",
-   "gp": "Jinx Gaming"
-  },
-  {
-   "key": "masterbaiter|maxxilabs",
-   "date": "2026-11-18",
-   "cat": "cat1",
-   "title": "Master Baiter",
-   "gp": "Maxxi Labs"
-  },
-  {
-   "key": "santasworkshop|milliongames",
-   "date": "2026-11-18",
-   "cat": "cat1",
-   "title": "Santa's Workshop",
-   "gp": "Million Games"
-  },
-  {
-   "key": "sexbombshane|omniplay尊博",
-   "date": "2026-11-18",
-   "cat": "cat1",
-   "title": "Sexbomb Shane",
-   "gp": "OMNIPLAY（尊博）"
-  },
-  {
-   "key": "wildlionreelcrash|readyplaygaming",
-   "date": "2026-11-18",
-   "cat": "cat2",
-   "title": "Wild Lion Reel Crash",
-   "gp": "Ready Play Gaming"
-  },
-  {
-   "key": "incentivestudios經bettygaming在加拿大推出五款crash與街機遊戲|",
-   "date": "2026-11-18",
-   "cat": "cat2",
-   "title": "Incentive Studios 經 Betty Gaming 在加拿大推出五款 Crash 與街機遊戲",
-   "gp": ""
-  },
-  {
-   "key": "banijay前九個月線上博彩營收近20億歐元tipico已完全併入betclic|",
-   "date": "2026-11-18",
-   "cat": "cat3",
-   "title": "Banijay 前九個月線上博彩營收近 20 億歐元，Tipico 已完全併入 Betclic",
-   "gp": ""
-  },
-  {
-   "key": "evolution在紐澤西法院開庭前與律師事務所和解撤回誹謗訴訟|",
-   "date": "2026-11-18",
-   "cat": "cat3",
-   "title": "Evolution 在紐澤西法院開庭前與律師事務所和解，撤回誹謗訴訟",
-   "gp": ""
-  },
-  {
-   "key": "entain關閉免費遊戲產品seven受影響職位屬夏季宣布的500個裁員範圍|",
-   "date": "2026-11-18",
-   "cat": "cat3",
-   "title": "Entain 關閉免費遊戲產品 Seven，受影響職位屬夏季宣布的 500 個裁員範圍",
-   "gp": ""
-  },
-  {
-   "key": "gamingcorps以30款老虎機進入義大利stanleybetit|",
-   "date": "2026-11-18",
-   "cat": "cat3",
-   "title": "Gaming Corps 以 30 款老虎機進入義大利 Stanleybet.it",
-   "gp": ""
-  },
-  {
-   "key": "gamezone與gloc9發表tarag音樂錄影帶延伸卡牌遊戲活動|",
-   "date": "2026-11-18",
-   "cat": "cat4",
-   "title": "GameZone 與 Gloc-9 發表 Tara G! 音樂錄影帶，延伸卡牌遊戲活動",
-   "gp": ""
-  },
-  {
-   "key": "gamingcorpscoo老虎機創新不一定要重新發明輪子玩家是習慣的動物|",
-   "date": "2026-11-18",
-   "cat": "cat5",
-   "title": "Gaming Corps COO：老虎機創新不一定要重新發明輪子，玩家是習慣的動物",
-   "gp": ""
-  },
-  {
-   "key": "美國博彩協會調查82受訪者認為預測市場應按博彩監管|",
-   "date": "2026-11-18",
-   "cat": "cat5",
-   "title": "美國博彩協會調查：82% 受訪者認為預測市場應按博彩監管",
-   "gp": ""
-  },
-  {
-   "key": "澳門10月博彩稅收約696億澳門元月減17年減14|",
-   "date": "2026-11-18",
-   "cat": "cat5",
-   "title": "澳門 10 月博彩稅收約 69.6 億澳門元，月減 17%、年減 1.4%",
-   "gp": ""
-  },
   {
    "key": "fortunegaruda500jackpot|jili",
    "date": "2026-11-19",
@@ -3861,6 +3753,111 @@
    "date": "2026-12-18",
    "cat": "cat5",
    "title": "荷蘭擬訂共用存款上限、合規通路升至 59%",
+   "gp": ""
+  },
+  {
+   "key": "madbuck|belatragames",
+   "date": "2026-12-19",
+   "cat": "cat1",
+   "title": "Mad Buck$",
+   "gp": "Belatra Games"
+  },
+  {
+   "key": "capysxmas|delulugaming",
+   "date": "2026-12-19",
+   "cat": "cat1",
+   "title": "Capy's Xmas",
+   "gp": "DELULU Gaming"
+  },
+  {
+   "key": "monopolydoublewildjackpots|aristocratgaming",
+   "date": "2026-12-19",
+   "cat": "cat1",
+   "title": "Monopoly Double Wild Jackpots",
+   "gp": "Aristocrat Gaming"
+  },
+  {
+   "key": "mythicflightcaesarsentertainment|",
+   "date": "2026-12-19",
+   "cat": "cat2",
+   "title": "Mythic Flight — Caesars Entertainment",
+   "gp": ""
+  },
+  {
+   "key": "icefishingenespaolevolution|",
+   "date": "2026-12-19",
+   "cat": "cat2",
+   "title": "Ice Fishing en Español — Evolution",
+   "gp": ""
+  },
+  {
+   "key": "slingothecrystalmazegamingrealms|",
+   "date": "2026-12-19",
+   "cat": "cat2",
+   "title": "Slingo The Crystal Maze — Gaming Realms",
+   "gp": ""
+  },
+  {
+   "key": "playngo經play971進入阿聯酋市場|",
+   "date": "2026-12-19",
+   "cat": "cat3",
+   "title": "Play'n GO 經 Play971 進入阿聯酋市場",
+   "gp": ""
+  },
+  {
+   "key": "octoplay2026年進入10個市場營運商上線破100家|",
+   "date": "2026-12-19",
+   "cat": "cat3",
+   "title": "Octoplay 2026 年進入 10 個市場、營運商上線破 100 家",
+   "gp": ""
+  },
+  {
+   "key": "scientificgames與lotoqubec延長即開票合作兩年|",
+   "date": "2026-12-19",
+   "cat": "cat3",
+   "title": "Scientific Games 與 Loto-Québec 延長即開票合作兩年",
+   "gp": ""
+  },
+  {
+   "key": "bingoplus發布數位娛樂與負責任博彩說明品牌發布|",
+   "date": "2026-12-19",
+   "cat": "cat4",
+   "title": "BingoPlus 發布數位娛樂與負責任博彩說明（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "ardenbsp支付發起草案不會影響現有博彩入金|",
+   "date": "2026-12-19",
+   "cat": "cat4",
+   "title": "Arden：BSP 支付發起草案不會影響現有博彩入金",
+   "gp": ""
+  },
+  {
+   "key": "fbm在atlascasino與casinofilipinoangeles部署auria機台|",
+   "date": "2026-12-19",
+   "cat": "cat4",
+   "title": "FBM 在 Atlas Casino 與 Casino Filipino Angeles 部署 Auria 機台",
+   "gp": ""
+  },
+  {
+   "key": "澳門通過2027年預算預估ggr2400億澳門幣|",
+   "date": "2026-12-19",
+   "cat": "cat5",
+   "title": "澳門通過 2027 年預算，預估 GGR 2,400 億澳門幣",
+   "gp": ""
+  },
+  {
+   "key": "摩洛哥逐步調降境外線上博彩獎金預扣稅|",
+   "date": "2026-12-19",
+   "cat": "cat5",
+   "title": "摩洛哥逐步調降境外線上博彩獎金預扣稅",
+   "gp": ""
+  },
+  {
+   "key": "安大略11月線上博彩ggr407億加幣體育投注下滑44|",
+   "date": "2026-12-19",
+   "cat": "cat5",
+   "title": "安大略 11 月線上博彩 GGR 4.07 億加幣，體育投注下滑 44%",
    "gp": ""
   }
  ],

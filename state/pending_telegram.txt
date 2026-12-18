@@ -1,44 +1,40 @@
-🎰 iGaming 市場日報 2026-12-18（週五）
-🎰 Slot 10 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-19（週六）
+🎰 Slot 3 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Gold Mine Express 2／TaDa：火車車廂疊 2–5 倍與彩金礦球，最高 10,000x
-・DigiPlus 轉換 IEC 票據取得約 53.89% 股權，線上平台補上實體賭場
-・荷蘭合規通路升至 59%，另在草擬跨業者共用存款上限
+・Mad Buck$（Belatra Games）：連消倍數條翻倍至 x1024，並帶入 Free Games
+・菲律賓央行支付發起草案：Arden 評估不影響現有博彩入金，草案未定案
+・Play'n GO 經 Play971 進入阿聯酋；澳門 2027 預算 GGR 假設 2,400 億澳門幣
 
 🎰 Slot 新遊戲
-01 [N+1] Gold Mine Express 2 – TaDa Gaming
-02 [原創] 777 Turbo Gold GigaBlox – Yggdrasil
-03 [原創] Man vs Ape – Pragmatic Play
-04 [原創] Lead for Lunch – Hacksaw Gaming
-05 [原創] Mighty Hot: Congo – Wazdan
-06 🆕 [原創] Professor Nudge – AvatarUX（12/18 上線）
-・換皮／資料不足：Gold Surge、Gold Blitz Infinite、Titans of Olympus、Blazin' Bingo Trio
+01 [N+1] 📦 Mad Buck$ – Belatra Games
+02 [原創] 📦 Capy's Xmas – DELULU Gaming
+・換皮／資料不足：Monopoly Double Wild Jackpots（Aristocrat 實體機）
 
 🕹️ 非 Slot 新內容
-01 Santa Run – Amusnet
-02 Land of Gold – Playtech（evoke 專屬 Live）
-03 Craps Live／Crapless Craps Live – ICONIC21
+01 Mythic Flight – Caesars（Crash）
+02 Ice Fishing en Español – Evolution
+03 📦 Slingo The Crystal Maze – Gaming Realms
 
 🤝 動態：主流 GP／平台
-01 Aristocrat Interactive 在 Svenska Spel 上線 NeoGames Studio 內容
-02 Stake 聖誕直播 Drake 200 萬美元最高贏分
-03 加拿大彩券機構告 bet365 未經授權營運
+01 Play'n GO 經 Play971 進入阿聯酋
+02 Octoplay 2026 年進 10 個市場、上線破 100 家
+03 📦 Scientific Games 與 Loto-Québec 延長即開票合作
 
 🇵🇭 動態：菲律賓 GP／平台
-01 DigiPlus 轉換 IEC 票據取得過半股權
-02 ArenaPlus 新任負責人轉向平台表現與玩家信任
-03 菲律賓遣返 114 名 POGO 相關中國籍人士
+01 BingoPlus 發布數位娛樂與負責任博彩說明（品牌發布）
+02 Arden：BSP 支付發起草案不會影響現有博彩入金
+03 FBM 在 Atlas Casino 與 Casino Filipino Angeles 部署 Auria 機台
 
 📊 市場數據 & 趨勢
-01 bet365 11 月榜單：釣魚遊戲回升
-02 賓州 11 月線上賭場收入 2.688 億美元
-03 荷蘭擬訂共用存款上限、合規通路升至 59%
+01 澳門通過 2027 年預算，GGR 假設 2,400 億澳門幣
+02 摩洛哥逐步調降境外線上博彩獎金預扣稅
+03 安大略 11 月 GGR 4.07 億加幣，體育投注下滑 44%
 
 📝 品質備註（本次爬找判斷）
-1. 窗內候選 582 則；來源健檢失敗 8 個（YellowBat、JILI、OMNIPLAY、BigWinBoard 列表、FA CHAI 官網等），亞洲廠商官網新作今日未能抓到。
-2. Firecrawl 的 /v1/scrape 已被官方標示棄用，harvest 的 FA CHAI 與輪掃抓取因此失敗，本次查證改用 /v2/scrape（正常），程式需改版。
-3. 今日無第一級 N+1 以外的補位；Man vs Ape、Lead for Lunch 無新聞稿，以 SlotsLaunch 上線日曆為主來源。EEZE 窗內無消息，今日跳過。
+1. 週六新作偏少：窗內只有 Aristocrat Monopoly 一款當日新作，庫存可用的多為 B1 換皮或資料不足，故完整卡片只有 2 款（均標 📦），未硬補。Merlin's Magical Mayhem、Wazdan Mighty Crown: Empire of Persia 查無可用來源，已剔除。
+2. Weekend Reels 第 51 週比對：主要新作本週已收，Blast the Mines（Belatra 即時遊戲）未另收。
+3. harvest 的第二層 Firecrawl 列表頁全數失敗（API v1 已棄用，需改 v2），Weekend Reels 原頁未讀到，改用 page_meta 讀取。FBM Auria、Arden BSP 兩則內文被擋，只確認標題，已在日報註明。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（63 天）、GiocoNews（49 天）、JILI 官網新作（30 天）、OMNIPLAY（尊博）官網新作（18 天）、YellowBat（17 天） 等 8 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（64 天）、GiocoNews（50 天）、JILI 官網新作（31 天）、OMNIPLAY（尊博）官網新作（19 天）、YellowBat（18 天） 等 8 個；請檢查網址或改抓取方式

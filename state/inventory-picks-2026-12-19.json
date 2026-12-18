@@ -1,0 +1,135 @@
+{
+ "shown": [
+  {
+   "cat": "cat1",
+   "title": "Mad Buck$",
+   "gp": "Belatra Games"
+  },
+  {
+   "cat": "cat1",
+   "title": "Capy's Xmas",
+   "gp": "DELULU Gaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Monopoly Double Wild Jackpots",
+   "gp": "Aristocrat Gaming"
+  },
+  {
+   "cat": "cat2",
+   "title": "Mythic Flight — Caesars Entertainment"
+  },
+  {
+   "cat": "cat2",
+   "title": "Ice Fishing en Español — Evolution"
+  },
+  {
+   "cat": "cat2",
+   "title": "Slingo The Crystal Maze — Gaming Realms"
+  },
+  {
+   "cat": "cat3",
+   "title": "Play'n GO 經 Play971 進入阿聯酋市場"
+  },
+  {
+   "cat": "cat3",
+   "title": "Octoplay 2026 年進入 10 個市場、營運商上線破 100 家"
+  },
+  {
+   "cat": "cat3",
+   "title": "Scientific Games 與 Loto-Québec 延長即開票合作兩年"
+  },
+  {
+   "cat": "cat4",
+   "title": "BingoPlus 發布數位娛樂與負責任博彩說明（品牌發布）"
+  },
+  {
+   "cat": "cat4",
+   "title": "Arden：BSP 支付發起草案不會影響現有博彩入金"
+  },
+  {
+   "cat": "cat4",
+   "title": "FBM 在 Atlas Casino 與 Casino Filipino Angeles 部署 Auria 機台"
+  },
+  {
+   "cat": "cat5",
+   "title": "澳門通過 2027 年預算，預估 GGR 2,400 億澳門幣"
+  },
+  {
+   "cat": "cat5",
+   "title": "摩洛哥逐步調降境外線上博彩獎金預扣稅"
+  },
+  {
+   "cat": "cat5",
+   "title": "安大略 11 月線上博彩 GGR 4.07 億加幣，體育投注下滑 44%"
+  }
+ ],
+ "stock": [
+  {
+   "cat": "cat1",
+   "title": "Bass Masters Xmas Edition",
+   "gp": "Excellent Reel",
+   "b": 1,
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/excellent-reel/bass-masters-xmas-edition",
+     "published": "2026-12-14 00:00"
+    }
+   ]
+  },
+  {
+   "cat": "cat2",
+   "title": "Interblock Destroyer Naval Strike 在 Hippodrome Casino 首發",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Gaming Intelligence",
+     "url": "https://www.gamingintelligence.com/sectors/land-based-gaming/240062-interblock-debuts-destroyer-naval-strike-at-the-hippodrome-casino/",
+     "published": "2026-12-18 22:57"
+    }
+   ]
+  },
+  {
+   "cat": "cat3",
+   "title": "FDJ United 取得芬蘭 2027 年五張執照",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/18/127853-fdj-united-secures-five-licences-for-finland-39s-2027-gambling-market",
+     "published": "2026-12-18 23:09"
+    }
+   ]
+  },
+  {
+   "cat": "cat4",
+   "title": "BingoPlus 升級數位平台、擴大負責任博彩（BusinessMirror 品牌稿）",
+   "first_seen": "2026-12-18",
+   "b": 6,
+   "sources": [
+    {
+     "name": "BusinessMirror",
+     "url": "https://businessmirror.com.ph/2026/12/18/bingoplus-upgrades-digital-platform-expands-responsible-gaming-efforts/",
+     "published": "2026-12-18 15:00"
+    }
+   ]
+  },
+  {
+   "cat": "cat5",
+   "title": "哥倫比亞通過線上與實體博彩新稅制",
+   "first_seen": "2026-12-18",
+   "b": 1,
+   "sources": [
+    {
+     "name": "Sector del Juego",
+     "url": "https://sectordeljuego.com/2026/12/18/colombia-aprueba-una-nueva-estructura-fiscal-para-el-juego-online-y-presencial/",
+     "published": "2026-12-18 15:00"
+    }
+   ]
+  }
+ ]
+}
