@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-20",
+ "md": "state/2026-12-20-igaming-report.md",
+ "html": "reports/2026-12-20.html",
+ "items": 15,
+ "counts": {
+  "cat1": 5,
+  "cat2": 3,
+  "cat3": 3,
+  "cat4": 1,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 34,
+  "ok": 32,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 0,
+  "images": 15
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-01 Divine Gold: Hold and Wi｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/19/220222/new-slots-14-to-18-december/",
+  "cat5-01 愛沙尼亞議會通過：線上博彩稅 2027 年 7 ｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/17/220163/estonia-gambling-tax-law-adopted/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 30 → 19（程式依來源連結去重計算）"
+ ]
+}

@@ -31,109 +31,9 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Bass Masters Xmas Edition",
-   "gp": "Excellent Reel",
-   "b": 1,
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/excellent-reel/bass-masters-xmas-edition",
-     "published": "2026-12-14"
-    }
-   ],
-   "key": "bassmastersxmasedition|excellentreel"
-  },
-  {
-   "cat": "cat1",
-   "title": "10 Wild Crown Bell Power",
-   "gp": "REDSTONE",
-   "b": 1,
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/redstone/10-wild-crown-bell-power",
-     "published": "2026-12-14"
-    }
-   ],
-   "key": "10wildcrownbellpower|redstone"
-  },
-  {
-   "cat": "cat1",
-   "title": "10,000 X Gold（Reflex Gaming 實體機版）",
-   "gp": "4ThePlayer",
-   "b": 1,
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "name": "4ThePlayer",
-     "url": "https://www.4theplayer.com/news-game-release/4theplayer-brings-the-xcitement-to-british-gaming-venues/",
-     "published": "2026-12-15 21:00"
-    }
-   ],
-   "key": "10000xgoldreflexgaming實體機版|4theplayer"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Light & Wonder Obsidian 機台在路易斯安那州首發",
-   "b": 4,
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "name": "G3 Newswire",
-     "url": "https://g3newswire.com/light-wonders-obsidian-makes-louisiana-debut-at-paragon-casino-resort/",
-     "published": "2026-12-15 21:19"
-    }
-   ],
-   "key": "lightwonderobsidian機台在路易斯安那州首發|"
-  },
-  {
-   "cat": "cat4",
-   "title": "PAGCOR：新 Bacoor 賭場是投資人信心的表現",
-   "b": 6,
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "name": "G3 Newswire",
-     "url": "https://g3newswire.com/new-bacoor-casino-is-a-vote-of-investor-confidence-according-to-pagcor/",
-     "published": "2026-12-15 18:54"
-    }
-   ],
-   "key": "pagcor新bacoor賭場是投資人信心的表現|"
-  },
-  {
-   "cat": "cat5",
-   "title": "突尼西亞 2027 年遊戲稅由 40% 升至 60%",
-   "b": 1,
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "name": "iGaming Business",
-     "url": "https://igamingbusiness.com/finance/tunisia-approves-rise-games-competitions-tax/",
-     "published": "2026-12-15 18:51"
-    }
-   ],
-   "key": "突尼西亞2027年遊戲稅由40升至60|"
-  },
-  {
-   "cat": "cat3",
-   "title": "ThrillTech 與 Entain 合作擴大北歐 Jackpot 技術",
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "name": "iGaming Enquirer",
-     "url": "https://igamingenquirer.com/thrilltech-partners-with-entain-to-expand-jackpot-technology-across-northern-europe/",
-     "published": "2026-12-16 21:40"
-    }
-   ],
-   "key": "thrilltech與entain合作擴大北歐jackpot技術|"
-  },
   {
    "cat": "cat2",
    "title": "Slingo The Crystal Maze 與 Flutter 獨家上線",
@@ -163,20 +63,6 @@
    "key": "bingoplus應用程式下載中心提供行動版資訊品牌發布|"
   },
   {
-   "cat": "cat5",
-   "title": "愛沙尼亞通過法案：2027 年 7 月起線上博彩稅維持 5.5%",
-   "b": 1,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/17/220163/estonia-gambling-tax-law-adopted/",
-     "published": "2026-12-17 20:55"
-    }
-   ],
-   "key": "愛沙尼亞通過法案2027年7月起線上博彩稅維持55|"
-  },
-  {
    "cat": "cat2",
    "title": "Interblock Destroyer Naval Strike 在 Hippodrome Casino 首發",
    "first_seen": "2026-12-18",
@@ -189,20 +75,6 @@
     }
    ],
    "key": "interblockdestroyernavalstrike在hippodromecasino首發|"
-  },
-  {
-   "cat": "cat3",
-   "title": "FDJ United 取得芬蘭 2027 年五張執照",
-   "first_seen": "2026-12-18",
-   "b": 1,
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/12/18/127853-fdj-united-secures-five-licences-for-finland-39s-2027-gambling-market",
-     "published": "2026-12-18 23:09"
-    }
-   ],
-   "key": "fdjunited取得芬蘭2027年五張執照|"
   },
   {
    "cat": "cat4",
@@ -231,121 +103,22 @@
     }
    ],
    "key": "哥倫比亞通過線上與實體博彩新稅制|"
+  },
+  {
+   "cat": "cat3",
+   "title": "SOFTSWISS 任命拉美業務發展經理",
+   "first_seen": "2026-12-20",
+   "sources": [
+    {
+     "name": "Zona de Azar",
+     "url": "https://zonadeazar.com/juego-online/softswiss-strengthens-its-presence-in-latam/",
+     "published": "2026-12-19 04:49"
+    }
+   ],
+   "key": "softswiss任命拉美業務發展經理|"
   }
  ],
  "history": [
-  {
-   "key": "fortunegaruda500jackpot|jili",
-   "date": "2026-11-19",
-   "cat": "cat1",
-   "title": "Fortune Garuda 500 JACKPOT",
-   "gp": "JILI"
-  },
-  {
-   "key": "glamcam|delulugaming",
-   "date": "2026-11-19",
-   "cat": "cat1",
-   "title": "Glam Cam",
-   "gp": "DELULU Gaming"
-  },
-  {
-   "key": "moneytreejustbonuses|aristocrat",
-   "date": "2026-11-19",
-   "cat": "cat1",
-   "title": "Money Tree: Just Bonuses",
-   "gp": "Aristocrat"
-  },
-  {
-   "key": "phoenixfrenzytriplewin|playngo",
-   "date": "2026-11-19",
-   "cat": "cat1",
-   "title": "Phoenix Frenzy Triple Win",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "doublemummysjewels1000|pragmaticplay",
-   "date": "2026-11-19",
-   "cat": "cat1",
-   "title": "Double Mummy's Jewels 1000",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "oceanroulette與majesticroulette上架granmadrid|",
-   "date": "2026-11-19",
-   "cat": "cat2",
-   "title": "Ocean Roulette 與 Majestic Roulette 上架 Gran Madrid",
-   "gp": ""
-  },
-  {
-   "key": "猶他州起訴stakeus主張可兌現的stakecash等同真錢賭博|",
-   "date": "2026-11-19",
-   "cat": "cat3",
-   "title": "猶他州起訴 Stake.us，主張可兌現的 Stake Cash 等同真錢賭博",
-   "gp": ""
-  },
-  {
-   "key": "wazdan經madisoncasino進入比利時|",
-   "date": "2026-11-19",
-   "cat": "cat3",
-   "title": "Wazdan 經 Madison Casino 進入比利時",
-   "gp": ""
-  },
-  {
-   "key": "betby與magnuscarlsen延長全球品牌大使合作|",
-   "date": "2026-11-19",
-   "cat": "cat3",
-   "title": "Betby 與 Magnus Carlsen 延長全球品牌大使合作",
-   "gp": ""
-  },
-  {
-   "key": "accelentertainment在芝加哥開出首批影像遊戲據點|",
-   "date": "2026-11-19",
-   "cat": "cat3",
-   "title": "Accel Entertainment 在芝加哥開出首批影像遊戲據點",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus推出延遲補償保證快速提款逾時最高賠5000披索|",
-   "date": "2026-11-19",
-   "cat": "cat4",
-   "title": "BingoPlus 推出延遲補償保證，快速提款逾時最高賠 5,000 披索",
-   "gp": ""
-  },
-  {
-   "key": "okadamanila新遊戲專區以ags與aruze為主共70台|",
-   "date": "2026-11-19",
-   "cat": "cat4",
-   "title": "Okada Manila 新遊戲專區以 AGS 與 Aruze 為主共 70 台",
-   "gp": ""
-  },
-  {
-   "key": "universalentertainment前九個月轉盈okadamanila銷售下滑89|",
-   "date": "2026-11-19",
-   "cat": "cat4",
-   "title": "Universal Entertainment 前九個月轉盈，Okada Manila 銷售下滑 8.9%",
-   "gp": ""
-  },
-  {
-   "key": "賓州10月博彩營收6344億美元創單月新高|",
-   "date": "2026-11-19",
-   "cat": "cat5",
-   "title": "賓州 10 月博彩營收 6.344 億美元創單月新高",
-   "gp": ""
-  },
-  {
-   "key": "澳門政府估2027年賭收2400億澳門元|",
-   "date": "2026-11-19",
-   "cat": "cat5",
-   "title": "澳門政府估 2027 年賭收 2,400 億澳門元",
-   "gp": ""
-  },
-  {
-   "key": "gamblelex研究curaao是最常被標示的牌照|",
-   "date": "2026-11-19",
-   "cat": "cat5",
-   "title": "GambleLex 研究：Curaçao 是最常被標示的牌照",
-   "gp": ""
-  },
   {
    "key": "x1500sugarteddy2|playson",
    "date": "2026-11-20",
@@ -3858,6 +3631,111 @@
    "date": "2026-12-19",
    "cat": "cat5",
    "title": "安大略 11 月線上博彩 GGR 4.07 億加幣，體育投注下滑 44%",
+   "gp": ""
+  },
+  {
+   "key": "divinegoldholdandwin|elysiumstudios",
+   "date": "2026-12-20",
+   "cat": "cat1",
+   "title": "Divine Gold: Hold and Win",
+   "gp": "Elysium Studios"
+  },
+  {
+   "key": "10000xgoldreflexgaming實體機版|4theplayer",
+   "date": "2026-12-20",
+   "cat": "cat1",
+   "title": "10,000 X Gold（Reflex Gaming 實體機版）",
+   "gp": "4ThePlayer"
+  },
+  {
+   "key": "frozenwilds|crocogaming",
+   "date": "2026-12-20",
+   "cat": "cat1",
+   "title": "Frozen Wilds",
+   "gp": "Croco Gaming"
+  },
+  {
+   "key": "bassmastersxmasedition|excellentreel",
+   "date": "2026-12-20",
+   "cat": "cat1",
+   "title": "Bass Masters Xmas Edition",
+   "gp": "Excellent Reel"
+  },
+  {
+   "key": "10wildcrownbellpower|redstone",
+   "date": "2026-12-20",
+   "cat": "cat1",
+   "title": "10 Wild Crown Bell Power",
+   "gp": "REDSTONE"
+  },
+  {
+   "key": "moondice加密骰子遊戲|moondice",
+   "date": "2026-12-20",
+   "cat": "cat2",
+   "title": "MoonDice 加密骰子遊戲",
+   "gp": "MoonDice"
+  },
+  {
+   "key": "underdogripsroulettepackjack|underdog",
+   "date": "2026-12-20",
+   "cat": "cat2",
+   "title": "Underdog Rips Roulette／Pack Jack",
+   "gp": "Underdog"
+  },
+  {
+   "key": "interblockdestroyernavalstrike首入歐洲|interblock",
+   "date": "2026-12-20",
+   "cat": "cat2",
+   "title": "Interblock Destroyer Naval Strike 首入歐洲",
+   "gp": "Interblock"
+  },
+  {
+   "key": "rainbet被guardian與svt調查|",
+   "date": "2026-12-20",
+   "cat": "cat3",
+   "title": "Rainbet 被 Guardian 與 SVT 調查",
+   "gp": ""
+  },
+  {
+   "key": "qtechgames加入redcat88電競與虛擬運動內容|",
+   "date": "2026-12-20",
+   "cat": "cat3",
+   "title": "QTech Games 加入 RedCat88 電競與虛擬運動內容",
+   "gp": ""
+  },
+  {
+   "key": "fdjunited取得芬蘭2027年五張執照|",
+   "date": "2026-12-20",
+   "cat": "cat3",
+   "title": "FDJ United 取得芬蘭 2027 年五張執照",
+   "gp": ""
+  },
+  {
+   "key": "bingoplus發布登入與註冊入口說明品牌發布|",
+   "date": "2026-12-20",
+   "cat": "cat4",
+   "title": "BingoPlus 發布登入與註冊入口說明（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "愛沙尼亞通過法案2027年7月起線上博彩稅維持55|",
+   "date": "2026-12-20",
+   "cat": "cat5",
+   "title": "愛沙尼亞通過法案：2027 年 7 月起線上博彩稅維持 5.5%",
+   "gp": ""
+  },
+  {
+   "key": "巴西1至11月博彩稅收128億雷亞爾|",
+   "date": "2026-12-20",
+   "cat": "cat5",
+   "title": "巴西 1 至 11 月博彩稅收 128 億雷亞爾",
+   "gp": ""
+  },
+  {
+   "key": "澳門11月訪客3488萬人次年增42|",
+   "date": "2026-12-20",
+   "cat": "cat5",
+   "title": "澳門 11 月訪客 348.8 萬人次年增 4.2%",
    "gp": ""
   }
  ],
