@@ -1,37 +1,34 @@
-🎰 iGaming 市場日報 2026-12-20（週日）
-🎰 Slot 5 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-21（週一）
+🎰 Slot 5 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Divine Gold: Hold and Win／Elysium Studios：Base Game 三色進度條填滿才觸發重轉
-・BingoPlus 登入與註冊入口說明（品牌發布）：強調 21 歲以上與帳號安全
-・愛沙尼亞線上博彩稅 2027 年 7 月起維持 5.5%，取消降稅
+・Slot：今天窗內無第一、二級新作，5 款皆為資料不足的精簡卡片
+・菲律賓：BingoPlus 連日以品牌稿強化官方入口（無新產品）
+・市場：義大利供應商登記冊 5,000 萬歐元估算遭眾議院預算處質疑；荷蘭 Ksa 2027 缺口 793 萬歐元
 
 🎰 Slot 新遊戲
-01 [原創] Divine Gold: Hold and Win – Elysium Studios
-・換皮／資料不足：📦 10,000 X Gold（實體機版）、Frozen Wilds、📦 Bass Masters Xmas Edition、📦 10 Wild Crown Bell Power
+・換皮／資料不足：Ocean Mermaid Fortune（RB7）、3 Zeus Pots（Spinomenal）、Wildfire Rush Island Power（RubyPlay）、Coin Rush: Mad Guns（Galaxsys）、Merry Magic: Power Coins（NetGame）
 
 🕹️ 非 Slot 新內容
-01 MoonDice 推出行動優先加密骰子遊戲
-02 Underdog 推出輪盤與二十一點風格抽卡遊戲
-03 📦（12/18）Interblock Destroyer Naval Strike 首度進入歐洲
+01 Avanti Studios 共同創辦人談數位荷官：40 人團隊可營運 500 張桌
 
 🤝 動態：主流 GP／平台
-01 Guardian 與 SVT 調查：Rainbet 靠串流主導流並規避封鎖
-02 QTech Games 加入 RedCat88 電競與虛擬運動內容
-03 📦（12/18）FDJ United 取得芬蘭 2027 年五張執照
+01 SkyCity 與南澳政府簽署協議，罰款 2,100 萬澳元結案
+02 OG.com 再向 CFTC 申報兩項獲利加成活動
+03 📦（12/18）SOFTSWISS 任命拉丁美洲業務發展經理
 
 🇵🇭 動態：菲律賓 GP／平台
-01 BingoPlus 發布登入與註冊入口說明（品牌發布）
+01 BingoPlus 發布品牌介紹頁說明（品牌發布）
 
 📊 市場數據 & 趨勢
-01 愛沙尼亞議會通過：線上博彩稅 2027 年 7 月起維持 5.5%
-02 巴西博彩稅收 1 至 11 月達 128 億雷亞爾，11 月單月續降
-03 澳門 11 月訪客 348.8 萬人次，年增 4.2%
+01 Blask 研究：僅 22% 活躍玩家固定使用單一賭場
+02 荷蘭 Ksa 2027 年預算出現 793 萬歐元缺口
+03 🔁 義大利預算案：供應商登記冊 5,000 萬歐元估算受質疑
 
 📝 品質備註（本次爬找判斷）
-1. 週日偏淡：窗內 Slot 新作只有 Divine Gold 一款有完整資料，其餘為資料不足的精簡卡片；Merlin's Magical Mayhem 因單一來源被擋（iGamingToday）未收。Divine Gold 為 12/17 新聞稿、採 12/19 週報當窗內主來源。
-2. 菲律賓只收 1 則：BingoPlus 12/18 升級稿與 12/19 日報同一事件，依去重剔除；窗內其餘多為 SEO 導流頁。
-3. 抓取異常：BigWinBoard、JILI、Yellow Bat、OMNIPLAY、FA CHAI、iGamingToday 與 3 個輪掃頁失敗（Firecrawl 程式仍呼叫已棄用的 /v1/scrape，需改 /v2）；亞洲廠商新作覆蓋不足，不代表真實淡季。
+1. 週日窗，harvest 窗內候選僅 39 則；Slot 只有 SlotsLaunch 條目、無新聞稿也查不到參數，全數降為第三級，本日必看 Slot 寫「沒有」。Merlin's Magical Mayhem 因單一被擋來源、且已過保鮮期未用。
+2. EEZE 近期無新消息（最新 10 月）未收；BingoPlus 與 12/19、12/20 的品牌稿疑似同系列但主題不同（品牌介紹頁）。
+3. 第二層 Firecrawl 列表頁與多個亞洲廠商官網新作、BigWinBoard 抓取失敗（Firecrawl /v1 已棄用，需改 /v2），屬抓取異常，非真實淡季。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（65 天）、GiocoNews（51 天）、JILI 官網新作（32 天）、OMNIPLAY（尊博）官網新作（20 天）、YellowBat（19 天） 等 9 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（66 天）、GiocoNews（52 天）、JILI 官網新作（33 天）、OMNIPLAY（尊博）官網新作（21 天）、YellowBat（20 天） 等 11 個；請檢查網址或改抓取方式
