@@ -35,76 +35,6 @@
  ],
  "others": [
   {
-   "cat": "cat2",
-   "title": "Slingo The Crystal Maze 與 Flutter 獨家上線",
-   "b": 1,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/12/17/54290/gaming-realms-launches-slingo-the-crystal-maze-exclusively-with-flutter/",
-     "published": "2026-12-17 16:44"
-    }
-   ],
-   "key": "slingothecrystalmaze與flutter獨家上線|"
-  },
-  {
-   "cat": "cat4",
-   "title": "BingoPlus 應用程式下載中心提供行動版資訊（品牌發布）",
-   "b": 6,
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "name": "Manila Times",
-     "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/bingoplus-app-download-center-provides-mobile-access-informationbingoplus-app-download-center-provides-mobile-access-information/2493327",
-     "published": "2026-12-18 00:06"
-    }
-   ],
-   "key": "bingoplus應用程式下載中心提供行動版資訊品牌發布|"
-  },
-  {
-   "cat": "cat2",
-   "title": "Interblock Destroyer Naval Strike 在 Hippodrome Casino 首發",
-   "first_seen": "2026-12-18",
-   "b": 1,
-   "sources": [
-    {
-     "name": "Gaming Intelligence",
-     "url": "https://www.gamingintelligence.com/sectors/land-based-gaming/240062-interblock-debuts-destroyer-naval-strike-at-the-hippodrome-casino/",
-     "published": "2026-12-18 22:57"
-    }
-   ],
-   "key": "interblockdestroyernavalstrike在hippodromecasino首發|"
-  },
-  {
-   "cat": "cat4",
-   "title": "BingoPlus 升級數位平台、擴大負責任博彩（BusinessMirror 品牌稿）",
-   "first_seen": "2026-12-18",
-   "b": 6,
-   "sources": [
-    {
-     "name": "BusinessMirror",
-     "url": "https://businessmirror.com.ph/2026/12/18/bingoplus-upgrades-digital-platform-expands-responsible-gaming-efforts/",
-     "published": "2026-12-18 15:00"
-    }
-   ],
-   "key": "bingoplus升級數位平台擴大負責任博彩businessmirror品牌稿|"
-  },
-  {
-   "cat": "cat5",
-   "title": "哥倫比亞通過線上與實體博彩新稅制",
-   "first_seen": "2026-12-18",
-   "b": 1,
-   "sources": [
-    {
-     "name": "Sector del Juego",
-     "url": "https://sectordeljuego.com/2026/12/18/colombia-aprueba-una-nueva-estructura-fiscal-para-el-juego-online-y-presencial/",
-     "published": "2026-12-18 15:00"
-    }
-   ],
-   "key": "哥倫比亞通過線上與實體博彩新稅制|"
-  },
-  {
    "cat": "cat3",
    "title": "SOFTSWISS 任命拉美業務發展經理",
    "first_seen": "2026-12-20",
@@ -116,107 +46,48 @@
     }
    ],
    "key": "softswiss任命拉美業務發展經理|"
+  },
+  {
+   "cat": "cat2",
+   "title": "Live! Casino & Hotel Maryland 公布 2027 Mid-Atlantic Poker Open，保證獎池 120 萬美元",
+   "first_seen": "2026-12-22",
+   "sources": [
+    {
+     "name": "Casino Life Magazine",
+     "url": "https://www.casinolifemagazine.com/news/live-casino-hotel-maryland-announces-2027-mid-atlantic-poker-open-12-million-guaranteed-prizes",
+     "published": "2026-12-22 01:59"
+    }
+   ],
+   "key": "livecasinohotelmaryland公布2027midatlanticpokeropen保證獎池120萬美元|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Zenith 將 Playbro 遊戲加入 OneAPI 聚合平台",
+   "first_seen": "2026-12-22",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/21/127856-zenith-adds-playbro-games-to-oneapi-aggregation-platform",
+     "published": "2026-12-21 19:00"
+    }
+   ],
+   "key": "zenith將playbro遊戲加入oneapi聚合平台|"
+  },
+  {
+   "cat": "cat5",
+   "title": "美國商業博彩 10 月收入年增 5.8% 至 72.2 億美元",
+   "first_seen": "2026-12-22",
+   "sources": [
+    {
+     "name": "Yogonet International",
+     "url": "https://www.yogonet.com/international/news/2026/12/21/127847-us-commercial-gaming-revenue-rises-58-to-722-billion-in-october",
+     "published": "2026-12-21 22:17"
+    }
+   ],
+   "key": "美國商業博彩10月收入年增58至722億美元|"
   }
  ],
  "history": [
-  {
-   "key": "triggertree|popokgaming",
-   "date": "2026-11-21",
-   "cat": "cat1",
-   "title": "Trigger Tree",
-   "gp": "PopOK Gaming"
-  },
-  {
-   "key": "jokerace|popokgaming",
-   "date": "2026-11-21",
-   "cat": "cat1",
-   "title": "Joker Ace",
-   "gp": "PopOK Gaming"
-  },
-  {
-   "key": "thearistocrats|betsoft",
-   "date": "2026-11-21",
-   "cat": "cat1",
-   "title": "THE ARISTOCRATS",
-   "gp": "Betsoft"
-  },
-  {
-   "key": "queengems|onlyplay",
-   "date": "2026-11-21",
-   "cat": "cat1",
-   "title": "Queen Gems",
-   "gp": "ONLYPLAY"
-  },
-  {
-   "key": "hubaobei|ags",
-   "date": "2026-11-21",
-   "cat": "cat1",
-   "title": "Hu Bao Bei",
-   "gp": "AGS"
-  },
-  {
-   "key": "dronestrikeveliplay|",
-   "date": "2026-11-21",
-   "cat": "cat2",
-   "title": "Drone Strike — VeliPlay",
-   "gp": ""
-  },
-  {
-   "key": "interblockcraplesscrapsetg進入snoqualmie賭場|",
-   "date": "2026-11-21",
-   "cat": "cat2",
-   "title": "Interblock Crapless Craps ETG 進入 Snoqualmie 賭場",
-   "gp": ""
-  },
-  {
-   "key": "eeze檢討sigmaworld羅馬fusionrouletteeezeslots與綠幕技術|",
-   "date": "2026-11-21",
-   "cat": "cat2",
-   "title": "Eeze 檢討 SiGMA World 羅馬：Fusion Roulette、Eeze Slots 與綠幕技術",
-   "gp": ""
-  },
-  {
-   "key": "amusnetspain經casinobarcelonaes上架首批32款|",
-   "date": "2026-11-21",
-   "cat": "cat3",
-   "title": "Amusnet Spain 經 CasinoBarcelona.es 上架首批 32 款",
-   "gp": ""
-  },
-  {
-   "key": "ballysintralot前九個月營收8303億歐元英國線上連三季創高|",
-   "date": "2026-11-21",
-   "cat": "cat3",
-   "title": "Bally's Intralot 前九個月營收 8.303 億歐元，英國線上連三季創高",
-   "gp": ""
-  },
-  {
-   "key": "aviatrix經betmasterpe首次進入秘魯受監理市場|",
-   "date": "2026-11-21",
-   "cat": "cat3",
-   "title": "Aviatrix 經 Betmaster.pe 首次進入秘魯受監理市場",
-   "gp": ""
-  },
-  {
-   "key": "g2e2026slot展品寬螢幕機台與熱門作續集|",
-   "date": "2026-11-21",
-   "cat": "cat5",
-   "title": "G2E 2026 Slot 展品：寬螢幕機台與熱門作續集",
-   "gp": ""
-  },
-  {
-   "key": "德國第三季持牌博彩投注額年增16至374億歐元|",
-   "date": "2026-11-21",
-   "cat": "cat5",
-   "title": "德國第三季持牌博彩投注額年增 16% 至 37.4 億歐元",
-   "gp": ""
-  },
-  {
-   "key": "伊利諾州10月slot機台投注額319億美元|",
-   "date": "2026-11-21",
-   "cat": "cat5",
-   "title": "伊利諾州 10 月 Slot 機台投注額 31.9 億美元",
-   "gp": ""
-  },
   {
    "key": "huffnpuffhighrise|lightwonder",
    "date": "2026-11-22",
@@ -3701,6 +3572,132 @@
    "date": "2026-12-21",
    "cat": "cat5",
    "title": "義大利預算案線上遊戲供應商登記冊估算受質疑",
+   "gp": ""
+  },
+  {
+   "key": "pyramidrising|pgsoft",
+   "date": "2026-12-22",
+   "cat": "cat1",
+   "title": "Pyramid Rising",
+   "gp": "PG Soft"
+  },
+  {
+   "key": "furensicsclusterbreaker|stakelogic",
+   "date": "2026-12-22",
+   "cat": "cat1",
+   "title": "Furensics ClusterBreaker",
+   "gp": "Stakelogic"
+  },
+  {
+   "key": "throneofgoldholdwin|hacksawgaming",
+   "date": "2026-12-22",
+   "cat": "cat1",
+   "title": "Throne of Gold Hold & Win",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "burningspins243collectandwin|1spin4win",
+   "date": "2026-12-22",
+   "cat": "cat1",
+   "title": "Burning Spins 243 Collect and Win",
+   "gp": "1spin4win"
+  },
+  {
+   "key": "cashstashxmasbashcashgrab|boylecasino",
+   "date": "2026-12-22",
+   "cat": "cat1",
+   "title": "Cash Stash Xmas Bash Cash Grab",
+   "gp": "BOYLE Casino"
+  },
+  {
+   "key": "pokerstars2027年1月newyearseries|",
+   "date": "2026-12-22",
+   "cat": "cat2",
+   "title": "PokerStars 2027 年 1 月 New Year Series",
+   "gp": ""
+  },
+  {
+   "key": "resortsworld紐約市撲克室開幕|",
+   "date": "2026-12-22",
+   "cat": "cat2",
+   "title": "Resorts World 紐約市撲克室開幕",
+   "gp": ""
+  },
+  {
+   "key": "starcasin聖誕檔期crazytime與傳統牌戲|",
+   "date": "2026-12-22",
+   "cat": "cat2",
+   "title": "StarCasinò 聖誕檔期 Crazy Time 與傳統牌戲",
+   "gp": ""
+  },
+  {
+   "key": "stake取得塞爾維亞與巴拉圭執照目標2027年再15張|",
+   "date": "2026-12-22",
+   "cat": "cat3",
+   "title": "Stake 取得塞爾維亞與巴拉圭執照，目標 2027 年再 15 張",
+   "gp": ""
+  },
+  {
+   "key": "petersons經quigioco在義大利上線60款|",
+   "date": "2026-12-22",
+   "cat": "cat3",
+   "title": "Peter & Sons 經 Quigioco 在義大利上線 60 款",
+   "gp": ""
+  },
+  {
+   "key": "inspiredentertainment與exacta簽hhr授權|",
+   "date": "2026-12-22",
+   "cat": "cat3",
+   "title": "Inspired Entertainment 與 Exacta 簽 HHR 授權",
+   "gp": ""
+  },
+  {
+   "key": "betsson取得芬蘭五張執照|",
+   "date": "2026-12-22",
+   "cat": "cat3",
+   "title": "Betsson 取得芬蘭五張執照",
+   "gp": ""
+  },
+  {
+   "key": "bingoplusappcenter說明品牌發布|",
+   "date": "2026-12-22",
+   "cat": "cat4",
+   "title": "BingoPlus App Center 說明（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "betano取得pagcor牌照分析|",
+   "date": "2026-12-22",
+   "cat": "cat4",
+   "title": "Betano 取得 PAGCOR 牌照分析",
+   "gp": ""
+  },
+  {
+   "key": "最高法院呼籲國會立法規範線上賭博|",
+   "date": "2026-12-22",
+   "cat": "cat4",
+   "title": "最高法院呼籲國會立法規範線上賭博",
+   "gp": ""
+  },
+  {
+   "key": "義大利11月線上slot供應商排名pragmaticplay居首|",
+   "date": "2026-12-22",
+   "cat": "cat5",
+   "title": "義大利 11 月線上 Slot 供應商排名 Pragmatic Play 居首",
+   "gp": ""
+  },
+  {
+   "key": "英國線上slot節慶季收入年增105|",
+   "date": "2026-12-22",
+   "cat": "cat5",
+   "title": "英國線上 Slot 節慶季收入年增 10.5%",
+   "gp": ""
+  },
+  {
+   "key": "acebetwrapped社交賭場實際rtp研究|",
+   "date": "2026-12-22",
+   "cat": "cat5",
+   "title": "Acebet Wrapped 社交賭場實際 RTP 研究",
    "gp": ""
   }
  ],

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-22",
+ "md": "state/2026-12-22-igaming-report.md",
+ "html": "reports/2026-12-22.html",
+ "items": 18,
+ "counts": {
+  "cat1": 5,
+  "cat2": 3,
+  "cat3": 4,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 45,
+  "ok": 44,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 0,
+  "images": 18
+ },
+ "errors": [],
+ "warnings": [
+  "cat3-01 Stake 取得塞爾維亞與巴拉圭執照，目標 20｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/21/220302/stake-serbia-paraguay-licences/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 38 → 27（程式依來源連結去重計算）"
+ ]
+}
