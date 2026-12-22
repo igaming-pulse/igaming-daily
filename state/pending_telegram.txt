@@ -1,41 +1,44 @@
-🎰 iGaming 市場日報 2026-12-22（週二）
-🎰 Slot 5 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-23（週三）
+🎰 Slot 6 ・ 🕹️ 非 Slot 4 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・PG Soft《Pyramid Rising》：6×6 擴散倍數，10,000x、RTP 96.75%
-・菲律賓：最高法院呼籲國會立法；Betano 取得 PAGCOR 牌照被視為進亞洲入口
-・義大利 11 月 Slot：Pragmatic Play 10% 取代 Playtech 居首
+・Jili《Money Coming 30000》：數字符號免連線給獎，Award 符號可擴成最多三塊盤面
+・Casino Plus 聖誕活動把 Super Ace Plus 做成現金抽獎載具；PAGCOR 傳出職能拆分與直撥 PhilHealth
+・11 位高層預測 2027：AI 即時合規、芬蘭開放，內容從「量」轉向 IP 與客製
 
 🎰 Slot 新遊戲
-01 [原創] 🆕 Pyramid Rising – PG Soft
-02 [原創] Furensics ClusterBreaker – Stakelogic
-・換皮／資料不足：Throne of Gold Hold & Win（Hacksaw）、Burning Spins 243 Collect and Win（1spin4win）、Cash Stash Xmas Bash Cash Grab（BOYLE）
+01 [N+1] Money Coming 30000 – Jili
+02 [原創] Flight of Thunderbird – 24Karot
+03 [原創] Book of Aviatrix – Aviatrix
+・換皮／資料不足：PERFECT 8（Light & Wonder）、Budai Coins（Evoplay）、Goldrush Book of Ra XL（Greentube）、Lightning 10 Year Storm（Aristocrat）
 
 🕹️ 非 Slot 新內容
-01 PokerStars 2027 年 1 月 New Year Series，256 場
-02 Resorts World 紐約市撲克室開幕
-03 StarCasinò 聖誕檔期 Crazy Time 與傳統牌戲
+01 Wheel of Fortune Frenzy – IGT（首款線上真人荷官）
+02 EEZE 與 Yggdrasil 結盟擴張 Slot 垂直業務
+03 FashionTV Gaming Live Roulette Show – CT Interactive
+04 SplitX – SmartSoft（Crash 中途進場）
 
-🤝 主流 GP／平台
-01 Stake 取得塞爾維亞與巴拉圭執照，2027 年目標再 15 張
-02 Peter & Sons 經 Quigioco 在義大利上線 60 款
-03 Inspired 與 Exacta 簽歷史賽馬機台授權
-04 Betsson 取得芬蘭五張執照
+🤝 動態：主流 GP／平台
+01 SD Tech 加入 Yggdrasil YGG Masters
+02 Caesars 在密西根上線自有 Caesars Jackpots
+03 Dana White 買下加密賭場 Goated.com
+04 Amusnet 在西班牙 Codere.es 上線
 
-🇵🇭 菲律賓
-01 BingoPlus App Center 說明（品牌發布）
-02 Betano 取得 PAGCOR 牌照分析
-03 最高法院呼籲國會立法規範線上賭博
+🇵🇭 動態：菲律賓 GP／平台
+01 Casino Plus 聖誕活動：Super Ace Plus、Angpao Rain（品牌發布）
+02 BingoPlus 改版 My BingoPlus App（品牌發布）
+03 馬可仕：2027 起 PAGCOR、PCSO 直撥 PhilHealth
+04 GCG 建議拆分 PAGCOR 職能
 
-📊 市場數據
-01 義大利 11 月線上 Slot 供應商排名
-02 英國線上 Slot 節慶季收入 +10.5%
-03 Acebet Wrapped 實際 RTP 研究
+📊 市場數據 & 趨勢
+01 2027 iGaming 趨勢：11 位高層
+02 巴西 2026 年封鎖逾 12.6 萬非法站台
+03 馬爾他 MGA 執照數連年下滑
 
 📝 品質備註（本次爬找判斷）
-1. 今日 Slot 新作偏淡：SlotsLaunch 的 Budai Coins、Street Hustle、Aloha Blaze、Coin Cryptex 等條目搜尋不到任何資料，未收；Merlin's Magical Mayhem 主來源 11/29 超出保鮮期，剔除。Slot 完整卡片僅 2 款，庫存無可補。
-2. ⚠️ 抓取異常：harvest 的 Firecrawl 呼叫全數失敗（/v1/scrape 已停用，需改 /v2），iGamingToday 與輪掃列表頁未抓到；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作也解析失敗，今日 Slot 來源覆蓋不完整，不是真實淡季。我自己查證改用 v2 端點可正常運作。
-3. 疑似與 12/20 FDJ United 重疊：Betsson 芬蘭五張執照為不同公司的新事件，已收。
+1. 來源健檢有 8 個來源失敗（BigWinBoard、YellowBat、JILI／OMNIPLAY／FA CHAI 官網、GiocoNews 等），且 Firecrawl v1 API 已停用（/v1/scrape deprecated），harvest 的第二層列表頁（iGamingToday、輪掃、觸發）全數失敗；這是抓取異常，不是淡季。本次 Firecrawl 改用 v2 手動補抓 3 次。harvest.py 需改 v2。
+2. Money Coming 30000 的原廠稿 Focus GN 為 12/11、Yogonet 12/22 才刊出，疑似與 12/11 重疊但日報未曾收錄過，依規則收進來；RTP 僅第三方數據。
+3. 當天新作 6 款（含精簡卡片），未動用庫存；BingoPlus Play Hub、PAGCOR 排除規則（原事件 12/4）因重複／窗外剔除。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（67 天）、GiocoNews（53 天）、JILI 官網新作（34 天）、OMNIPLAY（尊博）官網新作（22 天）、YellowBat（21 天） 等 9 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（68 天）、GiocoNews（54 天）、JILI 官網新作（35 天）、OMNIPLAY（尊博）官網新作（23 天）、YellowBat（22 天） 等 10 個；請檢查網址或改抓取方式

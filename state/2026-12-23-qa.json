@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "md": "state/2026-12-23-igaming-report.md",
+ "html": "reports/2026-12-23.html",
+ "items": 22,
+ "counts": {
+  "cat1": 7,
+  "cat2": 4,
+  "cat3": 4,
+  "cat4": 4,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 50,
+  "ok": 49,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 0,
+  "images": 22
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-02 Flight of Thunderbird – ｜微創新 31 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）",
+  "cat5-01 2027 年 iGaming 趨勢：11 位高層｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/igaming-trends-2027/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 36 → 28（程式依來源連結去重計算）"
+ ]
+}
