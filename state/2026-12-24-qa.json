@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-24",
+ "md": "state/2026-12-24-igaming-report.md",
+ "html": "reports/2026-12-24.html",
+ "items": 20,
+ "counts": {
+  "cat1": 7,
+  "cat2": 3,
+  "cat3": 4,
+  "cat4": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 51,
+  "ok": 50,
+  "broken": 0,
+  "blocked": 1,
+  "images_dropped": 0,
+  "images": 20
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-精簡1 📦 Bifrost Riches – Thund｜主來源 2026-12-22 是前兩天的當地日期，確認台北時間仍在窗內",
+  "cat1-02 Spark to Olympus – ELA G｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/press-release/2026/12/23/220427/ela-games-spark-to-olympus-slot/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 30 → 31（程式依來源連結去重計算）"
+ ]
+}

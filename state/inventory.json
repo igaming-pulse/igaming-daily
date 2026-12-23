@@ -34,34 +34,51 @@
   },
   {
    "cat": "cat1",
-   "title": "Bifrost Riches",
-   "gp": "Thunderkick",
+   "title": "Joker's Streak X25",
+   "gp": "Mascot Gaming",
    "b": 1,
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-24",
    "sources": [
     {
-     "name": "Thunderkick",
-     "url": "https://www.thunderkick.com/step-into-the-realm-of-the-gods-with-bifrost-riches/",
-     "published": "2026-12-22 18:53"
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/mascot-gaming/jokers-streak-x25",
+     "published": "2026-12-24 00:00"
     }
    ],
-   "key": "bifrostriches|thunderkick"
+   "key": "jokersstreakx25|mascotgaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Bonsai Gold 2 Xmas: Hold & Win",
+   "gp": "Novomatic",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/novomatic/bonsai-gold-2-xmas-hold-and-win",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "bonsaigold2xmasholdwin|novomatic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Coin Rush: Ice Age",
+   "gp": "Galaxsys",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/galaxsys/coin-rush-ice-age",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "coinrushiceage|galaxsys"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "SOFTSWISS 任命拉美業務發展經理",
-   "first_seen": "2026-12-20",
-   "sources": [
-    {
-     "name": "Zona de Azar",
-     "url": "https://zonadeazar.com/juego-online/softswiss-strengthens-its-presence-in-latam/",
-     "published": "2026-12-19 04:49"
-    }
-   ],
-   "key": "softswiss任命拉美業務發展經理|"
-  },
   {
    "cat": "cat2",
    "title": "Live! Casino & Hotel Maryland 公布 2027 Mid-Atlantic Poker Open，保證獎池 120 萬美元",
@@ -139,86 +156,51 @@
     }
    ],
    "key": "peryagameph把嘉年華玩法搬上線品牌稿|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Booming Games 與 Tap King 合作擴大 Slot 分銷",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "Focus Gaming News",
+     "url": "https://focusgn.com/booming-games-tap-king-partnership",
+     "published": "2026-12-23 19:32"
+    }
+   ],
+   "key": "boominggames與tapking合作擴大slot分銷|"
+  },
+  {
+   "cat": "cat4",
+   "title": "GameZone Tongits：從牌桌走向線上（品牌稿）",
+   "b": 6,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "PC Tech Magazine",
+     "url": "https://pctechmag.com/2026/12/gamezone-tongits-how-the-filipino-card-game-found-its-way-online/",
+     "published": "2026-12-23 13:48"
+    }
+   ],
+   "key": "gamezonetongits從牌桌走向線上品牌稿|"
+  },
+  {
+   "cat": "cat5",
+   "title": "義大利下議院通過線上供應商登記冊與 2027 年 Slot 加稅",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/23/220437/italy-2027-budget-chamber-supplier-register-slot-tax/",
+     "published": "2026-12-24 02:20"
+    }
+   ],
+   "key": "義大利下議院通過線上供應商登記冊與2027年slot加稅|"
   }
  ],
  "history": [
-  {
-   "key": "20goldenbass|amusnet",
-   "date": "2026-11-23",
-   "cat": "cat1",
-   "title": "20 Golden Bass",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "4expresstrainsextrachance|enjoygaming",
-   "date": "2026-11-23",
-   "cat": "cat1",
-   "title": "4 Express Trains: Extra Chance",
-   "gp": "ENJOY Gaming"
-  },
-  {
-   "key": "bigmoneypiggyholdhit3x3|spinomenal",
-   "date": "2026-11-23",
-   "cat": "cat1",
-   "title": "Big Money Piggy - Hold & Hit 3x3",
-   "gp": "Spinomenal"
-  },
-  {
-   "key": "elfrogxmascruise|bgaming",
-   "date": "2026-11-23",
-   "cat": "cat1",
-   "title": "El Frog X-Mas Cruise",
-   "gp": "BGaming"
-  },
-  {
-   "key": "galaxygaming談golden4burstblackjack與ai真人荷官|",
-   "date": "2026-11-23",
-   "cat": "cat2",
-   "title": "Galaxy Gaming 談 Golden 4、Burst Blackjack 與 AI 真人荷官",
-   "gp": ""
-  },
-  {
-   "key": "mgm參訪南韓江原樂園研究2030年大阪賭場的成癮防治做法|",
-   "date": "2026-11-23",
-   "cat": "cat3",
-   "title": "MGM 參訪南韓江原樂園，研究 2030 年大阪賭場的成癮防治做法",
-   "gp": ""
-  },
-  {
-   "key": "gig任命前playtech財務長andrewsmith|",
-   "date": "2026-11-23",
-   "cat": "cat3",
-   "title": "GiG 任命前 Playtech 財務長 Andrew Smith",
-   "gp": ""
-  },
-  {
-   "key": "pagcor重啟36333億披索賭場民營化顧問標案|",
-   "date": "2026-11-23",
-   "cat": "cat4",
-   "title": "PAGCOR 重啟 3.6333 億披索賭場民營化顧問標案",
-   "gp": ""
-  },
-  {
-   "key": "巴西禁令後兩個月接獲逾6萬件非法投注宣傳通報非法站仿冒已退場品牌|",
-   "date": "2026-11-23",
-   "cat": "cat5",
-   "title": "巴西禁令後兩個月接獲逾 6 萬件非法投注宣傳通報，非法站仿冒已退場品牌",
-   "gp": ""
-  },
-  {
-   "key": "荷蘭監管機構續發jacksnl牌照到2031年|",
-   "date": "2026-11-23",
-   "cat": "cat5",
-   "title": "荷蘭監管機構續發 Jacks.nl 牌照到 2031 年",
-   "gp": ""
-  },
-  {
-   "key": "世界彩券協會再選andreasktter連任主席|",
-   "date": "2026-11-23",
-   "cat": "cat5",
-   "title": "世界彩券協會再選 Andreas Kötter 連任主席",
-   "gp": ""
-  },
   {
    "key": "gobblingturkeys|kalambagames",
    "date": "2026-11-24",
@@ -3843,6 +3825,146 @@
    "date": "2026-12-23",
    "cat": "cat5",
    "title": "馬爾他 MGA 持牌公司數連年下滑",
+   "gp": ""
+  },
+  {
+   "key": "fortuneofaztec|jili",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "Fortune of Aztec",
+   "gp": "Jili"
+  },
+  {
+   "key": "sparktoolympus|elagames",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "Spark to Olympus",
+   "gp": "ELA Games"
+  },
+  {
+   "key": "bifrostriches|thunderkick",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "Bifrost Riches",
+   "gp": "Thunderkick"
+  },
+  {
+   "key": "gorillaxmasblastholdhit3x3|spinomenal",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "Gorilla Xmas Blast - Hold & Hit 3x3",
+   "gp": "Spinomenal"
+  },
+  {
+   "key": "4wintermoons|evoplay",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "4 Winter Moons",
+   "gp": "Evoplay"
+  },
+  {
+   "key": "20extracrownbyfabriziocorona|amusnet",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "20 Extra Crown by Fabrizio Corona",
+   "gp": "Amusnet"
+  },
+  {
+   "key": "clicoelectrnico|mgagames",
+   "date": "2026-12-24",
+   "cat": "cat1",
+   "title": "Cálico Electrónico",
+   "gp": "MGA Games"
+  },
+  {
+   "key": "slingo線上賓果改用playtech平台|",
+   "date": "2026-12-24",
+   "cat": "cat2",
+   "title": "Slingo 線上賓果改用 Playtech 平台",
+   "gp": ""
+  },
+  {
+   "key": "borgatawinterpokeropen回歸|",
+   "date": "2026-12-24",
+   "cat": "cat2",
+   "title": "Borgata Winter Poker Open 回歸",
+   "gp": ""
+  },
+  {
+   "key": "livecasinohotelmaryland2027midatlanticpokeropen|",
+   "date": "2026-12-24",
+   "cat": "cat2",
+   "title": "Live! Casino & Hotel Maryland 2027 Mid-Atlantic Poker Open",
+   "gp": ""
+  },
+  {
+   "key": "petersons在秘魯betmasterpe上線|",
+   "date": "2026-12-24",
+   "cat": "cat3",
+   "title": "Peter & Sons 在秘魯 Betmaster.pe 上線",
+   "gp": ""
+  },
+  {
+   "key": "wazdan在德國admiralbetde上線|",
+   "date": "2026-12-24",
+   "cat": "cat3",
+   "title": "Wazdan 在德國 AdmiralBet.de 上線",
+   "gp": ""
+  },
+  {
+   "key": "churchilldowns出售兩間賭場給clairvest|",
+   "date": "2026-12-24",
+   "cat": "cat3",
+   "title": "Churchill Downs 出售兩間賭場給 Clairvest",
+   "gp": ""
+  },
+  {
+   "key": "bcgame加入engine成為第四個節點|",
+   "date": "2026-12-24",
+   "cat": "cat3",
+   "title": "BC Game 加入 Engine 成為第四個節點",
+   "gp": ""
+  },
+  {
+   "key": "bingoplusvipclub2026回顧品牌發布|",
+   "date": "2026-12-24",
+   "cat": "cat4",
+   "title": "BingoPlus VIP Club 2026 回顧（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "gamezonejili遊戲選擇指南品牌發布|",
+   "date": "2026-12-24",
+   "cat": "cat4",
+   "title": "GameZone JILI 遊戲選擇指南（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "peryagameph嘉年華玩法上線品牌稿|",
+   "date": "2026-12-24",
+   "cat": "cat4",
+   "title": "Peryagame PH 嘉年華玩法上線（品牌稿）",
+   "gp": ""
+  },
+  {
+   "key": "阿爾伯塔11月線上博彩naggr9700萬加幣|",
+   "date": "2026-12-24",
+   "cat": "cat5",
+   "title": "阿爾伯塔 11 月線上博彩 NAGGR 9,700 萬加幣",
+   "gp": ""
+  },
+  {
+   "key": "葡萄牙第三季線上ggr年增33|",
+   "date": "2026-12-24",
+   "cat": "cat5",
+   "title": "葡萄牙第三季線上 GGR 年增 3.3%",
+   "gp": ""
+  },
+  {
+   "key": "h2gc預估奧地利線上賭場2028年59億歐元|",
+   "date": "2026-12-24",
+   "cat": "cat5",
+   "title": "H2GC 預估奧地利線上賭場 2028 年 5.9 億歐元",
    "gp": ""
   }
  ],
