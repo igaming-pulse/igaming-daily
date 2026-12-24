@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-24",
+ "available": 4,
+ "chosen": [
+  {
+   "cat": "cat1",
+   "title": "Merlin's Magical Mayhem",
+   "gp": "Stakelogic",
+   "b": 1,
+   "first_seen": "2026-11-30",
+   "release_date": "2026-12-25",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/merlins-magical-mayhem-slot-review/",
+     "published": "2026-11-29 16:46"
+    }
+   ],
+   "key": "merlinsmagicalmayhem|stakelogic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Bonsai Gold 2 Xmas: Hold & Win",
+   "gp": "Novomatic",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/novomatic/bonsai-gold-2-xmas-hold-and-win",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "bonsaigold2xmasholdwin|novomatic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Coin Rush: Ice Age",
+   "gp": "Galaxsys",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/galaxsys/coin-rush-ice-age",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "coinrushiceage|galaxsys"
+  },
+  {
+   "cat": "cat1",
+   "title": "Joker's Streak X25",
+   "gp": "Mascot Gaming",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/mascot-gaming/jokers-streak-x25",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "jokersstreakx25|mascotgaming"
+  }
+ ]
+}

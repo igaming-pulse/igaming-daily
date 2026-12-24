@@ -34,48 +34,33 @@
   },
   {
    "cat": "cat1",
-   "title": "Joker's Streak X25",
-   "gp": "Mascot Gaming",
+   "title": "Transformers: Xmas Special",
+   "gp": "Wicked Games",
    "b": 1,
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
    "sources": [
     {
      "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/mascot-gaming/jokers-streak-x25",
+     "url": "https://slotslaunch.com/wicked-games/transformers-xmas-special",
      "published": "2026-12-24 00:00"
     }
    ],
-   "key": "jokersstreakx25|mascotgaming"
+   "key": "transformersxmasspecial|wickedgames"
   },
   {
    "cat": "cat1",
-   "title": "Bonsai Gold 2 Xmas: Hold & Win",
-   "gp": "Novomatic",
+   "title": "Jingle Smash",
+   "gp": "7Rings Gaming",
    "b": 1,
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
    "sources": [
     {
      "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/novomatic/bonsai-gold-2-xmas-hold-and-win",
+     "url": "https://slotslaunch.com/7rings-gaming/jingle-smash",
      "published": "2026-12-24 00:00"
     }
    ],
-   "key": "bonsaigold2xmasholdwin|novomatic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Coin Rush: Ice Age",
-   "gp": "Galaxsys",
-   "b": 1,
-   "first_seen": "2026-12-24",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/galaxsys/coin-rush-ice-age",
-     "published": "2026-12-24 00:00"
-    }
-   ],
-   "key": "coinrushiceage|galaxsys"
+   "key": "jinglesmash|7ringsgaming"
   }
  ],
  "others": [
@@ -119,19 +104,6 @@
    "key": "美國商業博彩10月收入年增58至722億美元|"
   },
   {
-   "cat": "cat2",
-   "title": "PokerStars 設定 12 月 27 日 Sunday Million 百萬美元決賽",
-   "first_seen": "2026-12-23",
-   "sources": [
-    {
-     "name": "EEGaming",
-     "url": "https://eegaming.org/latest-news/2026/12/22/54378/pokerstars-sets-1m-sunday-million-finale-for-december-27/",
-     "published": "2026-12-23 01:20"
-    }
-   ],
-   "key": "pokerstars設定12月27日sundaymillion百萬美元決賽|"
-  },
-  {
    "cat": "cat3",
    "title": "Gaming Corps 將 Betty 合作延伸到英國",
    "first_seen": "2026-12-22",
@@ -156,20 +128,6 @@
     }
    ],
    "key": "peryagameph把嘉年華玩法搬上線品牌稿|"
-  },
-  {
-   "cat": "cat3",
-   "title": "Booming Games 與 Tap King 合作擴大 Slot 分銷",
-   "b": 1,
-   "first_seen": "2026-12-24",
-   "sources": [
-    {
-     "name": "Focus Gaming News",
-     "url": "https://focusgn.com/booming-games-tap-king-partnership",
-     "published": "2026-12-23 19:32"
-    }
-   ],
-   "key": "boominggames與tapking合作擴大slot分銷|"
   },
   {
    "cat": "cat4",
@@ -198,121 +156,65 @@
     }
    ],
    "key": "義大利下議院通過線上供應商登記冊與2027年slot加稅|"
+  },
+  {
+   "cat": "cat2",
+   "title": "SBC Americas：從預測市場到技巧遊戲，打造下一個投注品類",
+   "b": 1,
+   "first_seen": "2026-12-25",
+   "sources": [
+    {
+     "name": "SBC Americas",
+     "url": "https://sbcamericas.com/2026/12/24/sbc-summit-build-next-betting-category/",
+     "published": "2026-12-24 16:08"
+    }
+   ],
+   "key": "sbcamericas從預測市場到技巧遊戲打造下一個投注品類|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Amusnet 慶祝在波赫實體業務成長第一年",
+   "b": 1,
+   "first_seen": "2026-12-25",
+   "sources": [
+    {
+     "name": "G3 Newswire",
+     "url": "https://g3newswire.com/amusnet-marks-a-successful-first-year-of-land-based-growth-in-bosnia-and-herzegovina/",
+     "published": "2026-12-23 19:51"
+    }
+   ],
+   "key": "amusnet慶祝在波赫實體業務成長第一年|"
+  },
+  {
+   "cat": "cat4",
+   "title": "BingoPlus Play Hub 整合遊戲、行動入口與帳號指南（品牌發布）",
+   "b": 6,
+   "first_seen": "2026-12-25",
+   "sources": [
+    {
+     "name": "Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/bingoplus-play-hub-brings-games-mobile-access-account-guides/2496032",
+     "published": "2026-12-23 00:09"
+    }
+   ],
+   "key": "bingoplusplayhub整合遊戲行動入口與帳號指南品牌發布|"
+  },
+  {
+   "cat": "cat5",
+   "title": "EGR：2027 年產業預測，傳統體育博彩格局將「到達臨界點」",
+   "b": 1,
+   "first_seen": "2026-12-25",
+   "sources": [
+    {
+     "name": "EGR Intel",
+     "url": "https://www.egr.global/intel/insight/industry-predictions-for-2027-the-traditional-sportsbook-grid-will-reach-breaking-point-and-brazil-ban-likely-to-lapse/",
+     "published": "2026-12-24 18:00"
+    }
+   ],
+   "key": "egr2027年產業預測傳統體育博彩格局將到達臨界點|"
   }
  ],
  "history": [
-  {
-   "key": "gobblingturkeys|kalambagames",
-   "date": "2026-11-24",
-   "cat": "cat1",
-   "title": "Gobbling Turkeys",
-   "gp": "Kalamba Games"
-  },
-  {
-   "key": "gonzogoesmental|netent",
-   "date": "2026-11-24",
-   "cat": "cat1",
-   "title": "Gonzo Goes Mental",
-   "gp": "NetEnt"
-  },
-  {
-   "key": "chubbydragon|backseatgaming",
-   "date": "2026-11-24",
-   "cat": "cat1",
-   "title": "Chubby Dragon",
-   "gp": "Backseat Gaming"
-  },
-  {
-   "key": "diamondchristmasrushexpress|areavegas",
-   "date": "2026-11-24",
-   "cat": "cat1",
-   "title": "Diamond Christmas Rush Express",
-   "gp": "Area Vegas"
-  },
-  {
-   "key": "justwin|ctinteractive",
-   "date": "2026-11-24",
-   "cat": "cat1",
-   "title": "Just Win!",
-   "gp": "CT Interactive"
-  },
-  {
-   "key": "kenopragmaticplay|",
-   "date": "2026-11-24",
-   "cat": "cat2",
-   "title": "Keno+ — Pragmatic Play",
-   "gp": ""
-  },
-  {
-   "key": "澳門核准ultimatetexasholdem為真人荷官遊戲|",
-   "date": "2026-11-24",
-   "cat": "cat2",
-   "title": "澳門核准 Ultimate Texas Hold'em 為真人荷官遊戲",
-   "gp": ""
-  },
-  {
-   "key": "justpoker推出worldpokerleague第三季黑色星期五週末促銷|",
-   "date": "2026-11-24",
-   "cat": "cat2",
-   "title": "JUST POKER 推出 World Poker League 第三季黑色星期五週末促銷",
-   "gp": ""
-  },
-  {
-   "key": "stake在阿根廷拉里奧哈省上線成為第二個受監理轄區|",
-   "date": "2026-11-24",
-   "cat": "cat3",
-   "title": "Stake 在阿根廷拉里奧哈省上線，成為第二個受監理轄區",
-   "gp": ""
-  },
-  {
-   "key": "wazdan經lightwonder聚合平台進入南非worldsportsbetting|",
-   "date": "2026-11-24",
-   "cat": "cat3",
-   "title": "Wazdan 經 Light & Wonder 聚合平台進入南非 World Sports Betting",
-   "gp": ""
-  },
-  {
-   "key": "lottomatica股東通過與cirsa合併|",
-   "date": "2026-11-24",
-   "cat": "cat3",
-   "title": "Lottomatica 股東通過與 CIRSA 合併",
-   "gp": ""
-  },
-  {
-   "key": "entain傳洽談把中東歐剩餘股權賣給cvc|",
-   "date": "2026-11-24",
-   "cat": "cat3",
-   "title": "Entain 傳洽談把中東歐剩餘股權賣給 CVC",
-   "gp": ""
-  },
-  {
-   "key": "kaizengaming以betano取得pagcor牌照進入菲律賓|",
-   "date": "2026-11-24",
-   "cat": "cat4",
-   "title": "Kaizen Gaming 以 Betano 取得 PAGCOR 牌照進入菲律賓",
-   "gp": ""
-  },
-  {
-   "key": "麻州10月賭場營收年減68至9030萬美元slot占6630萬|",
-   "date": "2026-11-24",
-   "cat": "cat5",
-   "title": "麻州 10 月賭場營收年減 6.8% 至 9,030 萬美元，Slot 占 6,630 萬",
-   "gp": ""
-  },
-  {
-   "key": "阿根廷10月線上博彩稅收年增47但估計約75市場在灰色地帶|",
-   "date": "2026-11-24",
-   "cat": "cat5",
-   "title": "阿根廷 10 月線上博彩稅收年增 47%，但估計約 75% 市場在灰色地帶",
-   "gp": ""
-  },
-  {
-   "key": "立陶宛前九個月線上博彩占市場78線上slot機台年增30|",
-   "date": "2026-11-24",
-   "cat": "cat5",
-   "title": "立陶宛前九個月線上博彩占市場 78%，線上 Slot 機台年增 30%",
-   "gp": ""
-  },
   {
    "key": "superacemr360|jili",
    "date": "2026-11-25",
@@ -3965,6 +3867,118 @@
    "date": "2026-12-24",
    "cat": "cat5",
    "title": "H2GC 預估奧地利線上賭場 2028 年 5.9 億歐元",
+   "gp": ""
+  },
+  {
+   "key": "goldlineexpress|boominggames",
+   "date": "2026-12-25",
+   "cat": "cat1",
+   "title": "Goldline Express",
+   "gp": "Booming Games"
+  },
+  {
+   "key": "suitcaseman|caesarsentertainment",
+   "date": "2026-12-25",
+   "cat": "cat1",
+   "title": "Suitcase Man",
+   "gp": "Caesars Entertainment"
+  },
+  {
+   "key": "bonsaigold2xmasholdwin|novomatic",
+   "date": "2026-12-25",
+   "cat": "cat1",
+   "title": "Bonsai Gold 2 Xmas: Hold & Win",
+   "gp": "Novomatic"
+  },
+  {
+   "key": "coinrushiceage|galaxsys",
+   "date": "2026-12-25",
+   "cat": "cat1",
+   "title": "Coin Rush: Ice Age",
+   "gp": "Galaxsys"
+  },
+  {
+   "key": "jokersstreakx25|mascotgaming",
+   "date": "2026-12-25",
+   "cat": "cat1",
+   "title": "Joker's Streak X25",
+   "gp": "Mascot Gaming"
+  },
+  {
+   "key": "pokerstars12月27日sundaymillion百萬美元決賽|",
+   "date": "2026-12-25",
+   "cat": "cat2",
+   "title": "PokerStars 12 月 27 日 Sunday Million 百萬美元決賽",
+   "gp": ""
+  },
+  {
+   "key": "線上撲克seo關鍵字排名變動|",
+   "date": "2026-12-25",
+   "cat": "cat2",
+   "title": "線上撲克 SEO 關鍵字排名變動",
+   "gp": ""
+  },
+  {
+   "key": "endorphina為瑞士賭場平台供應slot|",
+   "date": "2026-12-25",
+   "cat": "cat3",
+   "title": "Endorphina 為瑞士賭場平台供應 Slot",
+   "gp": ""
+  },
+  {
+   "key": "williamhill888mrgreen退出奧地利市場|",
+   "date": "2026-12-25",
+   "cat": "cat3",
+   "title": "William Hill、888、Mr Green 退出奧地利市場",
+   "gp": ""
+  },
+  {
+   "key": "boominggames與tapking合作擴大slot分銷|",
+   "date": "2026-12-25",
+   "cat": "cat3",
+   "title": "Booming Games 與 Tap King 合作擴大 Slot 分銷",
+   "gp": ""
+  },
+  {
+   "key": "casinoplus執行長呼籲把負責任博彩放在業務核心品牌發布|",
+   "date": "2026-12-25",
+   "cat": "cat4",
+   "title": "Casino Plus 執行長呼籲把負責任博彩放在業務核心（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "gamezonetongits從牌桌走向線上品牌發布|",
+   "date": "2026-12-25",
+   "cat": "cat4",
+   "title": "GameZone Tongits：從牌桌走向線上（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "pagcor整併玩家排除規則要求24小時內退款|",
+   "date": "2026-12-25",
+   "cat": "cat4",
+   "title": "PAGCOR 整併玩家排除規則，要求 24 小時內退款",
+   "gp": ""
+  },
+  {
+   "key": "2027年igaming更聰明的科技更嚴的監管|",
+   "date": "2026-12-25",
+   "cat": "cat5",
+   "title": "2027 年 iGaming：更聰明的科技、更嚴的監管",
+   "gp": ""
+  },
+  {
+   "key": "2026年博彩股為何重挫預測市場衝擊flutterdraftkings|",
+   "date": "2026-12-25",
+   "cat": "cat5",
+   "title": "2026 年博彩股為何重挫：預測市場衝擊 Flutter、DraftKings",
+   "gp": ""
+  },
+  {
+   "key": "阿根廷首部全國性線上博彩廣告限制法生效|",
+   "date": "2026-12-25",
+   "cat": "cat5",
+   "title": "阿根廷首部全國性線上博彩廣告限制法生效",
    "gp": ""
   }
  ],
