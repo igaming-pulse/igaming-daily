@@ -1,0 +1,4 @@
+machine=NAS
+started=1798223406
+status=running
+updated=2026-12-26 02:30:06
