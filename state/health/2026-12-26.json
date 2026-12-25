@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（71 天）、GiocoNews（57 天）、JILI 官網新作（38 天）、OMNIPLAY（尊博）官網新作（26 天）、YellowBat（25 天） 等 11 個；請檢查網址或改抓取方式",
+  "🟠 今天窗內候選 36 則，不到同類型日子中位數 393 則的一半，先懷疑抓取、再判斷新聞少"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 2016,
+   "plan": 1000,
+   "period_end": "2027-01-14",
+   "today_use": -999,
+   "daily_use": 4,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 19,
+   "need_until_reset": 76
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 52,
+   "remaining": 1017,
+   "period_end": "2027-01-14",
+   "days_to_reset": 19,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 5,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 111,
+   "failed_today": [
+    "YellowBat",
+    "Gamingsoft Blog",
+    "GiocoNews",
+    "SunStar",
+    "Kansspelautoriteit",
+    "BigWinBoard 新作列表",
+    "Yellow Bat 官網新作",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "FA CHAI 官網新作",
+    "iGamingToday",
+    "Yogonet — Pragmatic Play 專頁",
+    "NEXT.io",
+    "Stake Blog",
+    "📋 Weekend Reels（週六檢查點）"
+   ],
+   "streak_3d": [
+    "BigWinBoard 新作列表",
+    "GiocoNews",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "YellowBat",
+    "Yellow Bat 官網新作",
+    "iGamingToday",
+    "FA CHAI 官網新作",
+    "Gamingsoft Blog",
+    "Kansspelautoriteit",
+    "📋 Weekend Reels（週六檢查點）"
+   ]
+  },
+  "candidates": {
+   "today": 36,
+   "median_same_type": 393,
+   "basis_days": 5,
+   "type": "平日窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 1,
+   "fixes": 1
+  }
+ }
+}

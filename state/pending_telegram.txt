@@ -1,40 +1,36 @@
-🎰 iGaming 市場日報 2026-12-25（週五）
-🎰 Slot 5 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-26（週六）
+🎰 Slot 1 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Goldline Express／Booming Games：Base Game 推動軸收集金礦車獎金，最高 5,000x
-・菲律賓：PAGCOR 整併玩家排除規則，線上營運商須 24 小時內自動退款
-・市場：William Hill、888、Mr Green 12/30 退出奧地利；Flutter、DraftKings 市值受預測市場衝擊
+・Slot：今天沒有第一、二級新作，僅 PoggiPlay Elite Christmas Coin（Hold & Win，第三級）
+・菲律賓：PAGCOR 為新建陸上賭場訂五級牌照門檻（最低 5,000 萬美元）
+・市場：保加利亞 2027 年稅率 21%、廣告禁令 1/1 生效；南非擬課 20% 線上博彩稅
 
 🎰 Slot 新遊戲
-01 [原創] Goldline Express – Booming Games
-02 [原創] Suitcase Man – Caesars Entertainment
-・換皮／資料不足：Bonsai Gold 2 Xmas、Coin Rush: Ice Age、Joker's Streak X25
+・換皮／資料不足：Elite Christmas Coin（PoggiPlay）
 
 🕹️ 非 Slot 新內容
-01 📦 PokerStars Sunday Million 百萬美元決賽（12/27）
-02 線上撲克 SEO 關鍵字排名變動
+01 📦 從預測市場到技能遊戲：打造下一個投注品類（SBC Summit）
 
-🤝 動態：主流 GP／平台
-01 Endorphina 為瑞士賭場平台供應 Slot
-02 William Hill、888、Mr Green 退出奧地利
-03 📦 Booming Games 與 Tap King 合作擴大分銷
+🤝 主流 GP／平台
+01 RubyPlay 在賓州一次接上四家營運商
+02 荷蘭 Ksa 維持 Qbet 母公司 2,485 萬歐元罰款
+03 📦 Amusnet 慶祝波赫實體業務成長第一年
 
-🇵🇭 動態：菲律賓 GP／平台
-01 Casino Plus 執行長呼籲負責任博彩（品牌發布）
-02 📦 GameZone Tongits 從牌桌走向線上（品牌發布）
-03 📦 PAGCOR 整併玩家排除規則
+🇵🇭 菲律賓
+01 PAGCOR 為新建陸上賭場訂出五級牌照門檻
+02 📦 BingoPlus Play Hub 整合遊戲、行動入口與帳號指南（品牌發布）
 
 📊 市場數據 & 趨勢
-01 2027 年 iGaming：更聰明的科技、更嚴的監管
-02 2026 年博彩股重挫：預測市場衝擊 Flutter、DraftKings
-03 阿根廷線上博彩廣告限制法生效
+01 保加利亞線上博彩稅 2027 年起 21%、2028 年 22%
+02 南非博彩商協會警告 20% 線上博彩稅
+03 巴西禁令滿三個月，每天仍新增約 180 個非法網站
 
 📝 品質備註（本次爬找判斷）
-1. 聖誕節前夕窗內新聞偏淡：harvest 窗內 157 則、完整 Slot 新作僅 2 款有新聞稿，第一級（N+1）0 款；Merlin's Magical Mayhem 因唯一來源是 11/29 評測、超過保鮮期而剔除。
-2. 來源抓取異常：BigWinBoard、JILI／OMNIPLAY／Yellow Bat 官網、FA CHAI 與 iGamingToday 等失敗；Firecrawl 舊 v1 端點已停用，程式列表頁全失敗，本次改用 v2 手動查證。
-3. 菲律賓區窗內只有 1 則，其餘 2 則為 📦 庫存補位；SlotsLaunch 的 Transformers、Jingle Smash 等條目查無內容資料，未收。
+1. 聖誕後淡日：harvest 窗內候選 36 則，Slot 僅 1 款有資料；Transformers: Xmas Special、Jingle Smash、Merlin's Magical Mayhem 因資料不足或僅單一來源剔除。本次收錄共 10 則，因來源與庫存都不足，不硬湊。
+2. 抓取異常：Firecrawl 呼叫 /v1/scrape 已被棄用（回應要求改用 /v2/scrape），harvest 的 iGamingToday、輪掃與週六 Weekend Reels 列表頁全數失敗；另 BigWinBoard、YellowBat、JILI、OMNIPLAY、FA CHAI 官網解析失敗。本次手動改用 v2 抓 1 次，建議修 scripts 的端點。
+3. PAGCOR 五級牌照事件為 12/9 公布，AGB 12/25 整理報導，疑似與 12/9、12/10 日報重疊，因為補充「現有業者續約適用」而收錄。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（70 天）、GiocoNews（56 天）、JILI 官網新作（37 天）、OMNIPLAY（尊博）官網新作（25 天）、YellowBat（24 天） 等 8 個；請檢查網址或改抓取方式
-2. 🟠 今天窗內候選 157 則，不到同類型日子中位數 445 則的一半，先懷疑抓取、再判斷新聞少
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（71 天）、GiocoNews（57 天）、JILI 官網新作（38 天）、OMNIPLAY（尊博）官網新作（26 天）、YellowBat（25 天） 等 11 個；請檢查網址或改抓取方式
+2. 🟠 今天窗內候選 36 則，不到同類型日子中位數 393 則的一半，先懷疑抓取、再判斷新聞少

@@ -65,58 +65,6 @@
  ],
  "others": [
   {
-   "cat": "cat2",
-   "title": "Live! Casino & Hotel Maryland 公布 2027 Mid-Atlantic Poker Open，保證獎池 120 萬美元",
-   "first_seen": "2026-12-22",
-   "sources": [
-    {
-     "name": "Casino Life Magazine",
-     "url": "https://www.casinolifemagazine.com/news/live-casino-hotel-maryland-announces-2027-mid-atlantic-poker-open-12-million-guaranteed-prizes",
-     "published": "2026-12-22 01:59"
-    }
-   ],
-   "key": "livecasinohotelmaryland公布2027midatlanticpokeropen保證獎池120萬美元|"
-  },
-  {
-   "cat": "cat3",
-   "title": "Zenith 將 Playbro 遊戲加入 OneAPI 聚合平台",
-   "first_seen": "2026-12-22",
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/12/21/127856-zenith-adds-playbro-games-to-oneapi-aggregation-platform",
-     "published": "2026-12-21 19:00"
-    }
-   ],
-   "key": "zenith將playbro遊戲加入oneapi聚合平台|"
-  },
-  {
-   "cat": "cat5",
-   "title": "美國商業博彩 10 月收入年增 5.8% 至 72.2 億美元",
-   "first_seen": "2026-12-22",
-   "sources": [
-    {
-     "name": "Yogonet International",
-     "url": "https://www.yogonet.com/international/news/2026/12/21/127847-us-commercial-gaming-revenue-rises-58-to-722-billion-in-october",
-     "published": "2026-12-21 22:17"
-    }
-   ],
-   "key": "美國商業博彩10月收入年增58至722億美元|"
-  },
-  {
-   "cat": "cat3",
-   "title": "Gaming Corps 將 Betty 合作延伸到英國",
-   "first_seen": "2026-12-22",
-   "sources": [
-    {
-     "name": "Online Gambling Quarterly",
-     "url": "https://www.ogqnews.com/gaming-corps-extends-betty-partnership-to-the-uk/",
-     "published": "2026-12-22 23:36"
-    }
-   ],
-   "key": "gamingcorps將betty合作延伸到英國|"
-  },
-  {
    "cat": "cat4",
    "title": "Peryagame PH 把嘉年華玩法搬上線（品牌稿）",
    "first_seen": "2026-12-23",
@@ -172,34 +120,6 @@
    "key": "sbcamericas從預測市場到技巧遊戲打造下一個投注品類|"
   },
   {
-   "cat": "cat3",
-   "title": "Amusnet 慶祝在波赫實體業務成長第一年",
-   "b": 1,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "G3 Newswire",
-     "url": "https://g3newswire.com/amusnet-marks-a-successful-first-year-of-land-based-growth-in-bosnia-and-herzegovina/",
-     "published": "2026-12-23 19:51"
-    }
-   ],
-   "key": "amusnet慶祝在波赫實體業務成長第一年|"
-  },
-  {
-   "cat": "cat4",
-   "title": "BingoPlus Play Hub 整合遊戲、行動入口與帳號指南（品牌發布）",
-   "b": 6,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "Manila Times",
-     "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/bingoplus-play-hub-brings-games-mobile-access-account-guides/2496032",
-     "published": "2026-12-23 00:09"
-    }
-   ],
-   "key": "bingoplusplayhub整合遊戲行動入口與帳號指南品牌發布|"
-  },
-  {
    "cat": "cat5",
    "title": "EGR：2027 年產業預測，傳統體育博彩格局將「到達臨界點」",
    "b": 1,
@@ -212,163 +132,37 @@
     }
    ],
    "key": "egr2027年產業預測傳統體育博彩格局將到達臨界點|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Bet360 不設上限、零手續費支付賠付",
+   "b": 1,
+   "first_seen": "2026-12-26",
+   "sources": [
+    {
+     "name": "iGaming AFRIKA",
+     "url": "https://igamingafrika.com/bet360-pays-out-winnings-with-no-amount-limit-and-no-fees/",
+     "published": "2026-12-25 22:24"
+    }
+   ],
+   "key": "bet360不設上限零手續費支付賠付|"
+  },
+  {
+   "cat": "cat5",
+   "title": "2027 年 1 月 1 日起歐洲博彩稅、牌照與廣告規則變動",
+   "b": 1,
+   "first_seen": "2026-12-26",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/25/220506/european-gambling-changes-1-january-2027/",
+     "published": "2026-12-25 15:00"
+    }
+   ],
+   "key": "2027年1月1日起歐洲博彩稅牌照與廣告規則變動|"
   }
  ],
  "history": [
-  {
-   "key": "superacemr360|jili",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Super Ace Mr.360",
-   "gp": "JILI"
-  },
-  {
-   "key": "3whalesoffortunelockemloadem|24karotgames",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "3 Whales of Fortune Lock'em & Load'em",
-   "gp": "24Karot Games"
-  },
-  {
-   "key": "fusionfever|fantasmagames",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Fusion Fever",
-   "gp": "Fantasma Games"
-  },
-  {
-   "key": "3flamingjokersdoublecollect|4theplayer",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "3 Flaming Jokers Double Collect",
-   "gp": "4ThePlayer"
-  },
-  {
-   "key": "rumblerichessantassleighofgold|greentube",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Rumble Riches – Santa's Sleigh of Gold",
-   "gp": "Greentube"
-  },
-  {
-   "key": "elfcoinhunt3pots|evoplay",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Elf Coin Hunt 3 Pots",
-   "gp": "Evoplay"
-  },
-  {
-   "key": "luckyjaguarultimate|tadagaming",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Lucky Jaguar Ultimate",
-   "gp": "TaDa Gaming"
-  },
-  {
-   "key": "raptor3doublemax|yggdrasil",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Raptor 3 Doublemax",
-   "gp": "Yggdrasil"
-  },
-  {
-   "key": "royalliondelights|pgsoft",
-   "date": "2026-11-25",
-   "cat": "cat1",
-   "title": "Royal Lion Delights",
-   "gp": "PG Soft"
-  },
-  {
-   "key": "buffalobahatipopokgaming|",
-   "date": "2026-11-25",
-   "cat": "cat2",
-   "title": "Buffalo Bahati — PopOK Gaming",
-   "gp": ""
-  },
-  {
-   "key": "allseasonsblackjackiconic21|",
-   "date": "2026-11-25",
-   "cat": "cat2",
-   "title": "All Seasons Blackjack — ICONIC21",
-   "gp": ""
-  },
-  {
-   "key": "pokerstars將於11月26日退出紐西蘭|",
-   "date": "2026-11-25",
-   "cat": "cat2",
-   "title": "PokerStars 將於 11 月 26 日退出紐西蘭",
-   "gp": ""
-  },
-  {
-   "key": "hacksawgaming經betrivers在德拉瓦上線成為美國第六州|",
-   "date": "2026-11-25",
-   "cat": "cat3",
-   "title": "Hacksaw Gaming 經 BetRivers 在德拉瓦上線，成為美國第六州",
-   "gp": ""
-  },
-  {
-   "key": "elagames與novibet合作首批28款slot上架|",
-   "date": "2026-11-25",
-   "cat": "cat3",
-   "title": "ELA Games 與 Novibet 合作，首批 28 款 Slot 上架",
-   "gp": ""
-  },
-  {
-   "key": "ballysintralot預計2027年1月完成收購evokewilliamhill888|",
-   "date": "2026-11-25",
-   "cat": "cat3",
-   "title": "Bally's Intralot 預計 2027 年 1 月完成收購 Evoke（William Hill、888）",
-   "gp": ""
-  },
-  {
-   "key": "allwyn延後倫敦或紐約的二次上市計畫|",
-   "date": "2026-11-25",
-   "cat": "cat3",
-   "title": "Allwyn 延後倫敦或紐約的二次上市計畫",
-   "gp": ""
-  },
-  {
-   "key": "yellowbatgaming與bingoplus簽長期獨家合作首款為reynaahas主題slot|",
-   "date": "2026-11-25",
-   "cat": "cat4",
-   "title": "Yellow Bat Gaming 與 BingoPlus 簽長期獨家合作，首款為 Reyna Ahas 主題 Slot",
-   "gp": ""
-  },
-  {
-   "key": "pagcor對luckyspin彩金遊戲爭議開罰但查無操縱|",
-   "date": "2026-11-25",
-   "cat": "cat4",
-   "title": "PAGCOR 對「Lucky Spin」彩金遊戲爭議開罰，但查無操縱",
-   "gp": ""
-  },
-  {
-   "key": "fbmphilippines25週年發表fbmsuperapp與hybridmachine|",
-   "date": "2026-11-25",
-   "cat": "cat4",
-   "title": "FBM Philippines 25 週年，發表 FBM SUPERAPP 與 Hybrid Machine",
-   "gp": ""
-  },
-  {
-   "key": "greentubeevoplaybgaming的聖誕slot都建立在熟悉功能上|",
-   "date": "2026-11-25",
-   "cat": "cat5",
-   "title": "Greentube、Evoplay、BGaming 的聖誕 Slot 都建立在熟悉功能上",
-   "gp": ""
-  },
-  {
-   "key": "clsa再下修澳門2027年賭收預測81預估年減34|",
-   "date": "2026-11-25",
-   "cat": "cat5",
-   "title": "CLSA 再下修澳門 2027 年賭收預測 8.1%，預估年減 3.4%",
-   "gp": ""
-  },
-  {
-   "key": "歐盟2025年無牌線上博彩收入916億歐元占72|",
-   "date": "2026-11-25",
-   "cat": "cat5",
-   "title": "歐盟 2025 年無牌線上博彩收入 916 億歐元，占 72%",
-   "gp": ""
-  },
   {
    "key": "sugarmegarush|pragmaticplay",
    "date": "2026-11-26",
@@ -3979,6 +3773,76 @@
    "date": "2026-12-25",
    "cat": "cat5",
    "title": "阿根廷首部全國性線上博彩廣告限制法生效",
+   "gp": ""
+  },
+  {
+   "key": "elitechristmascoin|poggiplay",
+   "date": "2026-12-26",
+   "cat": "cat1",
+   "title": "Elite Christmas Coin",
+   "gp": "PoggiPlay"
+  },
+  {
+   "key": "從預測市場到技能遊戲打造下一個投注品類|",
+   "date": "2026-12-26",
+   "cat": "cat2",
+   "title": "從預測市場到技能遊戲：打造下一個投注品類",
+   "gp": ""
+  },
+  {
+   "key": "rubyplay在賓州一次接上四家營運商|",
+   "date": "2026-12-26",
+   "cat": "cat3",
+   "title": "RubyPlay 在賓州一次接上四家營運商",
+   "gp": ""
+  },
+  {
+   "key": "荷蘭ksa維持qbet母公司2485萬歐元罰款公司已被庫拉索除名|",
+   "date": "2026-12-26",
+   "cat": "cat3",
+   "title": "荷蘭 Ksa 維持 Qbet 母公司 2,485 萬歐元罰款，公司已被庫拉索除名",
+   "gp": ""
+  },
+  {
+   "key": "amusnet慶祝在波赫實體業務成長第一年|",
+   "date": "2026-12-26",
+   "cat": "cat3",
+   "title": "Amusnet 慶祝在波赫實體業務成長第一年",
+   "gp": ""
+  },
+  {
+   "key": "pagcor為新建陸上賭場訂出五級牌照門檻最低5000萬美元|",
+   "date": "2026-12-26",
+   "cat": "cat4",
+   "title": "PAGCOR 為新建陸上賭場訂出五級牌照門檻，最低 5,000 萬美元",
+   "gp": ""
+  },
+  {
+   "key": "bingoplusplayhub整合遊戲行動入口與帳號指南品牌發布|",
+   "date": "2026-12-26",
+   "cat": "cat4",
+   "title": "BingoPlus Play Hub 整合遊戲、行動入口與帳號指南（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "保加利亞線上博彩稅2027年起為212028年升至22|",
+   "date": "2026-12-26",
+   "cat": "cat5",
+   "title": "保加利亞線上博彩稅 2027 年起為 21%、2028 年升至 22%",
+   "gp": ""
+  },
+  {
+   "key": "南非博彩商協會警告20線上博彩稅恐削弱持牌業者|",
+   "date": "2026-12-26",
+   "cat": "cat5",
+   "title": "南非博彩商協會警告 20% 線上博彩稅恐削弱持牌業者",
+   "gp": ""
+  },
+  {
+   "key": "巴西博彩禁令滿三個月每天仍新增約180個非法博彩網站|",
+   "date": "2026-12-26",
+   "cat": "cat5",
+   "title": "巴西博彩禁令滿三個月，每天仍新增約 180 個非法博彩網站",
    "gp": ""
   }
  ],
