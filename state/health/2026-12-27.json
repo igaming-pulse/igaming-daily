@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-27",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（72 天）、GiocoNews（58 天）、JILI 官網新作（39 天）、OMNIPLAY（尊博）官網新作（27 天）、YellowBat（26 天） 等 10 個；請檢查網址或改抓取方式"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 2001,
+   "plan": 1000,
+   "period_end": "2027-01-14",
+   "today_use": 15,
+   "daily_use": 6,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 18,
+   "need_until_reset": 108
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 110,
+   "remaining": 2016,
+   "period_end": "2027-01-14",
+   "days_to_reset": 18,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 5,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 110,
+   "failed_today": [
+    "YellowBat",
+    "Gamingsoft Blog",
+    "GiocoNews",
+    "SunStar",
+    "日本遊技機工業組合",
+    "Kansspelautoriteit",
+    "BigWinBoard 新作列表",
+    "Yellow Bat 官網新作",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "FA CHAI 官網新作",
+    "iGamingToday",
+    "Global Gaming Insider",
+    "InterGame Online",
+    "InterGame – iGaming Products"
+   ],
+   "streak_3d": [
+    "BigWinBoard 新作列表",
+    "GiocoNews",
+    "JILI 官網新作",
+    "OMNIPLAY（尊博）官網新作",
+    "YellowBat",
+    "Yellow Bat 官網新作",
+    "iGamingToday",
+    "FA CHAI 官網新作",
+    "Gamingsoft Blog",
+    "Kansspelautoriteit"
+   ]
+  },
+  "candidates": {
+   "today": 51,
+   "median_same_type": 41,
+   "basis_days": 5,
+   "type": "週末窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 0,
+   "fixes": 1
+  }
+ }
+}

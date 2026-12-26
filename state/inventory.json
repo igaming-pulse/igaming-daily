@@ -31,52 +31,9 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Transformers: Xmas Special",
-   "gp": "Wicked Games",
-   "b": 1,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/wicked-games/transformers-xmas-special",
-     "published": "2026-12-24 00:00"
-    }
-   ],
-   "key": "transformersxmasspecial|wickedgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Jingle Smash",
-   "gp": "7Rings Gaming",
-   "b": 1,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/7rings-gaming/jingle-smash",
-     "published": "2026-12-24 00:00"
-    }
-   ],
-   "key": "jinglesmash|7ringsgaming"
   }
  ],
  "others": [
-  {
-   "cat": "cat4",
-   "title": "Peryagame PH 把嘉年華玩法搬上線（品牌稿）",
-   "first_seen": "2026-12-23",
-   "sources": [
-    {
-     "name": "Gistlover",
-     "url": "https://www.gistlover.com/peryagame-ph-from-carnival-booths-to-digital-games-the-fun-goes-on/",
-     "published": "2026-12-22 06:07"
-    }
-   ],
-   "key": "peryagameph把嘉年華玩法搬上線品牌稿|"
-  },
   {
    "cat": "cat4",
    "title": "GameZone Tongits：從牌桌走向線上（品牌稿）",
@@ -160,149 +117,23 @@
     }
    ],
    "key": "2027年1月1日起歐洲博彩稅牌照與廣告規則變動|"
+  },
+  {
+   "cat": "cat5",
+   "title": "義大利 2027 預算案線上供應商登記冊與 Slot 加稅",
+   "b": 1,
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/23/220437/italy-2027-budget-chamber-supplier-register-slot-tax/",
+     "published": "2026-12-24 00:00"
+    }
+   ],
+   "key": "義大利2027預算案線上供應商登記冊與slot加稅|"
   }
  ],
  "history": [
-  {
-   "key": "sugarmegarush|pragmaticplay",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Sugar Megarush",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "goldenempire10k|5ggames",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "GOLDEN EMPIRE 10K",
-   "gp": "5G Games"
-  },
-  {
-   "key": "thegreenknightcamelotgold|playngo",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "The Green Knight Camelot Gold",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "3mysteryxmasstockings|kalambagames",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "3 Mystery Xmas Stockings",
-   "gp": "Kalamba Games"
-  },
-  {
-   "key": "wildhotchilipeppers|degenstudios",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Wild Hot Chili Peppers",
-   "gp": "DEGEN Studios"
-  },
-  {
-   "key": "grandpiggybuildnbreak|gamesglobal",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Grand Piggy Build 'n' Break",
-   "gp": "Games Global"
-  },
-  {
-   "key": "bonanzamoregold|bigtimegaming",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Bonanza More Gold",
-   "gp": "Big Time Gaming"
-  },
-  {
-   "key": "strangerfarms|delulugaming",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Stranger Farms",
-   "gp": "DELULU Gaming"
-  },
-  {
-   "key": "winterhotsevens|evoplay",
-   "date": "2026-11-26",
-   "cat": "cat1",
-   "title": "Winter Hot Sevens",
-   "gp": "Evoplay"
-  },
-  {
-   "key": "cluckingrush2maxxilabs|",
-   "date": "2026-11-26",
-   "cat": "cat2",
-   "title": "Clucking Rush 2 — Maxxi Labs",
-   "gp": ""
-  },
-  {
-   "key": "sagaming與betfounders合作整合真人娛樂場|",
-   "date": "2026-11-26",
-   "cat": "cat2",
-   "title": "SA Gaming 與 BetFounders 合作整合真人娛樂場",
-   "gp": ""
-  },
-  {
-   "key": "scientificgames取得bigbuckhunter授權進軍北美彩券|",
-   "date": "2026-11-26",
-   "cat": "cat3",
-   "title": "Scientific Games 取得 Big Buck Hunter 授權，進軍北美彩券",
-   "gp": ""
-  },
-  {
-   "key": "義大利sunbet與pragmaticplay合作上架400款slot與真人遊戲|",
-   "date": "2026-11-26",
-   "cat": "cat3",
-   "title": "義大利 Sunbet 與 Pragmatic Play 合作，上架 400 款 Slot 與真人遊戲",
-   "gp": ""
-  },
-  {
-   "key": "zitrodigital經imperiabet進入保加利亞|",
-   "date": "2026-11-26",
-   "cat": "cat3",
-   "title": "Zitro Digital 經 ImperiaBet 進入保加利亞",
-   "gp": ""
-  },
-  {
-   "key": "digiplus將提告追回巴西投資海外擴張計畫不變|",
-   "date": "2026-11-26",
-   "cat": "cat4",
-   "title": "DigiPlus 將提告追回巴西投資，海外擴張計畫不變",
-   "gp": ""
-  },
-  {
-   "key": "菲律賓央行提議把賭博交易排除在支付啟動服務之外|",
-   "date": "2026-11-26",
-   "cat": "cat4",
-   "title": "菲律賓央行提議把賭博交易排除在支付啟動服務之外",
-   "gp": ""
-  },
-  {
-   "key": "arenaplus公布alexeala香港公開賽的投注活躍度數據|",
-   "date": "2026-11-26",
-   "cat": "cat4",
-   "title": "ArenaPlus 公布 Alex Eala 香港公開賽的投注活躍度數據",
-   "gp": ""
-  },
-  {
-   "key": "同日三款新作都把獎金拆成分階段累積|",
-   "date": "2026-11-26",
-   "cat": "cat5",
-   "title": "同日三款新作都把獎金拆成分階段累積",
-   "gp": ""
-  },
-  {
-   "key": "foxwoods10月slot收入2860萬美元|",
-   "date": "2026-11-26",
-   "cat": "cat5",
-   "title": "Foxwoods 10 月 Slot 收入 2,860 萬美元",
-   "gp": ""
-  },
-  {
-   "key": "西班牙遊戲市場娛樂機台占303b型機在酒吧占198|",
-   "date": "2026-11-26",
-   "cat": "cat5",
-   "title": "西班牙遊戲市場：娛樂機台占 30.3%，B 型機在酒吧占 19.8%",
-   "gp": ""
-  },
   {
    "key": "hollyjollybonanza10000|boominggames",
    "date": "2026-11-27",
@@ -3843,6 +3674,83 @@
    "date": "2026-12-26",
    "cat": "cat5",
    "title": "巴西博彩禁令滿三個月，每天仍新增約 180 個非法博彩網站",
+   "gp": ""
+  },
+  {
+   "key": "wrathfirecoingrid|maxxilabs",
+   "date": "2026-12-27",
+   "cat": "cat1",
+   "title": "Wrathfire Coin Grid",
+   "gp": "Maxxi Labs"
+  },
+  {
+   "key": "transformersxmasspecial|wickedgames",
+   "date": "2026-12-27",
+   "cat": "cat1",
+   "title": "Transformers: Xmas Special",
+   "gp": "Wicked Games"
+  },
+  {
+   "key": "jinglesmash|7ringsgaming",
+   "date": "2026-12-27",
+   "cat": "cat1",
+   "title": "Jingle Smash",
+   "gp": "7Rings Gaming"
+  },
+  {
+   "key": "evolution與hasbro的gamenight與propertytycoon設計專訪|",
+   "date": "2026-12-27",
+   "cat": "cat2",
+   "title": "Evolution 與 Hasbro 的 Game Night 與 Property Tycoon 設計專訪",
+   "gp": ""
+  },
+  {
+   "key": "英國確認2027年8月起禁止未持牌業者贊助體育|",
+   "date": "2026-12-27",
+   "cat": "cat3",
+   "title": "英國確認 2027 年 8 月起禁止未持牌業者贊助體育",
+   "gp": ""
+  },
+  {
+   "key": "kambi與betparx續約美國四州運彩|",
+   "date": "2026-12-27",
+   "cat": "cat3",
+   "title": "Kambi 與 betPARX 續約美國四州運彩",
+   "gp": ""
+  },
+  {
+   "key": "digiplus董事長tanco超級應用程式與海外牌照forbes專題|",
+   "date": "2026-12-27",
+   "cat": "cat4",
+   "title": "DigiPlus 董事長 Tanco 超級應用程式與海外牌照（Forbes 專題）",
+   "gp": ""
+  },
+  {
+   "key": "arenaplus用戶下注數據joshua對fury品牌發布|",
+   "date": "2026-12-27",
+   "cat": "cat4",
+   "title": "ArenaPlus 用戶下注數據：Joshua 對 Fury（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "blask菲律賓博彩市場居全球第九|",
+   "date": "2026-12-27",
+   "cat": "cat5",
+   "title": "Blask：菲律賓博彩市場居全球第九",
+   "gp": ""
+  },
+  {
+   "key": "羅馬尼亞2025年未持牌業者占線上博彩64|",
+   "date": "2026-12-27",
+   "cat": "cat5",
+   "title": "羅馬尼亞 2025 年未持牌業者占線上博彩 64%",
+   "gp": ""
+  },
+  {
+   "key": "英國賭場業洗錢防制不合規率52|",
+   "date": "2026-12-27",
+   "cat": "cat5",
+   "title": "英國賭場業洗錢防制不合規率 52%",
    "gp": ""
   }
  ],

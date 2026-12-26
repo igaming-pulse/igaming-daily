@@ -1,36 +1,35 @@
-🎰 iGaming 市場日報 2026-12-26（週六）
-🎰 Slot 1 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-27（週日）
+🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Slot：今天沒有第一、二級新作，僅 PoggiPlay Elite Christmas Coin（Hold & Win，第三級）
-・菲律賓：PAGCOR 為新建陸上賭場訂五級牌照門檻（最低 5,000 萬美元）
-・市場：保加利亞 2027 年稅率 21%、廣告禁令 1/1 生效；南非擬課 20% 線上博彩稅
+・Wrathfire Coin Grid（Maxxi Labs）：盤面金幣同步進 5×5 金幣格，連線即時派彩
+・DigiPlus 董事長談超級應用程式、巴西與南非牌照，電子錢包斷鏈後仍在找新成長
+・Blask：菲律賓居全球第九大博彩市場，市場興趣年增 118.4%
 
 🎰 Slot 新遊戲
-・換皮／資料不足：Elite Christmas Coin（PoggiPlay）
+01 [原創] 📦 Wrathfire Coin Grid – Maxxi Labs
+・換皮／資料不足：Transformers: Xmas Special、Jingle Smash
 
 🕹️ 非 Slot 新內容
-01 📦 從預測市場到技能遊戲：打造下一個投注品類（SBC Summit）
+01 Game Night 與 Property Tycoon – Evolution（Hasbro 授權設計專訪）
 
-🤝 主流 GP／平台
-01 RubyPlay 在賓州一次接上四家營運商
-02 荷蘭 Ksa 維持 Qbet 母公司 2,485 萬歐元罰款
-03 📦 Amusnet 慶祝波赫實體業務成長第一年
+🤝 動態：主流 GP／平台
+01 英國確認自 2027 年 8 月起禁止未持牌業者贊助體育與文化活動
+02 Kambi 與 betPARX 續約，涵蓋美國四州
 
-🇵🇭 菲律賓
-01 PAGCOR 為新建陸上賭場訂出五級牌照門檻
-02 📦 BingoPlus Play Hub 整合遊戲、行動入口與帳號指南（品牌發布）
+🇵🇭 動態：菲律賓 GP／平台
+01 DigiPlus 董事長 Tanco：超級應用程式與海外牌照（Forbes 專題）
+02 ArenaPlus 用戶下注數據：Joshua 對 Fury（品牌發布）
 
 📊 市場數據 & 趨勢
-01 保加利亞線上博彩稅 2027 年起 21%、2028 年 22%
-02 南非博彩商協會警告 20% 線上博彩稅
-03 巴西禁令滿三個月，每天仍新增約 180 個非法網站
+01 Blask：菲律賓博彩市場居全球第九
+02 羅馬尼亞未持牌業者占線上博彩 64%
+03 英國賭場業洗錢防制不合規率 52%
 
 📝 品質備註（本次爬找判斷）
-1. 聖誕後淡日：harvest 窗內候選 36 則，Slot 僅 1 款有資料；Transformers: Xmas Special、Jingle Smash、Merlin's Magical Mayhem 因資料不足或僅單一來源剔除。本次收錄共 10 則，因來源與庫存都不足，不硬湊。
-2. 抓取異常：Firecrawl 呼叫 /v1/scrape 已被棄用（回應要求改用 /v2/scrape），harvest 的 iGamingToday、輪掃與週六 Weekend Reels 列表頁全數失敗；另 BigWinBoard、YellowBat、JILI、OMNIPLAY、FA CHAI 官網解析失敗。本次手動改用 v2 抓 1 次，建議修 scripts 的端點。
-3. PAGCOR 五級牌照事件為 12/9 公布，AGB 12/25 整理報導，疑似與 12/9、12/10 日報重疊，因為補充「現有業者續約適用」而收錄。
+1. 聖誕週末窗內新聞偏淡，共 11 則（低於平常）；harvest 窗內 Slot 候選只有一篇 European Gaming 週報，其中 6 款皆已於 12/21–12/25 收過。
+2. Slot 由庫存補位：Merlin's Magical Mayhem 只有 iGamingToday 單一評測、上線日無獨立確認，已剔除。
+3. ⚠️ 本次 harvest 的 Firecrawl 呼叫全數失敗（/v1/scrape 已被官方棄用，需改 /v2），iGamingToday 與輪掃列表頁、FA CHAI 都沒抓到，另 YellowBat、JILI、OMNIPLAY、BigWinBoard 官網新作也解析失敗，可能造成漏收；查證階段已改用 /v2 正常運作。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（71 天）、GiocoNews（57 天）、JILI 官網新作（38 天）、OMNIPLAY（尊博）官網新作（26 天）、YellowBat（25 天） 等 11 個；請檢查網址或改抓取方式
-2. 🟠 今天窗內候選 36 則，不到同類型日子中位數 393 則的一半，先懷疑抓取、再判斷新聞少
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（72 天）、GiocoNews（58 天）、JILI 官網新作（39 天）、OMNIPLAY（尊博）官網新作（27 天）、YellowBat（26 天） 等 10 個；請檢查網址或改抓取方式
