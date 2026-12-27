@@ -1,0 +1,40 @@
+🎰 iGaming 市場日報 2026-12-25（週五）
+🎰 Slot 5 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+
+⭐ 今日重點
+・Goldline Express／Booming Games：Base Game 推動軸收集金礦車獎金，最高 5,000x
+・菲律賓：PAGCOR 整併玩家排除規則，線上營運商須 24 小時內自動退款
+・市場：William Hill、888、Mr Green 12/30 退出奧地利；Flutter、DraftKings 市值受預測市場衝擊
+
+🎰 Slot 新遊戲
+01 [原創] Goldline Express – Booming Games
+02 [原創] Suitcase Man – Caesars Entertainment
+・換皮／資料不足：Bonsai Gold 2 Xmas、Coin Rush: Ice Age、Joker's Streak X25
+
+🕹️ 非 Slot 新內容
+01 📦 PokerStars Sunday Million 百萬美元決賽（12/27）
+02 線上撲克 SEO 關鍵字排名變動
+
+🤝 動態：主流 GP／平台
+01 Endorphina 為瑞士賭場平台供應 Slot
+02 William Hill、888、Mr Green 退出奧地利
+03 📦 Booming Games 與 Tap King 合作擴大分銷
+
+🇵🇭 動態：菲律賓 GP／平台
+01 Casino Plus 執行長呼籲負責任博彩（品牌發布）
+02 📦 GameZone Tongits 從牌桌走向線上（品牌發布）
+03 📦 PAGCOR 整併玩家排除規則
+
+📊 市場數據 & 趨勢
+01 2027 年 iGaming：更聰明的科技、更嚴的監管
+02 2026 年博彩股重挫：預測市場衝擊 Flutter、DraftKings
+03 阿根廷線上博彩廣告限制法生效
+
+📝 品質備註（本次爬找判斷）
+1. 聖誕節前夕窗內新聞偏淡：harvest 窗內 157 則、完整 Slot 新作僅 2 款有新聞稿，第一級（N+1）0 款；Merlin's Magical Mayhem 因唯一來源是 11/29 評測、超過保鮮期而剔除。
+2. 來源抓取異常：BigWinBoard、JILI／OMNIPLAY／Yellow Bat 官網、FA CHAI 與 iGamingToday 等失敗；Firecrawl 舊 v1 端點已停用，程式列表頁全失敗，本次改用 v2 手動查證。
+3. 菲律賓區窗內只有 1 則，其餘 2 則為 📦 庫存補位；SlotsLaunch 的 Transformers、Jingle Smash 等條目查無內容資料，未收。
+
+⚙️ 系統警報
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（70 天）、GiocoNews（56 天）、JILI 官網新作（37 天）、OMNIPLAY（尊博）官網新作（25 天）、YellowBat（24 天） 等 8 個；請檢查網址或改抓取方式
+2. 🟠 今天窗內候選 157 則，不到同類型日子中位數 445 則的一半，先懷疑抓取、再判斷新聞少
