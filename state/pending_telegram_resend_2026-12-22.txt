@@ -1,0 +1,41 @@
+🎰 iGaming 市場日報 2026-12-22（週二）
+🎰 Slot 5 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 3 ・ 📊 市場數據 3
+
+⭐ 今日重點
+・PG Soft《Pyramid Rising》：6×6 擴散倍數，10,000x、RTP 96.75%
+・菲律賓：最高法院呼籲國會立法；Betano 取得 PAGCOR 牌照被視為進亞洲入口
+・義大利 11 月 Slot：Pragmatic Play 10% 取代 Playtech 居首
+
+🎰 Slot 新遊戲
+01 [原創] 🆕 Pyramid Rising – PG Soft
+02 [原創] Furensics ClusterBreaker – Stakelogic
+・換皮／資料不足：Throne of Gold Hold & Win（Hacksaw）、Burning Spins 243 Collect and Win（1spin4win）、Cash Stash Xmas Bash Cash Grab（BOYLE）
+
+🕹️ 非 Slot 新內容
+01 PokerStars 2027 年 1 月 New Year Series，256 場
+02 Resorts World 紐約市撲克室開幕
+03 StarCasinò 聖誕檔期 Crazy Time 與傳統牌戲
+
+🤝 主流 GP／平台
+01 Stake 取得塞爾維亞與巴拉圭執照，2027 年目標再 15 張
+02 Peter & Sons 經 Quigioco 在義大利上線 60 款
+03 Inspired 與 Exacta 簽歷史賽馬機台授權
+04 Betsson 取得芬蘭五張執照
+
+🇵🇭 菲律賓
+01 BingoPlus App Center 說明（品牌發布）
+02 Betano 取得 PAGCOR 牌照分析
+03 最高法院呼籲國會立法規範線上賭博
+
+📊 市場數據
+01 義大利 11 月線上 Slot 供應商排名
+02 英國線上 Slot 節慶季收入 +10.5%
+03 Acebet Wrapped 實際 RTP 研究
+
+📝 品質備註（本次爬找判斷）
+1. 今日 Slot 新作偏淡：SlotsLaunch 的 Budai Coins、Street Hustle、Aloha Blaze、Coin Cryptex 等條目搜尋不到任何資料，未收；Merlin's Magical Mayhem 主來源 11/29 超出保鮮期，剔除。Slot 完整卡片僅 2 款，庫存無可補。
+2. ⚠️ 抓取異常：harvest 的 Firecrawl 呼叫全數失敗（/v1/scrape 已停用，需改 /v2），iGamingToday 與輪掃列表頁未抓到；BigWinBoard、JILI、OMNIPLAY、Yellow Bat、FA CHAI 官網新作也解析失敗，今日 Slot 來源覆蓋不完整，不是真實淡季。我自己查證改用 v2 端點可正常運作。
+3. 疑似與 12/20 FDJ United 重疊：Betsson 芬蘭五張執照為不同公司的新事件，已收。
+
+⚙️ 系統警報
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（67 天）、GiocoNews（53 天）、JILI 官網新作（34 天）、OMNIPLAY（尊博）官網新作（22 天）、YellowBat（21 天） 等 9 個；請檢查網址或改抓取方式
