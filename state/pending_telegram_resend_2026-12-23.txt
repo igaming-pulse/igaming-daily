@@ -1,0 +1,44 @@
+🎰 iGaming 市場日報 2026-12-23（週三）
+🎰 Slot 6 ・ 🕹️ 非 Slot 4 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 4 ・ 📊 市場數據 3
+
+⭐ 今日重點
+・Jili《Money Coming 30000》：數字符號免連線給獎，Award 符號可擴成最多三塊盤面
+・Casino Plus 聖誕活動把 Super Ace Plus 做成現金抽獎載具；PAGCOR 傳出職能拆分與直撥 PhilHealth
+・11 位高層預測 2027：AI 即時合規、芬蘭開放，內容從「量」轉向 IP 與客製
+
+🎰 Slot 新遊戲
+01 [N+1] Money Coming 30000 – Jili
+02 [原創] Flight of Thunderbird – 24Karot
+03 [原創] Book of Aviatrix – Aviatrix
+・換皮／資料不足：PERFECT 8（Light & Wonder）、Budai Coins（Evoplay）、Goldrush Book of Ra XL（Greentube）、Lightning 10 Year Storm（Aristocrat）
+
+🕹️ 非 Slot 新內容
+01 Wheel of Fortune Frenzy – IGT（首款線上真人荷官）
+02 EEZE 與 Yggdrasil 結盟擴張 Slot 垂直業務
+03 FashionTV Gaming Live Roulette Show – CT Interactive
+04 SplitX – SmartSoft（Crash 中途進場）
+
+🤝 動態：主流 GP／平台
+01 SD Tech 加入 Yggdrasil YGG Masters
+02 Caesars 在密西根上線自有 Caesars Jackpots
+03 Dana White 買下加密賭場 Goated.com
+04 Amusnet 在西班牙 Codere.es 上線
+
+🇵🇭 動態：菲律賓 GP／平台
+01 Casino Plus 聖誕活動：Super Ace Plus、Angpao Rain（品牌發布）
+02 BingoPlus 改版 My BingoPlus App（品牌發布）
+03 馬可仕：2027 起 PAGCOR、PCSO 直撥 PhilHealth
+04 GCG 建議拆分 PAGCOR 職能
+
+📊 市場數據 & 趨勢
+01 2027 iGaming 趨勢：11 位高層
+02 巴西 2026 年封鎖逾 12.6 萬非法站台
+03 馬爾他 MGA 執照數連年下滑
+
+📝 品質備註（本次爬找判斷）
+1. 來源健檢有 8 個來源失敗（BigWinBoard、YellowBat、JILI／OMNIPLAY／FA CHAI 官網、GiocoNews 等），且 Firecrawl v1 API 已停用（/v1/scrape deprecated），harvest 的第二層列表頁（iGamingToday、輪掃、觸發）全數失敗；這是抓取異常，不是淡季。本次 Firecrawl 改用 v2 手動補抓 3 次。harvest.py 需改 v2。
+2. Money Coming 30000 的原廠稿 Focus GN 為 12/11、Yogonet 12/22 才刊出，疑似與 12/11 重疊但日報未曾收錄過，依規則收進來；RTP 僅第三方數據。
+3. 當天新作 6 款（含精簡卡片），未動用庫存；BingoPlus Play Hub、PAGCOR 排除規則（原事件 12/4）因重複／窗外剔除。
+
+⚙️ 系統警報
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（68 天）、GiocoNews（54 天）、JILI 官網新作（35 天）、OMNIPLAY（尊博）官網新作（23 天）、YellowBat（22 天） 等 10 個；請檢查網址或改抓取方式
