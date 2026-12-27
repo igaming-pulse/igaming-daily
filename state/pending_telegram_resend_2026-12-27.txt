@@ -1,0 +1,35 @@
+🎰 iGaming 市場日報 2026-12-27（週日）
+🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+
+⭐ 今日重點
+・Wrathfire Coin Grid（Maxxi Labs）：盤面金幣同步進 5×5 金幣格，連線即時派彩
+・DigiPlus 董事長談超級應用程式、巴西與南非牌照，電子錢包斷鏈後仍在找新成長
+・Blask：菲律賓居全球第九大博彩市場，市場興趣年增 118.4%
+
+🎰 Slot 新遊戲
+01 [原創] 📦 Wrathfire Coin Grid – Maxxi Labs
+・換皮／資料不足：Transformers: Xmas Special、Jingle Smash
+
+🕹️ 非 Slot 新內容
+01 Game Night 與 Property Tycoon – Evolution（Hasbro 授權設計專訪）
+
+🤝 動態：主流 GP／平台
+01 英國確認自 2027 年 8 月起禁止未持牌業者贊助體育與文化活動
+02 Kambi 與 betPARX 續約，涵蓋美國四州
+
+🇵🇭 動態：菲律賓 GP／平台
+01 DigiPlus 董事長 Tanco：超級應用程式與海外牌照（Forbes 專題）
+02 ArenaPlus 用戶下注數據：Joshua 對 Fury（品牌發布）
+
+📊 市場數據 & 趨勢
+01 Blask：菲律賓博彩市場居全球第九
+02 羅馬尼亞未持牌業者占線上博彩 64%
+03 英國賭場業洗錢防制不合規率 52%
+
+📝 品質備註（本次爬找判斷）
+1. 聖誕週末窗內新聞偏淡，共 11 則（低於平常）；harvest 窗內 Slot 候選只有一篇 European Gaming 週報，其中 6 款皆已於 12/21–12/25 收過。
+2. Slot 由庫存補位：Merlin's Magical Mayhem 只有 iGamingToday 單一評測、上線日無獨立確認，已剔除。
+3. ⚠️ 本次 harvest 的 Firecrawl 呼叫全數失敗（/v1/scrape 已被官方棄用，需改 /v2），iGamingToday 與輪掃列表頁、FA CHAI 都沒抓到，另 YellowBat、JILI、OMNIPLAY、BigWinBoard 官網新作也解析失敗，可能造成漏收；查證階段已改用 /v2 正常運作。
+
+⚙️ 系統警報
+1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（72 天）、GiocoNews（58 天）、JILI 官網新作（39 天）、OMNIPLAY（尊博）官網新作（27 天）、YellowBat（26 天） 等 10 個；請檢查網址或改抓取方式
