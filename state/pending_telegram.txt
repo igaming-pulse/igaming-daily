@@ -1,35 +1,32 @@
-🎰 iGaming 市場日報 2026-12-27（週日）
-🎰 Slot 3 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 2 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-28（週一）
+🎰 Slot 4 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
 
 ⭐ 今日重點
-・Wrathfire Coin Grid（Maxxi Labs）：盤面金幣同步進 5×5 金幣格，連線即時派彩
-・DigiPlus 董事長談超級應用程式、巴西與南非牌照，電子錢包斷鏈後仍在找新成長
-・Blask：菲律賓居全球第九大博彩市場，市場興趣年增 118.4%
+・Slot：聖誕假期新作少，今天只有換皮／資料不足的精簡卡片，沒有 N+1 或原創款
+・菲律賓：DigiPlus 公布 2027 年 100 款新遊戲，60 款為在地化 Slot
+・市場：AGA 年終信點名 Kalshi／CFTC；Polymarket 組合單聖誕日扣費後虧損約 9%
 
 🎰 Slot 新遊戲
-01 [原創] 📦 Wrathfire Coin Grid – Maxxi Labs
-・換皮／資料不足：Transformers: Xmas Special、Jingle Smash
-
-🕹️ 非 Slot 新內容
-01 Game Night 與 Property Tycoon – Evolution（Hasbro 授權設計專訪）
+・換皮／資料不足：Queen of Xmas（Spinomenal）、Bigger Piggy Bank Football（Inspired Gaming）、📦 Happy Money Hogs: Triple Hit Combo（Inspired Gaming）、📦 Fat Sacks（Backseat Gaming）
 
 🤝 動態：主流 GP／平台
-01 英國確認自 2027 年 8 月起禁止未持牌業者贊助體育與文化活動
-02 Kambi 與 betPARX 續約，涵蓋美國四州
+01 AGA 執行長在年終信點名 Kalshi 與 CFTC，2027 年新增「數位開包」產品為目標
+02 瑞典 Spelpaus 遭 DDoS 與聖誕日當機，持牌業者全面無法登入
+03 Bragg Gaming 自 Nasdaq 轉至 OTCQB 交易
+04 📦（12/25）Bet360 在象牙海岸取消提款上限與手續費
 
 🇵🇭 動態：菲律賓 GP／平台
-01 DigiPlus 董事長 Tanco：超級應用程式與海外牌照（Forbes 專題）
-02 ArenaPlus 用戶下注數據：Joshua 對 Fury（品牌發布）
+01 DigiPlus 公布 2027 年 100 款新遊戲目標，其中 60 款為在地化 Slot
+02 Casino Plus 聖誕活動 Winsday Extra! 直播抽獎（品牌發布）
 
 📊 市場數據 & 趨勢
-01 Blask：菲律賓博彩市場居全球第九
-02 羅馬尼亞未持牌業者占線上博彩 64%
-03 英國賭場業洗錢防制不合規率 52%
+01 分析師：AI 可能讓營運商把內容與技術重新外包給供應商
+02 Polymarket US 組合單聖誕日買方賠付持平，扣費後虧損約 9%
 
 📝 品質備註（本次爬找判斷）
-1. 聖誕週末窗內新聞偏淡，共 11 則（低於平常）；harvest 窗內 Slot 候選只有一篇 European Gaming 週報，其中 6 款皆已於 12/21–12/25 收過。
-2. Slot 由庫存補位：Merlin's Magical Mayhem 只有 iGamingToday 單一評測、上線日無獨立確認，已剔除。
-3. ⚠️ 本次 harvest 的 Firecrawl 呼叫全數失敗（/v1/scrape 已被官方棄用，需改 /v2），iGamingToday 與輪掃列表頁、FA CHAI 都沒抓到，另 YellowBat、JILI、OMNIPLAY、BigWinBoard 官網新作也解析失敗，可能造成漏收；查證階段已改用 /v2 正常運作。
+1. 聖誕假期窗內新聞偏少：harvest 窗內候選僅 38 則，Slot 只有 Queen of Xmas、Bigger Piggy Bank Football 兩款窗內新作且資料不足，Gem Horde、Lucky Ling、Horns of Prosperity 等為 12/29 後上線預告、缺窗內有日期的來源，已進庫存。非 Slot 區窗內 0 則，搜尋後仍無合格內容，該區從缺。
+2. DigiPlus 100 款新遊戲疑似與 12 月 9–10 日首度報導重疊，因 AGB 12/27 補充營運背景而收錄。
+3. 抓取異常：Firecrawl 回報 /v1/scrape 已棄用（需改 /v2），harvest 的 iGamingToday、FA CHAI 與 6 個列表頁今天全部失敗；Yellow Bat、JILI、OMNIPLAY 官網新作則是另一個長期問題（已連續失敗 27–40 天）。抓取不足可能讓 Slot 偏少，不是單純淡季。
 
 ⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：BigWinBoard 新作列表（72 天）、GiocoNews（58 天）、JILI 官網新作（39 天）、OMNIPLAY（尊博）官網新作（27 天）、YellowBat（26 天） 等 10 個；請檢查網址或改抓取方式
+1. 🟠 來源連續失敗 ≥3 天：GiocoNews（59 天）、JILI 官網新作（40 天）、OMNIPLAY（尊博）官網新作（28 天）、YellowBat（27 天）、Yellow Bat 官網新作（27 天） 等 10 個；請檢查網址或改抓取方式

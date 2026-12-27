@@ -1,0 +1,20 @@
+{"shown":[
+{"cat":"cat1","title":"Queen of Xmas","gp":"Spinomenal"},
+{"cat":"cat1","title":"Bigger Piggy Bank Football","gp":"Inspired Gaming"},
+{"cat":"cat1","title":"Happy Money Hogs: Triple Hit Combo","gp":"Inspired Gaming"},
+{"cat":"cat1","title":"Fat Sacks","gp":"Backseat Gaming"},
+{"cat":"cat3","title":"AGA 執行長年終信點名 Kalshi 與 CFTC"},
+{"cat":"cat3","title":"瑞典 Spelpaus 遭 DDoS 與當機，持牌業者無法登入"},
+{"cat":"cat3","title":"Bragg Gaming 自 Nasdaq 轉至 OTCQB"},
+{"cat":"cat3","title":"Bet360 在象牙海岸取消提款上限與手續費"},
+{"cat":"cat4","title":"DigiPlus 公布 2027 年 100 款新遊戲目標"},
+{"cat":"cat4","title":"Casino Plus 聖誕活動 Winsday Extra! 直播抽獎（品牌發布）"},
+{"cat":"cat5","title":"分析師：AI 可能讓營運商把內容與技術重新外包給供應商"},
+{"cat":"cat5","title":"Polymarket US 組合單聖誕日買方賠付持平，扣費後虧損約 9%"}],
+"stock":[
+{"cat":"cat1","title":"Lucky Ling: Golden Treasures","gp":"Hacksaw Gaming","b":3,"first_seen":"2026-12-28","release_date":"2026-12-30","sources":[{"name":"Casinos.com","url":"https://www.casinos.com/slots/lucky-ling-golden-treasures","published":"2026-12-28 00:00"}]},
+{"cat":"cat1","title":"Gem Horde","gp":"Pragmatic Play","b":4,"first_seen":"2026-12-28","release_date":"2027-01-04","sources":[{"name":"SlotsLaunch","url":"https://slotslaunch.com/pragmatic-play/gem-horde","published":"2026-12-28 00:00"}]},
+{"cat":"cat1","title":"Horns of Prosperity","gp":"AvatarUX","b":3,"first_seen":"2026-12-28","release_date":"2026-12-29","sources":[{"name":"SlotsLaunch","url":"https://slotslaunch.com/avatarux/horns-of-prosperity","published":"2026-12-28 00:00"}]},
+{"cat":"cat5","title":"2027 年 1 月 1 日起歐洲博彩稅、牌照與廣告規則變動","b":1,"first_seen":"2026-12-26","sources":[{"name":"European Gaming","url":"https://europeangaming.eu/portal/latest-news/2026/12/25/220506/european-gambling-changes-1-january-2027/","published":"2026-12-26 00:00"}]},
+{"cat":"cat2","title":"Chile 禁止未授權線上投注並封鎖支付","b":1,"first_seen":"2026-12-28","sources":[{"name":"Online Gambling Quarterly","url":"https://www.ogqnews.com/chile-bans-unauthorised-online-betting-and-blocks-payments/","published":"2026-12-27 03:25"}]}
+]}

@@ -31,37 +31,57 @@
     }
    ],
    "key": "merlinsmagicalmayhem|stakelogic"
+  },
+  {
+   "cat": "cat1",
+   "title": "Lucky Ling: Golden Treasures",
+   "gp": "Hacksaw Gaming",
+   "b": 3,
+   "first_seen": "2026-12-28",
+   "release_date": "2026-12-30",
+   "sources": [
+    {
+     "name": "Casinos.com",
+     "url": "https://www.casinos.com/slots/lucky-ling-golden-treasures",
+     "published": "2026-12-28 00:00"
+    }
+   ],
+   "key": "luckylinggoldentreasures|hacksawgaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Gem Horde",
+   "gp": "Pragmatic Play",
+   "b": 4,
+   "first_seen": "2026-12-28",
+   "release_date": "2027-01-04",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/pragmatic-play/gem-horde",
+     "published": "2026-12-28 00:00"
+    }
+   ],
+   "key": "gemhorde|pragmaticplay"
+  },
+  {
+   "cat": "cat1",
+   "title": "Horns of Prosperity",
+   "gp": "AvatarUX",
+   "b": 3,
+   "first_seen": "2026-12-28",
+   "release_date": "2026-12-29",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/avatarux/horns-of-prosperity",
+     "published": "2026-12-28 00:00"
+    }
+   ],
+   "key": "hornsofprosperity|avatarux"
   }
  ],
  "others": [
-  {
-   "cat": "cat4",
-   "title": "GameZone Tongits：從牌桌走向線上（品牌稿）",
-   "b": 6,
-   "first_seen": "2026-12-24",
-   "sources": [
-    {
-     "name": "PC Tech Magazine",
-     "url": "https://pctechmag.com/2026/12/gamezone-tongits-how-the-filipino-card-game-found-its-way-online/",
-     "published": "2026-12-23 13:48"
-    }
-   ],
-   "key": "gamezonetongits從牌桌走向線上品牌稿|"
-  },
-  {
-   "cat": "cat5",
-   "title": "義大利下議院通過線上供應商登記冊與 2027 年 Slot 加稅",
-   "b": 1,
-   "first_seen": "2026-12-24",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/23/220437/italy-2027-budget-chamber-supplier-register-slot-tax/",
-     "published": "2026-12-24 02:20"
-    }
-   ],
-   "key": "義大利下議院通過線上供應商登記冊與2027年slot加稅|"
-  },
   {
    "cat": "cat2",
    "title": "SBC Americas：從預測市場到技巧遊戲，打造下一個投注品類",
@@ -119,175 +139,21 @@
    "key": "2027年1月1日起歐洲博彩稅牌照與廣告規則變動|"
   },
   {
-   "cat": "cat5",
-   "title": "義大利 2027 預算案線上供應商登記冊與 Slot 加稅",
+   "cat": "cat2",
+   "title": "Chile 禁止未授權線上投注並封鎖支付",
    "b": 1,
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-28",
    "sources": [
     {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/23/220437/italy-2027-budget-chamber-supplier-register-slot-tax/",
-     "published": "2026-12-24 00:00"
+     "name": "Online Gambling Quarterly",
+     "url": "https://www.ogqnews.com/chile-bans-unauthorised-online-betting-and-blocks-payments/",
+     "published": "2026-12-27 03:25"
     }
    ],
-   "key": "義大利2027預算案線上供應商登記冊與slot加稅|"
+   "key": "chile禁止未授權線上投注並封鎖支付|"
   }
  ],
  "history": [
-  {
-   "key": "hollyjollybonanza10000|boominggames",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Holly Jolly Bonanza 10,000",
-   "gp": "Booming Games"
-  },
-  {
-   "key": "merrymultipliersdreamdrop|relaxgaming",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Merry Multipliers Dream Drop",
-   "gp": "Relax Gaming"
-  },
-  {
-   "key": "saharasriches|habanero",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Sahara's Riches",
-   "gp": "Habanero"
-  },
-  {
-   "key": "hitofpig|onlyplay",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Hit of Pig",
-   "gp": "ONLYPLAY"
-  },
-  {
-   "key": "thundercoinsxxxlholdandwin|playson",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Thunder Coins XXXL: Hold and Win",
-   "gp": "Playson"
-  },
-  {
-   "key": "greatestcatchicewheel|evoplay",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Greatest Catch: Ice Wheel",
-   "gp": "Evoplay"
-  },
-  {
-   "key": "fishinfrenzylureeminsomemore|blueprintgaming",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Fishin' Frenzy Lure 'Em In Some More",
-   "gp": "Blueprint Gaming"
-  },
-  {
-   "key": "legiftgrabber|hacksawgaming",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "Le Gift Grabber",
-   "gp": "Hacksaw Gaming"
-  },
-  {
-   "key": "4volcanochillies|kendoo",
-   "date": "2026-11-27",
-   "cat": "cat1",
-   "title": "4 Volcano Chillies",
-   "gp": "Kendoo"
-  },
-  {
-   "key": "diceiconic21|",
-   "date": "2026-11-27",
-   "cat": "cat2",
-   "title": "Dice — ICONIC21",
-   "gp": ""
-  },
-  {
-   "key": "astromasterbgaming|",
-   "date": "2026-11-27",
-   "cat": "cat2",
-   "title": "Astromaster — BGaming",
-   "gp": ""
-  },
-  {
-   "key": "eeze與聚合商21viral簽署內容合作|",
-   "date": "2026-11-27",
-   "cat": "cat2",
-   "title": "Eeze 與聚合商 21Viral 簽署內容合作",
-   "gp": ""
-  },
-  {
-   "key": "banijaygaming完成收購法國第二大賭場集團joa|",
-   "date": "2026-11-27",
-   "cat": "cat3",
-   "title": "Banijay Gaming 完成收購法國第二大賭場集團 JOA",
-   "gp": ""
-  },
-  {
-   "key": "playngo說明大幅縮減聚合商合作|",
-   "date": "2026-11-27",
-   "cat": "cat3",
-   "title": "Play'n GO 說明大幅縮減聚合商合作",
-   "gp": ""
-  },
-  {
-   "key": "octoplay與bettom在英國上線|",
-   "date": "2026-11-27",
-   "cat": "cat3",
-   "title": "Octoplay 與 betTOM 在英國上線",
-   "gp": ""
-  },
-  {
-   "key": "zitro的concept機台進駐法屬圭亞那首間賭場|",
-   "date": "2026-11-27",
-   "cat": "cat3",
-   "title": "Zitro 的 CONCEPT 機台進駐法屬圭亞那首間賭場",
-   "gp": ""
-  },
-  {
-   "key": "qtech取得pagcor遊戲聚合商認證|",
-   "date": "2026-11-27",
-   "cat": "cat4",
-   "title": "QTech 取得 PAGCOR 遊戲聚合商認證",
-   "gp": ""
-  },
-  {
-   "key": "centuryentertainment上半年營收暴增靠菲律賓線上遊戲|",
-   "date": "2026-11-27",
-   "cat": "cat4",
-   "title": "Century Entertainment 上半年營收暴增，靠菲律賓線上遊戲",
-   "gp": ""
-  },
-  {
-   "key": "fintechallianceph央行支付規則可擋下非法網賭|",
-   "date": "2026-11-27",
-   "cat": "cat4",
-   "title": "FinTech Alliance PH：央行支付規則可擋下非法網賭",
-   "gp": ""
-  },
-  {
-   "key": "raptor3與buffalobahati兩種加倍路線|",
-   "date": "2026-11-27",
-   "cat": "cat5",
-   "title": "Raptor 3 與 Buffalo Bahati：兩種加倍路線",
-   "gp": ""
-  },
-  {
-   "key": "美國商業博彩收入創第三季新高1981億美元|",
-   "date": "2026-11-27",
-   "cat": "cat5",
-   "title": "美國商業博彩收入創第三季新高 198.1 億美元",
-   "gp": ""
-  },
-  {
-   "key": "六大市場黑市占線上需求24英國黑市2027年恐翻倍|",
-   "date": "2026-11-27",
-   "cat": "cat5",
-   "title": "六大市場黑市占線上需求 24%，英國黑市 2027 年恐翻倍",
-   "gp": ""
-  },
   {
    "key": "barnbeats|avatarux",
    "date": "2026-11-28",
@@ -3751,6 +3617,90 @@
    "date": "2026-12-27",
    "cat": "cat5",
    "title": "英國賭場業洗錢防制不合規率 52%",
+   "gp": ""
+  },
+  {
+   "key": "queenofxmas|spinomenal",
+   "date": "2026-12-28",
+   "cat": "cat1",
+   "title": "Queen of Xmas",
+   "gp": "Spinomenal"
+  },
+  {
+   "key": "biggerpiggybankfootball|inspiredgaming",
+   "date": "2026-12-28",
+   "cat": "cat1",
+   "title": "Bigger Piggy Bank Football",
+   "gp": "Inspired Gaming"
+  },
+  {
+   "key": "happymoneyhogstriplehitcombo|inspiredgaming",
+   "date": "2026-12-28",
+   "cat": "cat1",
+   "title": "Happy Money Hogs: Triple Hit Combo",
+   "gp": "Inspired Gaming"
+  },
+  {
+   "key": "fatsacks|backseatgaming",
+   "date": "2026-12-28",
+   "cat": "cat1",
+   "title": "Fat Sacks",
+   "gp": "Backseat Gaming"
+  },
+  {
+   "key": "aga執行長年終信點名kalshi與cftc|",
+   "date": "2026-12-28",
+   "cat": "cat3",
+   "title": "AGA 執行長年終信點名 Kalshi 與 CFTC",
+   "gp": ""
+  },
+  {
+   "key": "瑞典spelpaus遭ddos與當機持牌業者無法登入|",
+   "date": "2026-12-28",
+   "cat": "cat3",
+   "title": "瑞典 Spelpaus 遭 DDoS 與當機，持牌業者無法登入",
+   "gp": ""
+  },
+  {
+   "key": "bragggaming自nasdaq轉至otcqb|",
+   "date": "2026-12-28",
+   "cat": "cat3",
+   "title": "Bragg Gaming 自 Nasdaq 轉至 OTCQB",
+   "gp": ""
+  },
+  {
+   "key": "bet360在象牙海岸取消提款上限與手續費|",
+   "date": "2026-12-28",
+   "cat": "cat3",
+   "title": "Bet360 在象牙海岸取消提款上限與手續費",
+   "gp": ""
+  },
+  {
+   "key": "digiplus公布2027年100款新遊戲目標|",
+   "date": "2026-12-28",
+   "cat": "cat4",
+   "title": "DigiPlus 公布 2027 年 100 款新遊戲目標",
+   "gp": ""
+  },
+  {
+   "key": "casinoplus聖誕活動winsdayextra直播抽獎品牌發布|",
+   "date": "2026-12-28",
+   "cat": "cat4",
+   "title": "Casino Plus 聖誕活動 Winsday Extra! 直播抽獎（品牌發布）",
+   "gp": ""
+  },
+  {
+   "key": "分析師ai可能讓營運商把內容與技術重新外包給供應商|",
+   "date": "2026-12-28",
+   "cat": "cat5",
+   "title": "分析師：AI 可能讓營運商把內容與技術重新外包給供應商",
+   "gp": ""
+  },
+  {
+   "key": "polymarketus組合單聖誕日買方賠付持平扣費後虧損約9|",
+   "date": "2026-12-28",
+   "cat": "cat5",
+   "title": "Polymarket US 組合單聖誕日買方賠付持平，扣費後虧損約 9%",
    "gp": ""
   }
  ],

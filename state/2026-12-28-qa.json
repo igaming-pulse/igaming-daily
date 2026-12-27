@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-28",
+ "md": "state/2026-12-28-igaming-report.md",
+ "html": "reports/2026-12-28.html",
+ "items": 12,
+ "counts": {
+  "cat1": 4,
+  "cat3": 4,
+  "cat4": 2,
+  "cat5": 2
+ },
+ "links": {
+  "checked": 26,
+  "ok": 26,
+  "broken": 0,
+  "blocked": 0,
+  "images_dropped": 0,
+  "images": 12
+ },
+ "errors": [],
+ "warnings": [],
+ "fixes": [
+  "文末｜資料來源數 18 → 14（程式依來源連結去重計算）"
+ ]
+}
