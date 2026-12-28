@@ -1,11 +1,4 @@
 {
- "2026-11-18": {
-  "start": 992,
-  "end": 984,
-  "used": 8,
-  "reset": "2026-12-14",
-  "reset_source": "api"
- },
  "2026-11-20": {
   "start": 962,
   "end": 949,
@@ -276,6 +269,13 @@
   "start": 2001,
   "end": 2000,
   "used": 1,
+  "reset": "2027-01-14",
+  "reset_source": "api"
+ },
+ "2026-12-29": {
+  "start": 1990,
+  "end": 1966,
+  "used": 24,
   "reset": "2027-01-14",
   "reset_source": "api"
  }

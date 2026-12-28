@@ -18,98 +18,21 @@
   },
   {
    "cat": "cat1",
-   "title": "Merlin's Magical Mayhem",
-   "gp": "Stakelogic",
+   "title": "Coyote Flamin Fireballs",
+   "gp": "GMW",
    "b": 1,
-   "first_seen": "2026-11-30",
-   "release_date": "2026-12-25",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/merlins-magical-mayhem-slot-review/",
-     "published": "2026-11-29 16:46"
-    }
-   ],
-   "key": "merlinsmagicalmayhem|stakelogic"
-  },
-  {
-   "cat": "cat1",
-   "title": "Lucky Ling: Golden Treasures",
-   "gp": "Hacksaw Gaming",
-   "b": 3,
-   "first_seen": "2026-12-28",
-   "release_date": "2026-12-30",
-   "sources": [
-    {
-     "name": "Casinos.com",
-     "url": "https://www.casinos.com/slots/lucky-ling-golden-treasures",
-     "published": "2026-12-28 00:00"
-    }
-   ],
-   "key": "luckylinggoldentreasures|hacksawgaming"
-  },
-  {
-   "cat": "cat1",
-   "title": "Gem Horde",
-   "gp": "Pragmatic Play",
-   "b": 4,
-   "first_seen": "2026-12-28",
-   "release_date": "2027-01-04",
+   "first_seen": "2026-12-29",
    "sources": [
     {
      "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/pragmatic-play/gem-horde",
-     "published": "2026-12-28 00:00"
+     "url": "https://slotslaunch.com/gmw/coyote-flamin-fireballs",
+     "published": "2026-12-29 00:00"
     }
    ],
-   "key": "gemhorde|pragmaticplay"
-  },
-  {
-   "cat": "cat1",
-   "title": "Horns of Prosperity",
-   "gp": "AvatarUX",
-   "b": 3,
-   "first_seen": "2026-12-28",
-   "release_date": "2026-12-29",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/avatarux/horns-of-prosperity",
-     "published": "2026-12-28 00:00"
-    }
-   ],
-   "key": "hornsofprosperity|avatarux"
+   "key": "coyoteflaminfireballs|gmw"
   }
  ],
  "others": [
-  {
-   "cat": "cat2",
-   "title": "SBC Americas：從預測市場到技巧遊戲，打造下一個投注品類",
-   "b": 1,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "SBC Americas",
-     "url": "https://sbcamericas.com/2026/12/24/sbc-summit-build-next-betting-category/",
-     "published": "2026-12-24 16:08"
-    }
-   ],
-   "key": "sbcamericas從預測市場到技巧遊戲打造下一個投注品類|"
-  },
-  {
-   "cat": "cat5",
-   "title": "EGR：2027 年產業預測，傳統體育博彩格局將「到達臨界點」",
-   "b": 1,
-   "first_seen": "2026-12-25",
-   "sources": [
-    {
-     "name": "EGR Intel",
-     "url": "https://www.egr.global/intel/insight/industry-predictions-for-2027-the-traditional-sportsbook-grid-will-reach-breaking-point-and-brazil-ban-likely-to-lapse/",
-     "published": "2026-12-24 18:00"
-    }
-   ],
-   "key": "egr2027年產業預測傳統體育博彩格局將到達臨界點|"
-  },
   {
    "cat": "cat3",
    "title": "Bet360 不設上限、零手續費支付賠付",
@@ -151,149 +74,22 @@
     }
    ],
    "key": "chile禁止未授權線上投注並封鎖支付|"
+  },
+  {
+   "cat": "cat4",
+   "title": "Casino Plus 聖誕活動累積直播抽獎里程碑（品牌發布）",
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "name": "Dugout PH",
+     "url": "https://www.dugout.ph/2026/12/casino-plus-marks-another-milestone-in.html",
+     "published": "2026-12-27 15:42"
+    }
+   ],
+   "key": "casinoplus聖誕活動累積直播抽獎里程碑品牌發布|"
   }
  ],
  "history": [
-  {
-   "key": "barnbeats|avatarux",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Barn Beats",
-   "gp": "AvatarUX"
-  },
-  {
-   "key": "xmasguardiansmegaways|pragmaticplay",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Xmas Guardians Megaways",
-   "gp": "Pragmatic Play"
-  },
-  {
-   "key": "triplechristmas|redrakegaming",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Triple Christmas",
-   "gp": "Red Rake Gaming"
-  },
-  {
-   "key": "kongskullislandunchained|lightwonder",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Kong: Skull Island Unchained",
-   "gp": "Light & Wonder"
-  },
-  {
-   "key": "skywardspins|betgames",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Skyward Spins",
-   "gp": "BetGames"
-  },
-  {
-   "key": "legendofthepixiuflipnwin|igt",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Legend of the Pixiu Flip n Win",
-   "gp": "IGT"
-  },
-  {
-   "key": "crococlover|hacksawgaming",
-   "date": "2026-11-28",
-   "cat": "cat1",
-   "title": "Croco Clover",
-   "gp": "Hacksaw Gaming"
-  },
-  {
-   "key": "ggpoker公布紐西蘭進入計畫放棄1500萬紐幣牌照改與持牌業者合作|",
-   "date": "2026-11-28",
-   "cat": "cat2",
-   "title": "GGPoker 公布紐西蘭進入計畫：放棄 1,500 萬紐幣牌照、改與持牌業者合作",
-   "gp": ""
-  },
-  {
-   "key": "pokerstars12月重啟bsoponline75場賽事主賽40萬美元保證獎金|",
-   "date": "2026-11-28",
-   "cat": "cat2",
-   "title": "PokerStars 12 月重啟 BSOP Online：75 場賽事、主賽 40 萬美元保證獎金",
-   "gp": ""
-  },
-  {
-   "key": "entain澳洲子公司與austrac達成185億澳幣初步和解|",
-   "date": "2026-11-28",
-   "cat": "cat3",
-   "title": "Entain 澳洲子公司與 Austrac 達成 1.85 億澳幣初步和解",
-   "gp": ""
-  },
-  {
-   "key": "墨西哥聯邦法院推翻對bet365與betano營運商ganadorazteca的牌照處分|",
-   "date": "2026-11-28",
-   "cat": "cat3",
-   "title": "墨西哥聯邦法院推翻對 Bet365 與 Betano 營運商 Ganador Azteca 的牌照處分",
-   "gp": ""
-  },
-  {
-   "key": "flutterinternational由前sportsbet負責人barnievans暫代執行長|",
-   "date": "2026-11-28",
-   "cat": "cat3",
-   "title": "Flutter International 由前 Sportsbet 負責人 Barni Evans 暫代執行長",
-   "gp": ""
-  },
-  {
-   "key": "bet365更新jackpot365視覺識別累計派彩達135億英鎊|",
-   "date": "2026-11-28",
-   "cat": "cat3",
-   "title": "Bet365 更新 Jackpot365 視覺識別，累計派彩達 1.35 億英鎊",
-   "gp": ""
-  },
-  {
-   "key": "casinoplus公布paskong3billiondrop100輛tesla100支iphone與30億獎金池|",
-   "date": "2026-11-28",
-   "cat": "cat4",
-   "title": "Casino Plus 公布 Paskong ₱3 Billion Drop：100 輛 Tesla、100 支 iPhone 與 ₱30 億獎金池",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus在pagcor調查後說明中獎驗證流程|",
-   "date": "2026-11-28",
-   "cat": "cat4",
-   "title": "BingoPlus 在 PAGCOR 調查後說明中獎驗證流程",
-   "gp": ""
-  },
-  {
-   "key": "gamezone推出jilijili專區集結超過200款jili遊戲|",
-   "date": "2026-11-28",
-   "cat": "cat4",
-   "title": "GameZone 推出 JiliJili 專區：集結超過 200 款 JILI 遊戲",
-   "gp": ""
-  },
-  {
-   "key": "馬尼拉westsideresort將於12月6日開放大眾賭場區|",
-   "date": "2026-11-28",
-   "cat": "cat4",
-   "title": "馬尼拉 Westside Resort 將於 12 月 6 日開放大眾賭場區",
-   "gp": ""
-  },
-  {
-   "key": "釣魚題材占spingenie2026年最常玩前20名中的6席|",
-   "date": "2026-11-28",
-   "cat": "cat5",
-   "title": "釣魚題材占 Spin Genie 2026 年最常玩前 20 名中的 6 席",
-   "gp": ""
-  },
-  {
-   "key": "安大略10月igaming投注額首度突破100億加幣|",
-   "date": "2026-11-28",
-   "cat": "cat5",
-   "title": "安大略 10 月 iGaming 投注額首度突破 100 億加幣",
-   "gp": ""
-  },
-  {
-   "key": "阿爾伯塔開放80天累計1221億加幣ggr活躍帳戶389萬|",
-   "date": "2026-11-28",
-   "cat": "cat5",
-   "title": "阿爾伯塔開放 80 天累計 1.221 億加幣 GGR、活躍帳戶 38.9 萬",
-   "gp": ""
-  },
   {
    "key": "theboysbankitup|playtech",
    "date": "2026-11-29",
@@ -3701,6 +3497,118 @@
    "date": "2026-12-28",
    "cat": "cat5",
    "title": "Polymarket US 組合單聖誕日買方賠付持平，扣費後虧損約 9%",
+   "gp": ""
+  },
+  {
+   "key": "hornsofprosperity|avatarux",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Horns of Prosperity",
+   "gp": "AvatarUX"
+  },
+  {
+   "key": "gemhorde|pragmaticplay",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Gem Horde",
+   "gp": "Pragmatic Play"
+  },
+  {
+   "key": "luckylinggoldentreasures|hacksawgaming",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Lucky Ling: Golden Treasures",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "kongituplargefootball|inspiredgaming",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Kong It Up! Large Football",
+   "gp": "Inspired Gaming"
+  },
+  {
+   "key": "goldofanubis|nownowgaming",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Gold of Anubis",
+   "gp": "NowNow Gaming"
+  },
+  {
+   "key": "tidalkingdom|triavgaming",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "Tidal Kingdom",
+   "gp": "TriaV Gaming"
+  },
+  {
+   "key": "thelastbloodking|justslots",
+   "date": "2026-12-29",
+   "cat": "cat1",
+   "title": "The Last Blood King",
+   "gp": "Just Slots"
+  },
+  {
+   "key": "starcasin節慶檔期的真人遊戲秀|",
+   "date": "2026-12-29",
+   "cat": "cat2",
+   "title": "StarCasinò 節慶檔期的真人遊戲秀",
+   "gp": ""
+  },
+  {
+   "key": "bingobillares新增第二台zuumgrandcrystalii電子輪盤|",
+   "date": "2026-12-29",
+   "cat": "cat2",
+   "title": "Bingo Billares 新增第二台 ZUUM Grand Crystal II 電子輪盤",
+   "gp": ""
+  },
+  {
+   "key": "gametimetec經alea擴大showtimeslots分銷|",
+   "date": "2026-12-29",
+   "cat": "cat3",
+   "title": "GameTimeTec 經 Alea 擴大 Showtime Slots 分銷",
+   "gp": ""
+  },
+  {
+   "key": "zitroconcept機台進駐斯洛維尼亞casinoastraea|",
+   "date": "2026-12-29",
+   "cat": "cat3",
+   "title": "Zitro CONCEPT 機台進駐斯洛維尼亞 Casino Astraea",
+   "gp": ""
+  },
+  {
+   "key": "merkurgroup悼念karingauselmann|",
+   "date": "2026-12-29",
+   "cat": "cat3",
+   "title": "Merkur Group 悼念 Karin Gauselmann",
+   "gp": ""
+  },
+  {
+   "key": "igamingbusiness亞洲博彩2026菲律賓受新牌照暫停牽制|",
+   "date": "2026-12-29",
+   "cat": "cat4",
+   "title": "iGaming Business：亞洲博彩 2026，菲律賓受新牌照暫停牽制",
+   "gp": ""
+  },
+  {
+   "key": "歐洲2026年博彩十大數字稅率上調與新牌照|",
+   "date": "2026-12-29",
+   "cat": "cat5",
+   "title": "歐洲 2026 年博彩十大數字：稅率上調與新牌照",
+   "gp": ""
+  },
+  {
+   "key": "澳門冬季九天假期訪客115萬但博彩收入連六個月下滑|",
+   "date": "2026-12-29",
+   "cat": "cat5",
+   "title": "澳門冬季九天假期訪客 115 萬，但博彩收入連六個月下滑",
+   "gp": ""
+  },
+  {
+   "key": "歐洲博彩股週報122125|",
+   "date": "2026-12-29",
+   "cat": "cat5",
+   "title": "歐洲博彩股週報（12/21–25）",
    "gp": ""
   }
  ],

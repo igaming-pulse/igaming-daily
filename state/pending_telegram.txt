@@ -1,32 +1,34 @@
-🎰 iGaming 市場日報 2026-12-28（週一）
-🎰 Slot 4 ・ 🤝 主流 4 ・ 🇵🇭 菲律賓 2 ・ 📊 市場數據 2
+🎰 iGaming 市場日報 2026-12-29（週二）
+🎰 Slot 7 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Slot：聖誕假期新作少，今天只有換皮／資料不足的精簡卡片，沒有 N+1 或原創款
-・菲律賓：DigiPlus 公布 2027 年 100 款新遊戲，60 款為在地化 Slot
-・市場：AGA 年終信點名 Kalshi／CFTC；Polymarket 組合單聖誕日扣費後虧損約 9%
+・Horns of Prosperity／AvatarUX：3×3 加 Jackpot Wheel 與雙 Bonus Buy 選單
+・菲律賓：新線上牌照暫停仍是外部業者進場主要障礙（iGB 亞洲年終觀察）
+・歐洲 2026：英國遠端博彩稅 40%，奧地利、芬蘭 2027 開放多張牌照
 
 🎰 Slot 新遊戲
-・換皮／資料不足：Queen of Xmas（Spinomenal）、Bigger Piggy Bank Football（Inspired Gaming）、📦 Happy Money Hogs: Triple Hit Combo（Inspired Gaming）、📦 Fat Sacks（Backseat Gaming）
+01 [N+1] Horns of Prosperity – AvatarUX
+02 [原創] 📦 Gem Horde – Pragmatic Play（1/4 上線）
+・換皮／資料不足：Lucky Ling: Golden Treasures、Kong It Up! Large Football、Gold of Anubis、Tidal Kingdom、The Last Blood King
+
+🕹️ 非 Slot 新內容
+01 StarCasinò 節慶檔期的真人遊戲秀
+02 Bingo Billares 新增第二台 ZUUM 電子輪盤
 
 🤝 動態：主流 GP／平台
-01 AGA 執行長在年終信點名 Kalshi 與 CFTC，2027 年新增「數位開包」產品為目標
-02 瑞典 Spelpaus 遭 DDoS 與聖誕日當機，持牌業者全面無法登入
-03 Bragg Gaming 自 Nasdaq 轉至 OTCQB 交易
-04 📦（12/25）Bet360 在象牙海岸取消提款上限與手續費
+01 GameTimeTec 經 Alea 擴大 Showtime Slots 分銷
+02 Zitro CONCEPT 機台進駐斯洛維尼亞 Casino Astraea
+03 Merkur Group 悼念 Karin Gauselmann
 
 🇵🇭 動態：菲律賓 GP／平台
-01 DigiPlus 公布 2027 年 100 款新遊戲目標，其中 60 款為在地化 Slot
-02 Casino Plus 聖誕活動 Winsday Extra! 直播抽獎（品牌發布）
+01 iGaming Business：亞洲博彩 2026，菲律賓受新牌照暫停牽制
 
 📊 市場數據 & 趨勢
-01 分析師：AI 可能讓營運商把內容與技術重新外包給供應商
-02 Polymarket US 組合單聖誕日買方賠付持平，扣費後虧損約 9%
+01 歐洲 2026 年博彩十大數字
+02 澳門假期訪客 115 萬，博彩收入連六個月下滑
+03 歐洲博彩股週報（12/21–25）
 
 📝 品質備註（本次爬找判斷）
-1. 聖誕假期窗內新聞偏少：harvest 窗內候選僅 38 則，Slot 只有 Queen of Xmas、Bigger Piggy Bank Football 兩款窗內新作且資料不足，Gem Horde、Lucky Ling、Horns of Prosperity 等為 12/29 後上線預告、缺窗內有日期的來源，已進庫存。非 Slot 區窗內 0 則，搜尋後仍無合格內容，該區從缺。
-2. DigiPlus 100 款新遊戲疑似與 12 月 9–10 日首度報導重疊，因 AGB 12/27 補充營運背景而收錄。
-3. 抓取異常：Firecrawl 回報 /v1/scrape 已棄用（需改 /v2），harvest 的 iGamingToday、FA CHAI 與 6 個列表頁今天全部失敗；Yellow Bat、JILI、OMNIPLAY 官網新作則是另一個長期問題（已連續失敗 27–40 天）。抓取不足可能讓 Slot 偏少，不是單純淡季。
-
-⚙️ 系統警報
-1. 🟠 來源連續失敗 ≥3 天：GiocoNews（59 天）、JILI 官網新作（40 天）、OMNIPLAY（尊博）官網新作（28 天）、YellowBat（27 天）、Yellow Bat 官網新作（27 天） 等 10 個；請檢查網址或改抓取方式
+1. 菲律賓區只剩 1 則：harvest 的 BingoPlus／ArenaPlus／GameZone 候選（Manila Standard）Google News 標 12/28，但頁面內容與圖片月份為 6～11 月，判定為舊文剔除；Casino Plus 聖誕活動與菲律賓市場第九名兩則與 12/28、12/27 同一事件被定稿檢查擋下。建議檢查 Google News 來源日期可信度。
+2. Slot 當天窗內新作多為小廠、資料極少，只有 2 款可做完整卡片，其餘 5 款為精簡卡片（Hacksaw 的 Gold of Anubis 疑為 BigWinBoard 誤植，未收）。
+3. 非 Slot 區窗內缺新品，StarCasinò 為營運商節慶專題。

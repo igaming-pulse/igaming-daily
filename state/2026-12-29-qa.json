@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-29",
+ "md": "state/2026-12-29-igaming-report.md",
+ "html": "reports/2026-12-29.html",
+ "items": 16,
+ "counts": {
+  "cat1": 7,
+  "cat2": 2,
+  "cat3": 3,
+  "cat4": 1,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 40,
+  "ok": 35,
+  "broken": 0,
+  "blocked": 5,
+  "images_dropped": 0,
+  "images": 16
+ },
+ "errors": [],
+ "warnings": [
+  "cat1-01 Horns of Prosperity – Av｜微創新 41 字，應為 10～30 字（只寫 Base Game 相對原型的那一個差異點）",
+  "cat1-01 Horns of Prosperity – Av｜來源連結無法自動驗證（520，多半是網站擋機器人）：iGamingToday https://www.igamingtoday.com/horns-of-prosperity-slot-review/",
+  "cat1-02 Gem Horde – Pragmatic Pl｜來源連結無法自動驗證（520，多半是網站擋機器人）：iGamingToday https://www.igamingtoday.com/gem-horde-slot-review/",
+  "cat3-01 GameTimeTec 經 Alea 擴大 Sh｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/press-release/2026/12/28/220611/gametimetec-alea-partnership/",
+  "cat5-01 歐洲 2026 年博彩十大數字：稅率上調與新牌照｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/28/220608/european-gambling-2026-in-numbers/",
+  "cat5-03 歐洲博彩股週報（12/21–25）：十檔中八檔上｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/28/220571/gambling-stocks-weekly-21-to-25-december/"
+ ],
+ "fixes": [
+  "文末｜資料來源數 28 → 24（程式依來源連結去重計算）"
+ ]
+}

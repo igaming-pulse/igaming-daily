@@ -1126,6 +1126,47 @@
   "93": "2026-11-12",
   "pinatabeat1000": "2026-07-31"
  },
+ "omniplay_fs": {
+  "baseline": "2026-12-29",
+  "seen": {
+   "89": {
+    "first": null,
+    "name": "Sexbomb Mhyca"
+   },
+   "90": {
+    "first": null,
+    "name": "Super Neko"
+   },
+   "91": {
+    "first": null,
+    "name": "Zeus 2500"
+   },
+   "92": {
+    "first": null,
+    "name": "Lucky Diamond"
+   },
+   "93": {
+    "first": null,
+    "name": "Sexbomb Shane"
+   },
+   "94": {
+    "first": null,
+    "name": "Lucky Peacock"
+   },
+   "95": {
+    "first": null,
+    "name": "Super Coins"
+   },
+   "96": {
+    "first": null,
+    "name": "Super Gems 1000 Gold"
+   },
+   "97": {
+    "first": null,
+    "name": "Golden Legends"
+   }
+  }
+ },
  "pgsoft": {
   "200": "2026-08-18",
   "201": "2026-09-01",
@@ -1137,5 +1178,258 @@
   "207": "2026-11-24",
   "208": "2026-12-07",
   "209": "2026-12-21"
+ },
+ "yellowbat": {
+  "baseline": "2026-12-29",
+  "seen": {
+   "atlantis": {
+    "first": null,
+    "name": "Atlantis"
+   },
+   "beasty-bingo": {
+    "first": null,
+    "name": "Beasty Bingo"
+   },
+   "bingo-bingo": {
+    "first": null,
+    "name": "Bingo Bingo"
+   },
+   "bingo-bonanza": {
+    "first": null,
+    "name": "Bingo Bonanza"
+   },
+   "bone-bone-fiesta": {
+    "first": null,
+    "name": "Bone Bone Fiesta"
+   },
+   "boom-boom-marmot": {
+    "first": null,
+    "name": "Boom Boom Marmot"
+   },
+   "buzzin-party": {
+    "first": null,
+    "name": "Buzzin' Party"
+   },
+   "casino-fantasy": {
+    "first": null,
+    "name": "Casino Fantasy"
+   },
+   "crazy-color": {
+    "first": null,
+    "name": "Crazy Color"
+   },
+   "crazy-money": {
+    "first": null,
+    "name": "Crazy Money"
+   },
+   "cupids-treasure": {
+    "first": null,
+    "name": "Cupids Treasure"
+   },
+   "diamond-mines": {
+    "first": null,
+    "name": "Diamond Mines"
+   },
+   "dragon-gems": {
+    "first": null,
+    "name": "Dragon Gems"
+   },
+   "dragon-gems-500": {
+    "first": null,
+    "name": "Dragon Gems 500"
+   },
+   "dragon-gems-clash": {
+    "first": null,
+    "name": "Dragon Gems Clash"
+   },
+   "dragon-gems-mega-wheel": {
+    "first": null,
+    "name": "Dragon Gems Mega Wheel"
+   },
+   "dragon-gems-super-buy": {
+    "first": null,
+    "name": "Dragon Gems Super Buy"
+   },
+   "dragon-gems-wheel": {
+    "first": null,
+    "name": "Dragon Gems Wheel"
+   },
+   "dragon-gems-wilds": {
+    "first": null,
+    "name": "Dragon Gems Wilds"
+   },
+   "fa-fa-dragon": {
+    "first": null,
+    "name": "Fa Fa Dragon"
+   },
+   "fancy-egypt": {
+    "first": null,
+    "name": "Fancy Egypt"
+   },
+   "fortune-ace": {
+    "first": null,
+    "name": "Fortune X Ace"
+   },
+   "fortune-cat": {
+    "first": null,
+    "name": "Fortune Cat"
+   },
+   "gladiator": {
+    "first": null,
+    "name": "Gladiator"
+   },
+   "golden-ace": {
+    "first": null,
+    "name": "GoldenＸAce"
+   },
+   "golden-aztec": {
+    "first": null,
+    "name": "Golden Aztec"
+   },
+   "golden-aztec-mega": {
+    "first": null,
+    "name": "Golden Aztec MEGA"
+   },
+   "golden-bunny": {
+    "first": null,
+    "name": "Golden Bunny"
+   },
+   "goldliner": {
+    "first": null,
+    "name": "Goldliner"
+   },
+   "happy-dragon": {
+    "first": null,
+    "name": "Happy Dragon"
+   },
+   "heat-bingo": {
+    "first": null,
+    "name": "Heat Bingo"
+   },
+   "joy-bingo": {
+    "first": null,
+    "name": "Joy Bingo"
+   },
+   "king-arthur-gold": {
+    "first": null,
+    "name": "King Arthur Gold"
+   },
+   "light-of-apollo": {
+    "first": null,
+    "name": "Light of Apollo"
+   },
+   "lightning-bingo": {
+    "first": null,
+    "name": "Lightning Bingo"
+   },
+   "lucky-meow": {
+    "first": null,
+    "name": "Lucky Meow"
+   },
+   "lucky-star": {
+    "first": null,
+    "name": "Lucky Star"
+   },
+   "magic-lamp": {
+    "first": null,
+    "name": "Magic Lamp"
+   },
+   "magical-alchemist": {
+    "first": null,
+    "name": "Magical Alchemist"
+   },
+   "matsing-fortuna": {
+    "first": null,
+    "name": "Matsing Fortuna"
+   },
+   "mega-bandit": {
+    "first": null,
+    "name": "Mega Bandit"
+   },
+   "money-bingo": {
+    "first": null,
+    "name": "Money Bingo"
+   },
+   "money-blast": {
+    "first": null,
+    "name": "Money Blast"
+   },
+   "open-sesame": {
+    "first": null,
+    "name": "Open Sesame"
+   },
+   "pirate-legends": {
+    "first": null,
+    "name": "Pirate Legends"
+   },
+   "rolling-7": {
+    "first": null,
+    "name": "Rolling 7"
+   },
+   "rolling-fortune": {
+    "first": null,
+    "name": "Rolling Fortune"
+   },
+   "royal-ace": {
+    "first": null,
+    "name": "Royal Ace"
+   },
+   "royal-hunter": {
+    "first": null,
+    "name": "Royal Hunter"
+   },
+   "sexy-joker": {
+    "first": null,
+    "name": "Sexy Joker"
+   },
+   "sexy-joker-deluxe": {
+    "first": null,
+    "name": "Sexy Joker Deluxe"
+   },
+   "shake-rattle-roll-reyna-ahas": {
+    "first": null,
+    "name": "Shake Rattle & Roll: Reyna Ahas"
+   },
+   "sugar-chef": {
+    "first": null,
+    "name": "Sugar Chef"
+   },
+   "sugar-crush": {
+    "first": null,
+    "name": "Sugar Crush"
+   },
+   "sugar-crush-1000": {
+    "first": null,
+    "name": "Sugar Crush 1000"
+   },
+   "super-30-bingo": {
+    "first": null,
+    "name": "Super 30 Bingo"
+   },
+   "super-egypt": {
+    "first": null,
+    "name": "Super Egypt"
+   },
+   "super-tiger": {
+    "first": null,
+    "name": "Super Tiger"
+   },
+   "swerte-fiesta": {
+    "first": null,
+    "name": "Swerte Fiesta"
+   },
+   "thor-fortune": {
+    "first": null,
+    "name": "Thor Fortune"
+   },
+   "tiger-boom": {
+    "first": null,
+    "name": "Tiger Boom"
+   },
+   "win-cai-shen": {
+    "first": null,
+    "name": "Win Cai Shen"
+   }
+  }
  }
 }
