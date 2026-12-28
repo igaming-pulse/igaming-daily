@@ -5,7 +5,43 @@
 > 設計原則：所有規則、來源、腳本都在這個 repo 裡；Claude 帳號只留「一個排程任務」。
 > 換帳號、換機器時，只需要重建第 3 節那一個排程任務，其他都不用動。
 
-最後更新：2026-09-20
+最後更新：2026-12-28（新增 §0：NAS 執行、換電腦／換帳號）
+
+---
+
+## 0. 現況（2026-12-28）：執行在 NAS，換電腦／換 Claude 帳號看這節
+
+> 2026-10-16 起日報由家用 Synology NAS 的 Docker 執行，Mac 只用來跟 Claude 對話、改程式。
+> 下面 §2～§4 是 Mac 執行時期的做法，留作歷史與備案；**現行做法以本節為準**。
+
+**執行位置**
+
+| 元件 | 在哪 | 說明 |
+|---|---|---|
+| 容器 `igaming-daily` | NAS（`nas/docker-compose.yml`） | 02:30 `scripts/run_daily.sh`；06:30 觸發 Telegram 推播並寄 Email（`nas/scheduler.sh`） |
+| 容器 `igaming-bot` | NAS | 24 小時 Telegram 查詢 |
+| repo | NAS 專案資料夾 `data/igaming-daily`（容器內 `/data/igaming-daily`） | 容器自己 pull／push，**不要從 SMB 掛載對它做 git 寫入** |
+| 網站 | main 分支 → GitHub Pages | `publish_test_to_main.sh` 發佈 |
+| 推播 | `telegram-test-0640.yml`（main） | 由 NAS dispatch；多筆同時跑會互相取消，補發要一天一筆 |
+
+**機密（全部在 NAS 專案資料夾的 `secrets.env`，範本 `nas/secrets.env.example`）**
+
+`GITHUB_TOKEN`（fine-grained PAT，只限本 repo，Contents＋Actions 讀寫）、`CLAUDE_CODE_OAUTH_TOKEN`、`FIRECRAWL_API_KEY`、`TELEGRAM_BOT_TOKEN`、`TELEGRAM_ALLOWED_CHAT_ID`、`SMTP_HOST`／`SMTP_PORT`／`SMTP_USER`／`SMTP_PASS`／`MAIL_TO`。GitHub Secrets 另有 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`。
+
+更新小工具（在 Mac 掛上 NAS 的 docker 共享後執行，讀剪貼簿、驗證後才寫入）：
+`nas/set_github_token.sh`、`nas/renew_claude_token.sh`、`nas/add_smtp.sh`。
+**改完 secrets.env 一定要重建**：Container Manager → 專案 → 本專案 → 操作 → 停止 → 清除 → 建立（只按停止／啟動不會重讀）。
+
+**換電腦**：日報不受影響，什麼都不用做。新電腦要改程式時：
+1. `git clone -b test-publish https://github.com/igaming-pulse/igaming-daily.git`（public，不用登入）；要 push 再 `gh auth login`。
+2. 在暫存 clone 改、跑 `python3 -m unittest discover tests`、push，等 Actions 的 tests 綠燈。NAS 下一次 02:30 自動生效。
+3. Claude 的記憶與工作規則是「每台電腦本機」的，不跟帳號走，換電腦要從私人交接包還原（不放在這個 public repo）。
+
+**換 Claude 帳號**：新帳號執行 `claude setup-token` → `nas/renew_claude_token.sh` → 重建容器。其他憑證都綁個人帳號或 repo，不用動。
+
+**到期要注意**：GitHub PAT（2026-12 曾過期沒發現，日報停推 6 天）與 Claude token 都要在到期前一週設提醒。
+
+**迭代**：見文末「每週迭代清單」。
 
 ---
 
@@ -72,7 +108,7 @@ SMTP_HOST = smtp.gmail.com
 SMTP_PORT = 465
 SMTP_USER = <寄件 Gmail 地址>
 SMTP_PASS = <16 碼「應用程式密碼」，不是登入密碼>
-MAIL_TO   = nathan.kao@bituslabs.com
+MAIL_TO   = <收件信箱>
 ```
 
 應用程式密碼在 Google 帳戶 → 安全性 → 兩步驟驗證 → 應用程式密碼 產生。
@@ -145,7 +181,7 @@ bash scripts/run_daily.sh
 
 ---
 
-## 4. 換帳號／換機器的完整步驟
+## 4. 換帳號／換機器的完整步驟（Mac 執行時期，現行做法見 §0）
 
 1. 在新機器裝 Claude Code CLI，用**目標帳號**登入
    ```bash
