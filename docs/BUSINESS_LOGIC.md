@@ -353,7 +353,7 @@ add_or_change_source:
   - edit xlsx (fill 抓取方式/頻率/抓取端點; 觸發關鍵字 or 展期 if applicable) → sync_sources.py → build_outputlogic.py → commit test-publish → copy OutputLogic to main
 refresh_exhibition_dates: yearly; research official dates; fill 展期; verify with harvest.py --date <date> --plan
 change_homepage: edit main/build_index.py in a worktree of origin/main; rebuild; verify in a browser (visible elements, labels vs colors); push main
-check_firecrawl: curl https://api.firecrawl.dev/v1/team/credit-usage -H "Authorization: Bearer $FIRECRAWL_API_KEY"
+check_firecrawl: curl https://api.firecrawl.dev/v2/team/credit-usage -H "Authorization: Bearer $FIRECRAWL_API_KEY"
 handoff_order_on_new_machine: docs/BUSINESS_LOGIC.md → skills/SKILL.md → docs/RUNBOOK.md
 ```
 

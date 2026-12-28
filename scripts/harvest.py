@@ -248,7 +248,10 @@ def fetch_gnews(src, since):
             title = title[: -len(media) - 3]
         url = gnews_decode(clean(l.group(1)), cache) if dt >= recent else clean(l.group(1))
         # v6.7.3 名稱含「（廠商）」的是遊戲廠商（JDB 等官網擋地區），不強制歸 cat4，照關鍵字猜
-        out.append({"title": title, "url": url, "dt": dt, "force_cat": None if "（廠商）" in src["name"] else "cat4",
+        # 2026-12-28 只有「Google News：」開頭的菲律賓平台品牌列才強制 cat4；
+        #            官網擋程式改走 Google News 的一般來源（GiocoNews、Kansspelautoriteit）照關鍵字猜
+        ph = src["name"].startswith("Google News：") and "（廠商）" not in src["name"]
+        out.append({"title": title, "url": url, "dt": dt, "force_cat": "cat4" if ph else None,
                     "excerpt": f"{media}（Google News：{src['name']}）" + ("" if "news.google.com" not in url else "｜原文網址未轉換，用標題搜尋原文")})
         time.sleep(0.3)
     try:
@@ -398,7 +401,7 @@ def guess_cat(title, excerpt):
 def firecrawl(url, key, main_only=False):
     body = json.dumps({"url": url, "formats": ["markdown"], "onlyMainContent": main_only, "maxAge": 3600000})
     for attempt in range(3):
-        r = subprocess.run(["curl", "-s", "-X", "POST", "https://api.firecrawl.dev/v1/scrape",
+        r = subprocess.run(["curl", "-s", "-X", "POST", "https://api.firecrawl.dev/v2/scrape",
                             "-H", f"Authorization: Bearer {key}", "-H", "Content-Type: application/json",
                             "--max-time", "90", "-d", body], capture_output=True, text=True, errors="ignore")
         try:
@@ -495,7 +498,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         sl, sl_err = None, f"{type(e).__name__}: {e}"[:120]
     results.append(({"name": "SlotsLaunch 上線日曆", "way": "程式解析", "cat": "產品分析／評測"}, sl, sl_err))
-    # v6.7.3 亞洲廠商官網新作（JILI、PG Soft、Yellow Bat、5G、OMNIPLAY 免費；FA CHAI 在 Firecrawl 段）
+    # v6.7.3 亞洲廠商官網新作（JILI、PG Soft、5G 免費；FA CHAI、Yellow Bat、OMNIPLAY 在 Firecrawl 段）
     try:
         asia_res = asia_providers.fetch_all(d)
     except Exception as e:  # noqa: BLE001
@@ -617,10 +620,11 @@ def main():
                 json.dump(trig_log, f, ensure_ascii=False, indent=1)
 
         # v6.7.3 FA CHAI 官網擋台灣、美國 IP，只能 Firecrawl（每天 1 點）
+        # 2026-12-28 Yellow Bat、OMNIPLAY 官網也開始擋 curl → 一起改走 Firecrawl（共 3 點）
         if key:
-            fa, fa_err = asia_providers.fetch_fachai(lambda u: firecrawl(u, key))
-            spent_lists += 1
-            ingest({"name": "FA CHAI 官網新作", "way": "官網新作（Firecrawl）"}, fa, fa_err)
+            for nm, res, err in asia_providers.fetch_firecrawl_group(d, lambda u: firecrawl(u, key)):
+                spent_lists += 1
+                ingest({"name": nm, "way": "官網新作（Firecrawl）"}, res, err)
         ldir = os.path.join(OUT_DIR, f"{date}-lists")
         os.makedirs(ldir, exist_ok=True)
         for s in targets:

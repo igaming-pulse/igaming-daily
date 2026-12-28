@@ -288,6 +288,15 @@ if [ "$fail" -eq 0 ]; then
     bash scripts/publish_test_to_main.sh "$DATE" 2>&1 | tee -a "$LOG"
     # v6.6 庫存釋放特別版：週一、週四且 Slot 可用庫存 ≥5 才發（其他天自動略過）；放在推播前，連結才會併進今天的訊息
     bash scripts/run_special.sh "$DATE"   # 它自己會寫 run.log，這裡不再 tee（避免紀錄重複）
+    # 2026-12-28 每週迭代清單：週一把上週的抓取失敗、品質備註、候選量整理成 docs/iteration/<週>.md，
+    # 並驗證上週清單修好了沒；Telegram 最後附一行連結。要在推播前 push，06:30 的訊息才帶得到。
+    if [ "$(python3 -c 'import datetime,sys;print(datetime.date.fromisoformat(sys.argv[1]).isoweekday())' "$DATE")" = "1" ]; then
+      python3 scripts/weekly_review.py --date "$DATE" --append state/pending_telegram.txt 2>&1 | tee -a "$LOG"
+      git add docs/iteration state/pending_telegram.txt >/dev/null 2>&1
+      if git commit -q -m "weekly: ${DATE} 每週迭代清單" >/dev/null 2>&1; then
+        git push -q 2>/dev/null || { git pull -q --rebase 2>/dev/null && git push -q 2>/dev/null; } || log "  ⚠️ 每週迭代清單 push 失敗"
+      fi
+    fi
     # 晚到就立刻推播：已過 06:30 才跑完時，等網站頁面上線後直接觸發 Telegram（早於 06:30 交給排程）
     bash scripts/notify_telegram.sh "$DATE" 2>&1 | tee -a "$LOG"
     # 2026-10-19：跑完時已過 06:30（NAS 06:30 那次因日報還在跑而略過）→ 這裡補寄 Email；Mac 沒有 SMTP_* 不會寄

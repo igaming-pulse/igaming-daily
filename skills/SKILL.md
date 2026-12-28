@@ -746,7 +746,7 @@ v6.5 起 Slot／非 Slot 用**模糊比對**判斷是不是同一款（撇號、
 金鑰從環境變數 `FIRECRAWL_API_KEY` 讀取。
 
 ```bash
-curl -s -X POST https://api.firecrawl.dev/v1/scrape \
+curl -s -X POST https://api.firecrawl.dev/v2/scrape \
   -H "Authorization: Bearer $FIRECRAWL_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"url":"<文章頁URL>","formats":["summary"],"onlyMainContent":true}'
@@ -757,7 +757,8 @@ curl -s -X POST https://api.firecrawl.dev/v1/scrape \
 
 - JS 重的頁（SlotCatalog 列表）才加 `"waitFor": 5000`；`proxy` 用預設 `basic`。
 - JSON 抽取的 schema **要扁平物件、不要包陣列**（包成 `{slots:[...]}` 會觸發「schema 需有 type」錯誤）。
-- **計價**：一般 scrape（summary/markdown）**1 credit**；帶 `jsonOptions` 的 JSON 抽取 **5 credits**。
+- **計價**：一般 scrape（summary/markdown）**1 credit**；JSON 抽取 **5 credits**（v2 寫法：`"formats":[{"type":"json","schema":{...},"prompt":"..."}]`，v1 的 `jsonOptions` 已失效）。
+- ⚠️ **只能用 `/v2/`**：`/v1/scrape` 自 2026-12 起回「deprecated」錯誤（12/10 前後起 iGamingToday、FA CHAI 連續失敗就是這個原因）。
 - **省 credit 關鍵**：少用 JSON 抽取；og:image 跟摘要**同一次**拿，不要另抓。
 
 #### 🪶 抓取節約原則

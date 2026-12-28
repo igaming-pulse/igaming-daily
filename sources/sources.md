@@ -11,13 +11,13 @@
 
 ---
 
-## Provider 官網（30）
+## Provider 官網（29）
 
 | 名稱 | URL | 抓取方式 | 頻率 | 抓取端點 | 觸發關鍵字 | 展期 | 備註 |
 |------|-----|------|------|------|------|------|------|
 | Pragmatic Play | https://pragmaticplay.com/en/news/ | WP-API | 每日 | https://pragmaticplay.com/wp-json/wp/v2/posts |  |  | Provider 官網 |
 | PG Soft | https://www.pgsoft.com/en/games/ | 官網新作 | 每日 | pgsoft |  |  | Provider 官網｜v6.7.3 改由 scripts/asia_providers.py 每天抓官方遊戲 API＋遊戲頁上線日（免費） |
-| JILI | https://jiligames.com/games | 官網新作 | 每日 | jili |  |  | Provider 官網｜v6.7.3 每天抓官網遊戲列表，新 ID 才抓詳情頁；官網日期只到月，用首見日（免費） |
+| JILI | https://jiligames.com/games | 官網新作 | 每日 | jili |  |  | Provider 官網｜2026-12-28 官網改版成前端程式 → 改讀官網 JSON API（/api/games），新 ID 才查詳情；日期只到月，用首見日（免費） |
 | Play'n GO | https://www.playngo.com/ | Sitemap | 每日 | https://www.playngo.com/sitemap.xml |  |  | Provider 官網；v6.5.2 官網改 Wix、RSS 消失 → 改抓 sitemap（/games/ 的日期＝上線日，/post/ 為新聞） |
 | NetEnt | https://www.netent.com/ | Firecrawl | 輪掃 |  |  |  | Provider 官網 |
 | Red Tiger Gaming | https://redtiger.com/ | Firecrawl | 輪掃 |  |  |  | Provider 官網 |
@@ -40,15 +40,14 @@
 | Peter & Sons | https://peterandsonsgames.com/ | Firecrawl | 輪掃 |  |  |  | Provider 官網 |
 | CP Game | https://cpgames.com/ | Firecrawl | 輪掃 |  |  |  | Provider 官網 |
 | Acewin | https://www.acewin168.com/ | Firecrawl | 輪掃 |  |  |  | ★優先追蹤｜IGS鈊象電子旗下 GP；可視為 Jili 低配版、多款與 Jili 互通，B 端價格有優勢。上新遊戲於 DigiPlus 系(BingoPlus/ArenaPlus/GameZone)或 CasinoPlus 等菲現金網、或特別線上/線下活動與平台功能更新→提高露出權重 |
-| OMNIPLAY（尊博） | https://www.omniplaygaming.com/games | 官網新作 | 每日 | omniplay |  |  | ★優先追蹤｜台灣尊博集團 GP（線上品牌 OMNIPLAY，舊稱 Omiplay）；Super Gem 對標 Fortune Gem 成功、獲 BingoPlus/CasinoPlus 內部認可、菲律賓有成績。上新遊戲於 DigiPlus 系/CasinoPlus 或特別活動/平台更新→提高露出權重｜v6.7.3 每天抓官網遊戲列表＋Release Date（免費） |
-| YellowBat | https://www.yellowbat.com/games/ | WP-API | 每日 | https://www.yellowbat.com/wp-json/wp/v2/posts |  |  | ★優先追蹤｜菲律賓平台 PlayTime 深度策略夥伴。上新遊戲於 DigiPlus 系/CasinoPlus/PlayTime 或特別活動/平台更新→提高露出權重 |
-| Yellow Bat 遊戲庫 | https://www.yellowbat.com/games/ | 官網新作 | 每日 | yellowbat |  |  | v6.7.3 官網遊戲庫的 WP-API（/wp/v2/games，免費）；新聞稿仍由上面 YellowBat 那列抓 |
+| OMNIPLAY（尊博） | https://www.omniplaygaming.com/games | 官網新作 | 每日 | omniplay |  |  | ★優先追蹤｜台灣尊博集團 GP（線上品牌 OMNIPLAY，舊稱 Omiplay）；Super Gem 對標 Fortune Gem 成功、獲 BingoPlus/CasinoPlus 內部認可、菲律賓有成績。上新遊戲於 DigiPlus 系/CasinoPlus 或特別活動/平台更新→提高露出權重｜v6.7.3 每天抓官網遊戲列表＋Release Date（免費）｜2026-12-28 官網擋 curl → 改 Firecrawl 抓遊戲列表（每天 1 點），上線日被混淆改用首見日 |
+| Yellow Bat 遊戲庫 | https://www.yellowbat.com/games/ | 官網新作 | 每日 | yellowbat |  |  | v6.7.3 起抓官網遊戲庫；2026-12-28 官網改版＋擋 curl → 改 Firecrawl 抓 /games/（每天 1 點），以首見日當日期 |
 | 5G Games | https://www.5ggames.com/en/news/game-launch/ | 官網新作 | 每日 | 5g |  |  | v6.7.3 菲律賓 Top200 份額高（Super Gems、Pinata 系）；官網 Game Launch 新聞頁（免費） |
 | FA CHAI | https://fachaigaming.com/en/news/category/game | 官網新作 | 每日 | fachai |  |  | v6.7.3 官網擋台灣、美國 IP，只能 Firecrawl（每天 1 點）抓 Game 新聞頁 |
 
 ---
 
-## 產品分析／評測（13）
+## 產品分析／評測（12）
 
 | 名稱 | URL | 抓取方式 | 頻率 | 抓取端點 | 觸發關鍵字 | 展期 | 備註 |
 |------|-----|------|------|------|------|------|------|
@@ -60,7 +59,6 @@
 | Casino Guru | https://casino.guru | Firecrawl | 輪掃 |  |  |  | 遊戲機制解析、Provider 評測、玩家投訴資料庫 |
 | AskGamblers | https://www.askgamblers.com | Firecrawl | 輪掃 |  |  |  | Slot variance 分析、Provider 評論 |
 | iGamingToday | https://www.igamingtoday.com | Firecrawl | 每日 | https://www.igamingtoday.com/ |  |  | Provider 新聞角度的評測與分析 |
-| Gamingsoft Blog | https://www.gamingsoft.com/blog/ | WP-API | 每日 | https://www.gamingsoft.com/blog/wp-json/wp/v2/posts |  |  | B2B 視角 Provider 評測，關注營運整合 |
 | EZ Slot Design | https://ezslotdesign.com/ | RSS | 每日 | https://ezslotdesign.com/rss/ |  |  | Slot 遊戲設計分析，設計師視角拆解玩法機制 |
 | P-WORLD | https://www.p-world.co.jp/ | Firecrawl | 輪掃 |  |  |  | 日本遊技機資料庫；子頁 introduce_calendar.cgi 為★新台上市日期／規格／導入店數，日本機種情報最關鍵單一來源 |
 | BigWinBoard | https://www.bigwinboard.com/new-slots/ | 程式解析 | 每日 | https://www.bigwinboard.com/new-slots/ |  |  | Slot 資料庫站（v6.4 新增）；新作依上線日排序，大廠幾乎都有，含 RTP／最高倍率 |
@@ -126,7 +124,7 @@
 | SBC Notícias Brasil | https://sbcnoticias.com/br/ | RSS | 每日 | https://sbcnoticias.com/feed/ |  |  | SBC News 巴西葡語版 |
 | iGaming Brazil | https://igamingbrazil.com/ | RSS | 每日 | https://igamingbrazil.com/feed/ |  |  | 巴西 iGaming 專業媒體 |
 | Games Magazine Brasil | https://gamesbras.com/ | Firecrawl | 輪掃 |  |  |  | 巴西遊戲產業雜誌 |
-| GiocoNews | https://www.gioconews.it/ | WP-API | 每日 | https://www.gioconews.it/wp-json/wp/v2/posts |  |  | 義大利博彩媒體 |
+| GiocoNews | https://www.gioconews.it/ | GoogleNews | 每日 | https://news.google.com/rss/search?q=site%3Agioconews.it%20when%3A3d&hl=it&gl=IT&ceid=IT:it |  |  | 義大利博彩媒體｜2026-12-28 官網擋 curl（403）→ 改 Google News site: 搜尋 |
 | AGIMEG | https://www.agimeg.it/ | WP-API | 每日 | https://www.agimeg.it/wp-json/wp/v2/posts |  |  | 義大利博彩媒體 |
 | AgiproNews | https://www.agipronews.it/ | RSS | 每日 | https://www.agipronews.it/rss |  |  | 義大利 Slot、Provider 排名；子頁 /slot-e-vlt/ 為 Slot／VLT 專區 |
 | PressGiochi | https://www.pressgiochi.it/ | WP-API | 每日 | https://www.pressgiochi.it/wp-json/wp/v2/posts |  |  | 義大利博彩媒體 |
@@ -247,7 +245,7 @@
 | DGOJ Estudios e Informes | https://www.ordenacionjuego.es/participantes-juego/informacion-estudios | Firecrawl | 每週／事件 |  | DGOJ¦Ordenación del Juego |  | 西班牙官方博彩監理機關（DGOJ）研究與統計 |
 | ADM Giochi | https://www.adm.gov.it/portale/giochi | Firecrawl | 每週／事件 |  | Agenzia delle Dogane¦\bADM\b |  | 義大利官方博彩監理機關（海關暨壟斷署） |
 | ANJ Études et données | https://anj.fr/ | RSS | 每日 | https://anj.fr/rss.xml |  |  | 法國官方博彩監理機關（Autorité Nationale des Jeux） |
-| Kansspelautoriteit | https://kansspelautoriteit.nl/ | RSS | 每日 | https://kansspelautoriteit.nl/feed/rss/nieuws |  |  | 荷蘭官方博彩監理機關 |
+| Kansspelautoriteit | https://kansspelautoriteit.nl/ | GoogleNews | 每日 | https://news.google.com/rss/search?q=site%3Akansspelautoriteit.nl%20when%3A3d&hl=nl&gl=NL&ceid=NL:nl |  |  | 荷蘭官方博彩監理機關｜2026-12-28 官網從台灣連不上 → 改 Google News site: 搜尋 |
 | Belgian Gaming Commission | https://www.gamingcommission.be/ | Firecrawl | 每週／事件 |  | Belgian Gaming Commission¦Kansspelcommissie |  | 比利時官方博彩監理機關 |
 | Swiss Federal Gaming Board ESBK | https://www.esbk.admin.ch/ | Firecrawl | 每週／事件 |  | ESBK¦Swiss Federal Gaming Board |  | 瑞士聯邦博彩監理機關 |
 | Macau DICJ | https://www.dicj.gov.mo/ | Firecrawl | 每週／事件 |  | DICJ¦Gaming Inspection and Coordination |  | 澳門官方博彩監察協調局 |
@@ -316,9 +314,11 @@
 
 ---
 
-## 已停用（2）
+## 已停用（4）
 
 | 名稱 | URL | 抓取方式 | 頻率 | 抓取端點 | 觸發關鍵字 | 展期 | 備註 |
 |------|-----|------|------|------|------|------|------|
+| Gamingsoft Blog | https://www.gamingsoft.com/blog/ | 不抓 | 停用 |  |  |  | B2B 視角 Provider 評測，關注營運整合｜2026-12-28 停用：部落格已下架（/blog/ 404） |
 | CalvinAyre | （網站已停止營運） | 不抓 | 停用 |  |  |  | 網站已停止營運（2026-06-15 確認），不再抓取 |
 | Eilers & Krejcik Gaming (EKG)｜舊網域 | https://ekg.com/news/ | 不抓 | 停用 |  |  |  | 舊網域已出售停站（2026-06-15 確認）；★本次比對發現公司已搬遷新網域 ekgamingllc.com，新網域資料已收錄於「市場數據／分析公司」分類，建議日後改用新網域 |
+| YellowBat | https://www.yellowbat.com/games/ | 不抓 | 停用 |  |  |  | ★優先追蹤｜菲律賓平台 PlayTime 深度策略夥伴。上新遊戲於 DigiPlus 系/CasinoPlus/PlayTime 或特別活動/平台更新→提高露出權重｜2026-12-28 停用：官網改版，WP-API 404 且整站擋 curl；新作改由「Yellow Bat 遊戲庫」那列（Firecrawl）抓，新聞稿由產業媒體涵蓋 |

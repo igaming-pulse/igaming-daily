@@ -53,7 +53,7 @@ echo "[5] 對外連線"
 code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 https://api.firecrawl.dev/ 2>/dev/null)
 [ "$code" != "000" ] && ok "api.firecrawl.dev 可連（HTTP ${code}）" || bad "api.firecrawl.dev 連不到"
 if [ -n "${FIRECRAWL_API_KEY:-}" ]; then
-  fc=$(curl -s -o /dev/null -w '%{http_code}' -m 25 -X POST https://api.firecrawl.dev/v1/scrape \
+  fc=$(curl -s -o /dev/null -w '%{http_code}' -m 25 -X POST https://api.firecrawl.dev/v2/scrape \
        -H "Authorization: Bearer $FIRECRAWL_API_KEY" -H "Content-Type: application/json" \
        -d '{"url":"https://example.com","formats":["summary"],"onlyMainContent":true}' 2>/dev/null)
   [ "$fc" = "200" ] && ok "Firecrawl 金鑰有效" || bad "Firecrawl 金鑰測試回 HTTP $fc"

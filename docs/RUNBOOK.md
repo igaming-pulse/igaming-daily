@@ -324,3 +324,10 @@ Email 刻意排最後 —— 前面沒穩之前接它只會增加變數。
 | `docs/scheduled-prompt.txt` | 排程任務實際餵給 Claude 的 prompt |
 | `docs/launchd/*.plist.example` | macOS 排程範本 |
 | `OutputLogic.md` / `OutputLogic/` | 對外的運作說明頁 |
+
+## 每週迭代清單（2026-12-28 起）
+
+- 每週一日報成功後，`run_daily.sh` 會跑 `scripts/weekly_review.py`，產生 `docs/iteration/<YYYY-Www>.md`，並在當天 Telegram 最後附一行「🛠️ 每週迭代清單」連結。
+- 內容：上週清單驗證（✅ 已恢復／❌ 仍失敗／⏸ 已停用）、🔴 待修來源（連續失敗 ≥3 天＋錯誤訊息）、📝 一週品質備註、📊 候選量與 Firecrawl 額度。
+- 處理方式：在 Claude Code 說「處理本週迭代清單」，逐項修完推上 test-publish；NAS 下次執行會自動拉到新程式，不用到 NAS 現場。
+- 手動產生：`python3 scripts/weekly_review.py --date YYYY-MM-DD`（不加 `--append` 就不會動 Telegram 訊息）。

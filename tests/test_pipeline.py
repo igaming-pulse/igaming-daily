@@ -332,10 +332,23 @@ class TestAsiaProviders(unittest.TestCase):
         self.assertIn("上線日 2026-11-10", it["excerpt"])
 
     def test_yellowbat(self):
-        out = self.A.parse_yb(self.rd("yellowbat-games.json"))
-        self.assertEqual(out[0]["title"], "Cupids Treasure — Yellow Bat")
-        self.assertEqual(out[0]["dt"].strftime("%Y-%m-%d"), "2026-10-14")
-        self.assertIn("Buzzin' Party — Yellow Bat", [i["title"] for i in out])
+        # 2026-12-28 起：Firecrawl 遊戲庫頁 markdown＋首見日
+        from datetime import datetime
+        md = self.rd("yellowbat-games.md")
+        games = self.A.parse_yb_games(md)
+        self.assertGreater(len(games), 25)
+        self.assertEqual(games["cupids-treasure"], ("Cupids Treasure", "https://www.yellowbat.com/games/cupids-treasure/"))
+        self.assertEqual(games["buzzin-party"][0], "Buzzin' Party")
+        cache = {}
+        out, err = self.A.fetch_yellowbat(cache, datetime(2026, 12, 28, tzinfo=self.A.TPE), lambda u: (md, None))
+        self.assertEqual((out, err), ([], None))              # 第一次：只記基準
+        md2 = "[![New Bat Game](https://www.yellowbat.com/media/x.webp)](https://www.yellowbat.com/games/new-bat-game/)\n" + md
+        out, _ = self.A.fetch_yellowbat(cache, datetime(2026, 12, 29, tzinfo=self.A.TPE), lambda u: (md2, None))
+        self.assertEqual([i["title"] for i in out], ["New Bat Game — Yellow Bat"])
+        self.assertIn("首見 2026-12-29", out[0]["excerpt"])
+        self.assertNotIn("上線日", out[0]["excerpt"])
+        out, err = self.A.fetch_yellowbat(cache, datetime(2026, 12, 29, tzinfo=self.A.TPE), lambda u: (None, "boom"))
+        self.assertIsNone(out)
 
     def test_5g(self):
         out = self.A.parse_5g(self.rd("5g-game-launch.html"))
@@ -345,33 +358,55 @@ class TestAsiaProviders(unittest.TestCase):
         self.assertEqual(out[0]["dt"].strftime("%Y-%m-%d"), "2026-11-11")
 
     def test_jili_first_seen(self):
+        # 2026-12-28 起讀官網 JSON API（/api/games、/api/games/<gid>）
+        import json
         from datetime import datetime
-        lst = self.rd("jili-games.html")
+        lst = self.rd("jili-games.json")
         games = self.A.parse_jili_list(lst)
         self.assertGreater(len(games), 100)
-        self.assertEqual(self.A.parse_jili_month(self.rd("jili-detail-794.html")), "2026-06")
+        self.assertEqual(games["794"], "Chicken Dash Jackpot")
+        self.assertEqual(self.A.parse_jili_month(self.rd("jili-detail-794.json")), "2026-06")
+        LIST = "https://jiligames.com/api/games?lang=en"
         cache = {}
         d1 = datetime(2026, 11, 13, tzinfo=self.A.TPE)
         out, err = self.A.fetch_jili(cache, d1, lambda u: lst)
         self.assertEqual(out, [])                              # 第一次跑：全部當基準，不算新作
-        # 隔天官網多一款新 ID → 抓詳情頁，以首見日當日期
-        new = '<div id="game999"><p class="subtitle">Super Ace Test</p></div>' + lst
-        pages = {"https://jiligames.com/games": new,
-                 "https://jiligames.com/PlusIntro/999?showGame=false": "Publish Time 2026.11"}
+
+        def add(body, gid, name):
+            d = json.loads(body)
+            d["categories"][0]["games"].insert(0, {"gid": gid, "name": name})
+            return json.dumps(d)
+        # 隔天官網多一款新 ID → 查詳情 API，以首見日當日期
+        new = add(lst, 999, "Super Ace Test")
+        pages = {LIST: new, "https://jiligames.com/api/games/999?lang=en": '{"updateTime": "2026.11"}'}
         out, _ = self.A.fetch_jili(cache, datetime(2026, 11, 14, tzinfo=self.A.TPE), lambda u: pages.get(u, ""))
         self.assertEqual([i["title"] for i in out], ["Super Ace Test — JILI"])
         self.assertIn("首見 2026-11-14", out[0]["excerpt"])
         self.assertNotIn("上線日", out[0]["excerpt"])        # 首見日不是上線日，不進上線日曆
         # 舊作重新上架（官網月份超過 3 個月）→ 不算
-        old = '<div id="game998"><p class="subtitle">Old Game</p></div>' + new
-        pages = {"https://jiligames.com/games": old, "https://jiligames.com/PlusIntro/998?showGame=false": "Publish Time 2025.03"}
+        old = add(new, 998, "Old Game")
+        pages = {LIST: old, "https://jiligames.com/api/games/998?lang=en": '{"updateTime": "2025.03"}'}
         out, _ = self.A.fetch_jili(cache, datetime(2026, 11, 15, tzinfo=self.A.TPE), lambda u: pages.get(u, ""))
         self.assertNotIn("Old Game — JILI", [i["title"] for i in out])
+        # 被擋或改版（回 HTML）→ 回報錯誤，不當成 0 款新作
+        out, err = self.A.fetch_jili(cache, d1, lambda u: "<html>blocked</html>")
+        self.assertIsNone(out)
+        self.assertIn("JILI", err)
 
     def test_omniplay(self):
-        games = self.A.parse_op_list(self.rd("omniplay-games.html"))
-        self.assertEqual(games.get("90"), "SUPER NEKO")
-        self.assertEqual(self.A.parse_op_date(self.rd("omniplay-detail-90.html")), "2026-10-15")
+        # 2026-12-28 起：Firecrawl 列表 markdown＋首見日（詳情頁上線日被混淆）
+        from datetime import datetime
+        md = self.rd("omniplay-games.md")
+        games = self.A.parse_op_list(md)
+        self.assertEqual(games["97"][0], "Golden Legends")
+        self.assertEqual(len(games), 9)
+        cache = {"omniplay": {"90": "2026-10-15"}}            # 舊快取不受影響
+        out, _ = self.A.fetch_omniplay(cache, datetime(2026, 12, 28, tzinfo=self.A.TPE), lambda u: (md, None))
+        self.assertEqual(out, [])
+        md2 = "### [NEW OP GAME](https://www.omniplaygaming.com/games-detail/98)\n" + md
+        out, _ = self.A.fetch_omniplay(cache, datetime(2026, 12, 30, tzinfo=self.A.TPE), lambda u: (md2, None))
+        self.assertEqual([i["title"] for i in out], ["New Op Game — OMNIPLAY（尊博）"])
+        self.assertEqual(cache["omniplay"], {"90": "2026-10-15"})
 
     def test_fachai(self):
         out = self.A.parse_fachai(self.rd("fachai-game-news.md"))
@@ -392,6 +427,33 @@ class TestAsiaProviders(unittest.TestCase):
         self.assertEqual(DB.brand_b("5G Games"), 4)
         self.assertTrue(H.BIG_GP.search("OMNIPLAY unveils") and H.BIG_GP.search("Yellow Bat") and H.BIG_GP.search("5G Games"))
 
+
+
+class TestWeeklyReview(unittest.TestCase):
+    """2026-12-28 每週迭代清單"""
+
+    def setUp(self):
+        import importlib
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        self.W = importlib.import_module("weekly_review")
+
+    def test_append_block_idempotent(self):
+        import tempfile
+        p = os.path.join(tempfile.mkdtemp(), "pt.txt")
+        open(p, "w", encoding="utf-8").write("🎰 日報\n\n⚙️ 系統警報\n1. x\n")
+        s = {"week": "2027-W01", "todo": 2, "fixed": 3, "still": 1, "prev": "2026-W53"}
+        self.W.append_block(p, s)
+        self.W.append_block(p, s)                          # 重跑不重複
+        t = open(p, encoding="utf-8").read()
+        self.assertEqual(t.count("🛠️ 每週迭代清單"), 1)
+        self.assertIn("待修 2 項；上週 2026-W53 已修好 3、仍失敗 1", t)
+        self.assertIn("⚙️ 系統警報\n1. x", t)
+        self.assertTrue(t.rstrip().endswith("docs/iteration/2027-W01.md"))
+
+    def test_week_id(self):
+        from datetime import date
+        self.assertEqual(self.W.week_id(date(2026, 12, 28)), "2026-W53")
+        self.assertEqual(self.W.week_id(date(2027, 1, 4)), "2027-W01")
 
 if __name__ == "__main__":
     unittest.main()

@@ -8,10 +8,10 @@
 | 廠商 | 抓法 | 日期 |
 |---|---|---|
 | PG Soft | 官方 API GetGamesBannerList → 遊戲頁 __NUXT__ 的 ct | 建檔日（≈上線日） |
-| Yellow Bat | WP-API /wp/v2/games（一定要 www） | 發佈日 |
+| Yellow Bat | Firecrawl 遊戲庫頁（官網擋 curl、WP-API 已 404），每天 1 點 | 首見日 |
 | 5G Games | 官網 Game Launch 新聞頁 <time datetime> | 上線公告日 |
-| JILI | 官網遊戲列表，記下看過的 ID；新 ID 才抓詳情頁 | 只到「月」→ 用首見日 |
-| OMNIPLAY（尊博） | 官網遊戲列表 → games-detail 的 Release Date | 上線日 |
+| JILI | 官網 JSON API /api/games，記下看過的 ID；新 ID 才查 /api/games/<gid> | 只到「月」→ 用首見日 |
+| OMNIPLAY（尊博） | Firecrawl 遊戲列表（官網擋 curl；Release Date 被混淆），每天 1 點 | 首見日 |
 | FA CHAI | 官網 news/category/game（擋台灣、美國 IP，只能 Firecrawl，每天 1 點） | 發佈日 |
 | JDB | 官網擋地區、Firecrawl 也沒資料 → sources 表的 Google News：JDB Gaming（不在這支） | 新聞日 |
 
@@ -96,23 +96,51 @@ def fetch_pgsoft(cache, getter=get):
     return out, None
 
 
-# ---------- Yellow Bat ----------
-def parse_yb(body):
+# ---------- 首見日（官網沒有可用的上線日時共用） ----------
+def _first_seen(cache, key, games, today, gp, note):
+    """games＝{id: (名稱, 網址)}。第一次（或換抓法後第一次）只記基準不出條目；之後新 ID 以首見日當日期。
+    首見日不是上線日 → excerpt 不寫「上線日」，不進上線日曆。"""
+    c = cache.setdefault(key, {})
+    seen = c.setdefault("seen", {})
+    t = today.strftime("%Y-%m-%d")
+    if not c.get("baseline"):
+        c["baseline"] = t
+        for gid, (name, _u) in games.items():
+            seen.setdefault(gid, {"name": name, "first": None})
+        return []
     out = []
-    for p in json.loads(body):
-        dt = _day(p.get("date"))
-        name = _txt((p.get("title") or {}).get("rendered", "")).replace("’", "'")
-        if dt and name and p.get("link"):
-            out.append(_item(name, "Yellow Bat", p["link"], dt, "官網上線日"))
+    for gid, (name, url) in games.items():
+        if gid not in seen:
+            seen[gid] = {"name": name, "first": t}
+        r = seen[gid]
+        if r.get("first"):
+            out.append({"title": f"{r['name']} — {gp}", "url": url,
+                        "dt": datetime.fromisoformat(r["first"]).replace(tzinfo=TPE), "date_only": True,
+                        "force_cat": "cat1", "excerpt": f"{gp} 官網首見 {r['first']}（{note}）"})
     return out
 
 
-def fetch_yellowbat(cache, getter=get):
-    body = getter("https://www.yellowbat.com/wp-json/wp/v2/games?per_page=20&orderby=date&order=desc&_fields=date,title,link")
-    try:
-        return parse_yb(body), None
-    except Exception:  # noqa: BLE001
-        return None, "Yellow Bat games API 回應不是 JSON"
+# ---------- Yellow Bat ----------
+# 2026-12-28：官網改版，WP-API（/wp-json/wp/v2/games）已 404，且整站擋 curl（403，連續失敗 27 天）。
+# 改用 Firecrawl 抓遊戲庫頁（每天 1 點），以首見日當日期（新版頁面沒有上線日）。
+def parse_yb_games(md):
+    out = {}
+    # 兩種卡片：[![名稱](橫幅)](網址) 與 [![](圖示)名稱](網址)
+    for alt, after, slug in re.findall(r"\[!\[([^\]]*)\]\([^)]*\)([^\]]*)\]\(https://www\.yellowbat\.com/games/([a-z0-9-]+)/\)", md or ""):
+        name = _txt(alt or after).replace("’", "'")
+        if name:
+            out.setdefault(slug, (name, f"https://www.yellowbat.com/games/{slug}/"))
+    return out
+
+
+def fetch_yellowbat(cache, today, firecrawl):
+    md, err = firecrawl("https://www.yellowbat.com/games/")
+    if not md:
+        return None, f"Yellow Bat 遊戲庫 Firecrawl 失敗：{err}"
+    games = parse_yb_games(md)
+    if len(games) < 20:
+        return None, f"Yellow Bat 遊戲庫只解析到 {len(games)} 款（改版？）"
+    return _first_seen(cache, "yellowbat", games, today, "Yellow Bat", "新版官網未標日期"), None
 
 
 # ---------- 5G Games ----------
@@ -142,17 +170,29 @@ def fetch_5g(cache, getter=get):
 
 
 # ---------- JILI ----------
+# 2026-12-28：官網 11/12 改版成前端程式（HTML 裡已沒有遊戲列表，連續失敗 40 天），改讀它背後的 JSON API：
+#   列表 https://jiligames.com/api/games?lang=en → categories[].games[]{gid,name}
+#   詳情 https://jiligames.com/api/games/<gid>?lang=en → updateTime "2026.6"（只到月）
 def parse_jili_list(body):
-    return dict(re.findall(r"id=\"game(\d+)\".*?class=\"subtitle\">([^<]+)<", body, re.S))
+    """API 回應 → {gid: name}（各分類去重）。"""
+    try:
+        d = json.loads(body)
+        return {str(g["gid"]): g["name"] for cat in d.get("categories", []) for g in cat.get("games", [])
+                if g.get("gid") and g.get("name")}
+    except Exception:  # noqa: BLE001
+        return {}
 
 
 def parse_jili_month(body):
-    m = re.search(r"Publish Time\s*(?:<[^>]+>\s*)*(20\d\d)\.(\d{1,2})", body)
+    try:
+        m = re.search(r"(20\d\d)\.(\d{1,2})", json.loads(body).get("updateTime") or "")
+    except Exception:  # noqa: BLE001
+        m = None
     return f"{m.group(1)}-{int(m.group(2)):02d}" if m else None
 
 
 def fetch_jili(cache, today, getter=get):
-    games = parse_jili_list(getter("https://jiligames.com/games"))
+    games = parse_jili_list(getter("https://jiligames.com/api/games?lang=en"))
     if len(games) < 50:
         return None, f"JILI 遊戲列表只解析到 {len(games)} 款（改版或被擋）"
     c = cache.setdefault("jili", {})
@@ -167,7 +207,7 @@ def fetch_jili(cache, today, getter=get):
     for gid, name in games.items():
         if gid not in seen:
             seen[gid] = {"name": _txt(name), "first": t,
-                         "month": parse_jili_month(getter(f"https://jiligames.com/PlusIntro/{gid}?showGame=false"))}
+                         "month": parse_jili_month(getter(f"https://jiligames.com/api/games/{gid}?lang=en"))}
         r = seen[gid]
         if not r.get("first"):
             continue
@@ -183,32 +223,24 @@ def fetch_jili(cache, today, getter=get):
 
 
 # ---------- OMNIPLAY（尊博） ----------
-def parse_op_list(body):
+# 2026-12-28：官網擋 curl（403，連續失敗 28 天）→ 改用 Firecrawl 抓遊戲列表（每天 1 點，只列最新 9 款）。
+# 詳情頁的 Release Date 數字被混淆（防爬），讀不到上線日 → 改用首見日。舊的 {gid: 上線日} 快取保留不動。
+def parse_op_list(md):
     out = {}
-    for gid, name in re.findall(r"games-detail/([\w-]+)\"\s+title=\"([^\"]+)\"", body):
-        out.setdefault(gid, _txt(name))
+    for name, gid in re.findall(r"###\s*\[([^\]]+)\]\(https://www\.omniplaygaming\.com/games-detail/([\w-]+)\)", md or ""):
+        name = _txt(name)
+        out.setdefault(gid, (name.title() if name.isupper() else name, f"https://www.omniplaygaming.com/games-detail/{gid}"))
     return out
 
 
-def parse_op_date(body):
-    m = re.search(r"Release Date\s*(?:<[^>]+>\s*)*(20\d\d/\d{1,2}/\d{1,2})", body)
-    return m.group(1).replace("/", "-") if m else None
-
-
-def fetch_omniplay(cache, getter=get):
-    games = parse_op_list(getter("https://www.omniplaygaming.com/games"))
+def fetch_omniplay(cache, today, firecrawl):
+    md, err = firecrawl("https://www.omniplaygaming.com/games")
+    if not md:
+        return None, f"OMNIPLAY 遊戲列表 Firecrawl 失敗：{err}"
+    games = parse_op_list(md)
     if not games:
         return None, "OMNIPLAY 遊戲列表解析不到條目"
-    c = cache.setdefault("omniplay", {})
-    out = []
-    for gid, name in games.items():
-        url = f"https://www.omniplaygaming.com/games-detail/{gid}"
-        if not c.get(gid):
-            c[gid] = parse_op_date(getter(url))
-        dt = _day(c[gid])
-        if dt:
-            out.append(_item(name.title() if name.isupper() else name, "OMNIPLAY（尊博）", url, dt, "官網上線日"))
-    return out, None
+    return _first_seen(cache, "omniplay_fs", games, today, "OMNIPLAY（尊博）", "官網日期被混淆，讀不到"), None
 
 
 # ---------- FA CHAI（Firecrawl markdown） ----------
@@ -247,14 +279,13 @@ def fetch_fachai(firecrawl):
 
 
 def fetch_all(today, getter=get):
-    """免費的 5 家（FA CHAI 另外由 harvest.py 在 Firecrawl 段呼叫 fetch_fachai）。回傳 [(來源名, 條目或 None, 錯誤)]。"""
+    """免費的 3 家（PG Soft、5G、JILI）。FA CHAI、Yellow Bat、OMNIPLAY 要 Firecrawl → fetch_firecrawl_group。
+    回傳 [(來源名, 條目或 None, 錯誤)]。"""
     import concurrent.futures as cf
     cache = load_cache()
     jobs = {"PG Soft 官網新作": lambda: fetch_pgsoft(cache, getter),
-            "Yellow Bat 官網新作": lambda: fetch_yellowbat(cache, getter),
             "5G Games 官網新作": lambda: fetch_5g(cache, getter),
-            "JILI 官網新作": lambda: fetch_jili(cache, today, getter),
-            "OMNIPLAY（尊博）官網新作": lambda: fetch_omniplay(cache, getter)}
+            "JILI 官網新作": lambda: fetch_jili(cache, today, getter)}
 
     def run(fn):
         try:
@@ -269,6 +300,21 @@ def fetch_all(today, getter=get):
     return res
 
 
+def fetch_firecrawl_group(today, firecrawl):
+    """官網擋程式抓取的 3 家，各 1 點 Firecrawl。回傳 [(來源名, 條目或 None, 錯誤)]。"""
+    cache = load_cache()
+    res = []
+    for name, fn in (("FA CHAI 官網新作", lambda: fetch_fachai(firecrawl)),
+                     ("Yellow Bat 官網新作", lambda: fetch_yellowbat(cache, today, firecrawl)),
+                     ("OMNIPLAY（尊博）官網新作", lambda: fetch_omniplay(cache, today, firecrawl))):
+        try:
+            res.append((name, *fn()))
+        except Exception as e:  # noqa: BLE001
+            res.append((name, None, f"{type(e).__name__}: {e}"[:120]))
+    save_cache(cache)
+    return res
+
+
 if __name__ == "__main__":
     import sys
     key = os.environ.get("FIRECRAWL_API_KEY", "").strip()
@@ -279,9 +325,9 @@ if __name__ == "__main__":
         fc = lambda u: _fc(u, key)  # noqa: E731
     rs = fetch_all(datetime.now(TPE))
     if fc:
-        rs.append(("FA CHAI 官網新作", *fetch_fachai(fc)))
+        rs += fetch_firecrawl_group(datetime.now(TPE), fc)
     for name, items, err in rs:
         print(f"## {name}：{'失敗 ' + err if items is None else f'{len(items)} 款'}")
         for it in sorted(items or [], key=lambda x: x["dt"], reverse=True)[:6]:
             print(f"  {it['dt']:%Y-%m-%d}  {it['title']}  {it['url']}")
-    print(f"Firecrawl 用了 {1 if fc else 0} 點")
+    print(f"Firecrawl 用了 {3 if fc else 0} 點")
