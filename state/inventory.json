@@ -18,49 +18,51 @@
   },
   {
    "cat": "cat1",
-   "title": "Coyote Flamin Fireballs",
-   "gp": "GMW",
+   "title": "Friends of North Fortune",
+   "gp": "1spin4win",
    "b": 1,
    "first_seen": "2026-12-29",
    "sources": [
     {
      "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/gmw/coyote-flamin-fireballs",
+     "url": "https://slotslaunch.com/1spin4win/friends-of-north-fortune",
      "published": "2026-12-29 00:00"
     }
    ],
-   "key": "coyoteflaminfireballs|gmw"
+   "key": "friendsofnorthfortune|1spin4win"
+  },
+  {
+   "cat": "cat1",
+   "title": "Lucky Chef",
+   "gp": "FBM",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/fbm/lucky-chef",
+     "published": "2026-12-30 00:00"
+    }
+   ],
+   "key": "luckychef|fbm"
+  },
+  {
+   "cat": "cat1",
+   "title": "Ground Control to Major Win",
+   "gp": "Good Times Studios",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "SlotsLaunch",
+     "url": "https://slotslaunch.com/good-times-studios/ground-control-to-major-win",
+     "published": "2026-12-30 00:00"
+    }
+   ],
+   "key": "groundcontroltomajorwin|goodtimesstudios"
   }
  ],
  "others": [
-  {
-   "cat": "cat3",
-   "title": "Bet360 不設上限、零手續費支付賠付",
-   "b": 1,
-   "first_seen": "2026-12-26",
-   "sources": [
-    {
-     "name": "iGaming AFRIKA",
-     "url": "https://igamingafrika.com/bet360-pays-out-winnings-with-no-amount-limit-and-no-fees/",
-     "published": "2026-12-25 22:24"
-    }
-   ],
-   "key": "bet360不設上限零手續費支付賠付|"
-  },
-  {
-   "cat": "cat5",
-   "title": "2027 年 1 月 1 日起歐洲博彩稅、牌照與廣告規則變動",
-   "b": 1,
-   "first_seen": "2026-12-26",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/25/220506/european-gambling-changes-1-january-2027/",
-     "published": "2026-12-25 15:00"
-    }
-   ],
-   "key": "2027年1月1日起歐洲博彩稅牌照與廣告規則變動|"
-  },
   {
    "cat": "cat2",
    "title": "Chile 禁止未授權線上投注並封鎖支付",
@@ -87,100 +89,37 @@
     }
    ],
    "key": "casinoplus聖誕活動累積直播抽獎里程碑品牌發布|"
+  },
+  {
+   "cat": "cat3",
+   "title": "Allwyn 聘 LeoVegas 產品長 Adrian Vella 領導產品、數據與 AI",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/29/220700/allwyn-adrian-vella-product-data-ai/",
+     "published": "2026-12-29 21:43"
+    }
+   ],
+   "key": "allwyn聘leovegas產品長adrianvella領導產品數據與ai|"
+  },
+  {
+   "cat": "cat5",
+   "title": "蒙特內哥羅 2026 年博彩收入成長 24.9% 至近 4,900 萬歐元，線上領跑",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/montenegro-gambling-revenue-climbs-24-9-to-nearly-e49m-in-2026-online-sector-leads/",
+     "published": "2026-12-29 00:00"
+    }
+   ],
+   "key": "蒙特內哥羅2026年博彩收入成長249至近4900萬歐元線上領跑|"
   }
  ],
  "history": [
-  {
-   "key": "theboysbankitup|playtech",
-   "date": "2026-11-29",
-   "cat": "cat1",
-   "title": "The Boys: Bank It Up",
-   "gp": "Playtech"
-  },
-  {
-   "key": "legendofzeus|amusnet",
-   "date": "2026-11-29",
-   "cat": "cat1",
-   "title": "Legend of Zeus",
-   "gp": "Amusnet"
-  },
-  {
-   "key": "4spiritspowerpartners|fantasmagames",
-   "date": "2026-11-29",
-   "cat": "cat1",
-   "title": "4 Spirits Power Partners",
-   "gp": "Fantasma Games"
-  },
-  {
-   "key": "miracleofcleopatra|synotgames",
-   "date": "2026-11-29",
-   "cat": "cat1",
-   "title": "Miracle of Cleopatra",
-   "gp": "SYNOT Games"
-  },
-  {
-   "key": "wsopcircuitsanremo主賽報名138人賽事累計4403次報名|",
-   "date": "2026-11-29",
-   "cat": "cat2",
-   "title": "WSOP Circuit Sanremo 主賽報名 138 人，賽事累計 4,403 次報名",
-   "gp": ""
-  },
-  {
-   "key": "ggpoker公布4600萬美元節慶獎勵|",
-   "date": "2026-11-29",
-   "cat": "cat2",
-   "title": "GGPoker 公布 4,600 萬美元節慶獎勵",
-   "gp": ""
-  },
-  {
-   "key": "kalshi感恩節nfl交易量增至264億份合約polymarket國際站下滑39|",
-   "date": "2026-11-29",
-   "cat": "cat3",
-   "title": "Kalshi 感恩節 NFL 交易量增至 2.64 億份合約，Polymarket 國際站下滑 39%",
-   "gp": ""
-  },
-  {
-   "key": "捷克以betfin案起訴15人首例疑似去中心化區塊鏈賭場無照經營|",
-   "date": "2026-11-29",
-   "cat": "cat3",
-   "title": "捷克以 BETFIN 案起訴 15 人：首例疑似去中心化區塊鏈賭場無照經營",
-   "gp": ""
-  },
-  {
-   "key": "casinopluscolorgame彩金突破304億創該遊戲歷史新高|",
-   "date": "2026-11-29",
-   "cat": "cat4",
-   "title": "Casino Plus Color Game 彩金突破 ₱3.04 億，創該遊戲歷史新高",
-   "gp": ""
-  },
-  {
-   "key": "bingoplus舉辦luckyspin中獎者說明會兩位得主親述領獎經過|",
-   "date": "2026-11-29",
-   "cat": "cat4",
-   "title": "BingoPlus 舉辦 Lucky Spin 中獎者說明會，兩位得主親述領獎經過",
-   "gp": ""
-  },
-  {
-   "key": "專家警告營運商共用技術供應商一次入侵可能讓多個品牌同時停擺|",
-   "date": "2026-11-29",
-   "cat": "cat5",
-   "title": "專家警告：營運商共用技術供應商，一次入侵可能讓多個品牌同時停擺",
-   "gp": ""
-  },
-  {
-   "key": "gentingmalaysia第三季營收年增29但稅前利潤下滑69|",
-   "date": "2026-11-29",
-   "cat": "cat5",
-   "title": "Genting Malaysia 第三季營收年增 29%，但稅前利潤下滑 69%",
-   "gp": ""
-  },
-  {
-   "key": "巴西ibge家庭預算調查首度納入投注每戶每月花r1991|",
-   "date": "2026-11-29",
-   "cat": "cat5",
-   "title": "巴西 IBGE 家庭預算調查首度納入投注：每戶每月花 R$19.91",
-   "gp": ""
-  },
   {
    "key": "sugarmegarush|pragmaticplay",
    "date": "2026-11-30",
@@ -3609,6 +3548,118 @@
    "date": "2026-12-29",
    "cat": "cat5",
    "title": "歐洲博彩股週報（12/21–25）",
+   "gp": ""
+  },
+  {
+   "key": "pyramidrising|pgsoft",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Pyramid Rising",
+   "gp": "PG Soft"
+  },
+  {
+   "key": "midnightheist|hacksawgaming",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Midnight Heist",
+   "gp": "Hacksaw Gaming"
+  },
+  {
+   "key": "gloryofrabonusflash3x3|spinomenal",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Glory Of Ra - Bonus Flash 3x3",
+   "gp": "Spinomenal"
+  },
+  {
+   "key": "coyoteflaminfireballs|gmw",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Coyote Flamin Fireballs",
+   "gp": "GMW"
+  },
+  {
+   "key": "softpawssharpblades|trustygaming",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Soft Paws, Sharp Blades",
+   "gp": "Trusty Gaming"
+  },
+  {
+   "key": "furyorigindragonsunleashed|trustygaming",
+   "date": "2026-12-30",
+   "cat": "cat1",
+   "title": "Fury Origin: Dragons Unleashed",
+   "gp": "Trusty Gaming"
+  },
+  {
+   "key": "isop第三站2027年2月回到campionepokerstars以嘉年華為主題|",
+   "date": "2026-12-30",
+   "cat": "cat2",
+   "title": "ISOP 第三站 2027 年 2 月回到 Campione，PokerStars 以嘉年華為主題",
+   "gp": ""
+  },
+  {
+   "key": "專文預測2031年真人荷官將讓位給ai主持人|",
+   "date": "2026-12-30",
+   "cat": "cat2",
+   "title": "專文預測 2031 年真人荷官將讓位給 AI 主持人",
+   "gp": ""
+  },
+  {
+   "key": "義大利持牌網站提供burraco線上真錢賽與現金桌|",
+   "date": "2026-12-30",
+   "cat": "cat2",
+   "title": "義大利持牌網站提供 Burraco 線上真錢賽與現金桌",
+   "gp": ""
+  },
+  {
+   "key": "stake再取得塞爾維亞與巴拉圭牌照2026年累計10張|",
+   "date": "2026-12-30",
+   "cat": "cat3",
+   "title": "Stake 再取得塞爾維亞與巴拉圭牌照，2026 年累計 10 張",
+   "gp": ""
+  },
+  {
+   "key": "boominggames與南非yesplay合作|",
+   "date": "2026-12-30",
+   "cat": "cat3",
+   "title": "Booming Games 與南非 YesPlay 合作",
+   "gp": ""
+  },
+  {
+   "key": "greentube公布2027年內容策略homeofgames|",
+   "date": "2026-12-30",
+   "cat": "cat3",
+   "title": "Greentube 公布 2027 年內容策略 Home of Games",
+   "gp": ""
+  },
+  {
+   "key": "playtimeentertainment2026年擴展到影視體育時尚等非博彩業務|",
+   "date": "2026-12-30",
+   "cat": "cat4",
+   "title": "PlayTime Entertainment 2026 年擴展到影視、體育、時尚等非博彩業務",
+   "gp": ""
+  },
+  {
+   "key": "哥倫比亞頒布線上博彩加值稅改按ggr計算|",
+   "date": "2026-12-30",
+   "cat": "cat5",
+   "title": "哥倫比亞頒布線上博彩加值稅，改按 GGR 計算",
+   "gp": ""
+  },
+  {
+   "key": "愛沙尼亞議會一讀通過凍結線上博彩減稅2027年7月起稅率55|",
+   "date": "2026-12-30",
+   "cat": "cat5",
+   "title": "愛沙尼亞議會一讀通過凍結線上博彩減稅，2027 年 7 月起稅率 5.5%",
+   "gp": ""
+  },
+  {
+   "key": "韓國inspire度假村2026財年營業虧損縮小91賭場收入成長26|",
+   "date": "2026-12-30",
+   "cat": "cat5",
+   "title": "韓國 INSPIRE 度假村 2026 財年營業虧損縮小 91%，賭場收入成長 26%",
    "gp": ""
   }
  ],

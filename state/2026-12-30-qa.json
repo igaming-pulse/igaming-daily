@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-30",
+ "md": "state/2026-12-30-igaming-report.md",
+ "html": "reports/2026-12-30.html",
+ "items": 16,
+ "counts": {
+  "cat1": 6,
+  "cat2": 3,
+  "cat3": 3,
+  "cat4": 1,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 33,
+  "ok": 31,
+  "broken": 0,
+  "blocked": 2,
+  "images_dropped": 0,
+  "images": 16
+ },
+ "errors": [],
+ "warnings": [
+  "cat2-02 專文預測 2031 年真人荷官將讓位給 AI 主｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/29/220640/ai-live-casino-host-opinion/",
+  "cat3-02 Booming Games 與南非 YesPla｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/press-release/2026/12/29/220619/booming-games-yesplay-partnership/"
+ ],
+ "fixes": [
+  "cat1-101 Midnight Heist – Hacksaw｜自動補上配圖（取自 BigWinBoard 新作列表）：https://www.bigwinboard.com/wp-content/uploads/2023/12/rant.jpg",
+  "cat1-104 Soft Paws, Sharp Blades ｜自動補上配圖（取自 SlotsLaunch）：https://assets.slotslaunch.com/31743/trusty-gaming.png",
+  "文末｜資料來源數 25 → 19（程式依來源連結去重計算）"
+ ]
+}

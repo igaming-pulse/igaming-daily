@@ -1,34 +1,34 @@
-🎰 iGaming 市場日報 2026-12-29（週二）
-🎰 Slot 7 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-30（週三）
+🎰 Slot 6 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Horns of Prosperity／AvatarUX：3×3 加 Jackpot Wheel 與雙 Bonus Buy 選單
-・菲律賓：新線上牌照暫停仍是外部業者進場主要障礙（iGB 亞洲年終觀察）
-・歐洲 2026：英國遠端博彩稅 40%，奧地利、芬蘭 2027 開放多張牌照
+・PG Soft《Pyramid Rising》：中央四格 x2 倍數每次中獎全盤 +1、向外擴散（原創機制）
+・PlayTime 2026 年擴展到影視、體育、時尚等非博彩業務
+・哥倫比亞線上博彩加值稅改按 GGR 計；愛沙尼亞凍結減稅
 
 🎰 Slot 新遊戲
-01 [N+1] Horns of Prosperity – AvatarUX
-02 [原創] 📦 Gem Horde – Pragmatic Play（1/4 上線）
-・換皮／資料不足：Lucky Ling: Golden Treasures、Kong It Up! Large Football、Gold of Anubis、Tidal Kingdom、The Last Blood King
+01 [原創] Pyramid Rising – PG Soft
+・換皮／資料不足：Midnight Heist（Hacksaw Gaming）、Glory Of Ra - Bonus Flash 3x3（Spinomenal）、Coyote Flamin Fireballs（GMW）、Soft Paws, Sharp Blades（Trusty Gaming）、Fury Origin: Dragons Unleashed（Trusty Gaming）
 
 🕹️ 非 Slot 新內容
-01 StarCasinò 節慶檔期的真人遊戲秀
-02 Bingo Billares 新增第二台 ZUUM 電子輪盤
+01 ISOP 第三站 2027 年 2 月回到 Campione，PokerStars 以嘉年華為主題
+02 專文預測 2031 年真人荷官將讓位給 AI 主持人
+03 義大利持牌網站提供 Burraco 線上真錢賽與現金桌
 
 🤝 動態：主流 GP／平台
-01 GameTimeTec 經 Alea 擴大 Showtime Slots 分銷
-02 Zitro CONCEPT 機台進駐斯洛維尼亞 Casino Astraea
-03 Merkur Group 悼念 Karin Gauselmann
+01 Stake 再取得塞爾維亞與巴拉圭牌照，2026 年累計 10 張
+02 Booming Games 與南非 YesPlay 合作
+03 Greentube 公布 2027 年內容策略
 
 🇵🇭 動態：菲律賓 GP／平台
-01 iGaming Business：亞洲博彩 2026，菲律賓受新牌照暫停牽制
+01 PlayTime Entertainment 2026 年擴展到非博彩業務
 
 📊 市場數據 & 趨勢
-01 歐洲 2026 年博彩十大數字
-02 澳門假期訪客 115 萬，博彩收入連六個月下滑
-03 歐洲博彩股週報（12/21–25）
+01 哥倫比亞線上博彩加值稅改按 GGR 計算
+02 愛沙尼亞一讀通過凍結減稅，2027/7 起稅率 5.5%
+03 韓國 INSPIRE 度假村營業虧損縮小 91%
 
 📝 品質備註（本次爬找判斷）
-1. 菲律賓區只剩 1 則：harvest 的 BingoPlus／ArenaPlus／GameZone 候選（Manila Standard）Google News 標 12/28，但頁面內容與圖片月份為 6～11 月，判定為舊文剔除；Casino Plus 聖誕活動與菲律賓市場第九名兩則與 12/28、12/27 同一事件被定稿檢查擋下。建議檢查 Google News 來源日期可信度。
-2. Slot 當天窗內新作多為小廠、資料極少，只有 2 款可做完整卡片，其餘 5 款為精簡卡片（Hacksaw 的 Gold of Anubis 疑為 BigWinBoard 誤植，未收）。
-3. 非 Slot 區窗內缺新品，StarCasinò 為營運商節慶專題。
+1. 今天窗內 Slot 新作多為資料很薄的小廠（SlotsLaunch／BigWinBoard 只有名稱），第一級 N+1 為 0 款，故只有 1 款完整卡片、5 款精簡卡片；Midnight Heist 只在 BigWinBoard 列表出現，搜尋查不到官方頁，廠牌歸屬未確認。
+2. 菲律賓區窗內只有 PlayTime 1 則合格；Casino Plus Winsday Extra! 品牌稿（Dugout 12/27）與 12/28 日報為同一篇報導，已剔除（疑似與 12/28 重疊）。PAGCOR 新聞頁抓到 404。
+3. Pyramid Rising 僅 BNLData 轉載 PG Soft 新聞稿單一來源；收錄 16 則，低於一般水準，主因是年終淡季與庫存僅 1 款可用。
