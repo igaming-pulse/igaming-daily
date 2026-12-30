@@ -1,34 +1,30 @@
-🎰 iGaming 市場日報 2026-12-30（週三）
-🎰 Slot 6 ・ 🕹️ 非 Slot 3 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2026-12-31（週四）
+🎰 Slot 5 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・PG Soft《Pyramid Rising》：中央四格 x2 倍數每次中獎全盤 +1、向外擴散（原創機制）
-・PlayTime 2026 年擴展到影視、體育、時尚等非博彩業務
-・哥倫比亞線上博彩加值稅改按 GGR 計；愛沙尼亞凍結減稅
+・Slot：今天沒有第一、二級（N+1／原創）新作，5 款皆資料不足
+・菲律賓：Century 12/31 終止與 WPT 合約，PAGCOR 早已取消 WPT 認證
+・市場：bet365 營收持平 40.4 億英鎊，營業利益轉小額虧損
 
 🎰 Slot 新遊戲
-01 [原創] Pyramid Rising – PG Soft
-・換皮／資料不足：Midnight Heist（Hacksaw Gaming）、Glory Of Ra - Bonus Flash 3x3（Spinomenal）、Coyote Flamin Fireballs（GMW）、Soft Paws, Sharp Blades（Trusty Gaming）、Fury Origin: Dragons Unleashed（Trusty Gaming）
+・換皮／資料不足：Crownling Clusters Power Play、New Year's Eve Fortune 3、Chilli Fever: Hold and Win、Mahjong Doubles、Hyper Strike Power 10000x
 
 🕹️ 非 Slot 新內容
-01 ISOP 第三站 2027 年 2 月回到 Campione，PokerStars 以嘉年華為主題
-02 專文預測 2031 年真人荷官將讓位給 AI 主持人
-03 義大利持牌網站提供 Burraco 線上真錢賽與現金桌
+01 Stake Blackjack 更新：最多五手、新增 21+3 與 Perfect Pair 邊注
 
 🤝 動態：主流 GP／平台
-01 Stake 再取得塞爾維亞與巴拉圭牌照，2026 年累計 10 張
-02 Booming Games 與南非 YesPlay 合作
-03 Greentube 公布 2027 年內容策略
+01 Bally's Intralot 收購 Evoke 元旦生效
+02 Remington Park 開設 Aristocrat Gaming 主題專區
+03 Bwin 暫停奧地利真錢賭場九個月
 
 🇵🇭 動態：菲律賓 GP／平台
-01 PlayTime Entertainment 2026 年擴展到非博彩業務
+01 Century Entertainment 終止與 WPT 合約（PAGCOR 早已取消 WPT 認證）
 
 📊 市場數據 & 趨勢
-01 哥倫比亞線上博彩加值稅改按 GGR 計算
-02 愛沙尼亞一讀通過凍結減稅，2027/7 起稅率 5.5%
-03 韓國 INSPIRE 度假村營業虧損縮小 91%
+01 bet365 2025/26 財年營收持平、營業利益轉小額虧損
+02 義大利年報：實體機台稅收下滑，線上投注額逾 910 億歐元
+03 內華達 11 月博彩收入年減 1.02%
 
 📝 品質備註（本次爬找判斷）
-1. 今天窗內 Slot 新作多為資料很薄的小廠（SlotsLaunch／BigWinBoard 只有名稱），第一級 N+1 為 0 款，故只有 1 款完整卡片、5 款精簡卡片；Midnight Heist 只在 BigWinBoard 列表出現，搜尋查不到官方頁，廠牌歸屬未確認。
-2. 菲律賓區窗內只有 PlayTime 1 則合格；Casino Plus Winsday Extra! 品牌稿（Dugout 12/27）與 12/28 日報為同一篇報導，已剔除（疑似與 12/28 重疊）。PAGCOR 新聞頁抓到 404。
-3. Pyramid Rising 僅 BNLData 轉載 PG Soft 新聞稿單一來源；收錄 16 則，低於一般水準，主因是年終淡季與庫存僅 1 款可用。
+1. 跨年假期窗內 Slot 新作極薄：BigWinBoard／SlotsLaunch 的新作頁面多只有名稱、無玩法與參數，故無第一、二級完整卡片，必看 Slot 填「沒有」；其餘資料不足款進庫存。
+2. 菲律賓窗內（harvest 0 則、WebSearch 亦無）僅 1 則；Google News 標 12/28 的 BingoPlus×Regal、GameZone Tong Its 兩篇實為 11 月、9 月舊稿，已剔除。EEZE 近日無消息，依規則跳過。

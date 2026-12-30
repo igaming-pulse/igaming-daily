@@ -1,0 +1,186 @@
+{
+ "shown": [
+  {
+   "cat": "cat1",
+   "title": "Crownling Clusters Power Play",
+   "gp": "Trusty Gaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "New Year's Eve Fortune 3",
+   "gp": "Spinomenal"
+  },
+  {
+   "cat": "cat1",
+   "title": "Chilli Fever: Hold and Win",
+   "gp": "Booming Games"
+  },
+  {
+   "cat": "cat1",
+   "title": "Mahjong Doubles",
+   "gp": "Backseat Gaming"
+  },
+  {
+   "cat": "cat1",
+   "title": "Hyper Strike Power 10000x",
+   "gp": "Gameburger Studios"
+  },
+  {
+   "cat": "cat2",
+   "title": "Stake Blackjack 更新：最多五手同玩，新增 21+3 與 Perfect Pair 邊注"
+  },
+  {
+   "cat": "cat3",
+   "title": "Bally's Intralot 收購 Evoke 元旦生效，倫敦掛牌 1 月 4 日終止"
+  },
+  {
+   "cat": "cat3",
+   "title": "Remington Park 開設 Aristocrat Gaming 主題專區，54 台機台"
+  },
+  {
+   "cat": "cat3",
+   "title": "Bwin 暫停奧地利真錢賭場九個月，申請新牌照"
+  },
+  {
+   "cat": "cat4",
+   "title": "Century Entertainment 終止與 WPT 的線上遊戲合約，PAGCOR 早已取消 WPT 認證"
+  },
+  {
+   "cat": "cat5",
+   "title": "bet365 2025/26 財年營收持平 40.38 億英鎊，營業利益轉為小額虧損"
+  },
+  {
+   "cat": "cat5",
+   "title": "義大利海關與壟斷局年報：實體機台稅收下滑，線上投注額逾 910 億歐元"
+  },
+  {
+   "cat": "cat5",
+   "title": "內華達州 11 月博彩收入年減 1.02% 至 13.3 億美元"
+  }
+ ],
+ "stock": [
+  {
+   "cat": "cat1",
+   "title": "Hardhat Redemption",
+   "gp": "Bullshark Games",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/hardhat-redemption-bullshark-games-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat1",
+   "title": "Slow Motion Hero",
+   "gp": "Bullshark Games",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/slow-motion-hero-bullshark-games-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat1",
+   "title": "Hell From Above",
+   "gp": "Foxhound Games",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/hell-from-above-foxhound-games-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat1",
+   "title": "Lava Lord",
+   "gp": "GoodTimes Studios",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat1",
+   "title": "Everwynn",
+   "gp": "Jinx Gaming",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat1",
+   "title": "Pension Punks",
+   "gp": "Edamame Studios",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "BigWinBoard",
+     "url": "https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "cat": "cat2",
+   "title": "Chile 禁止未授權線上投注並封鎖支付",
+   "b": 1,
+   "first_seen": "2026-12-28",
+   "sources": [
+    {
+     "name": "Online Gambling Quarterly",
+     "url": "https://www.ogqnews.com/chile-bans-unauthorised-online-betting-and-blocks-payments/",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "cat": "cat3",
+   "title": "Allwyn 聘 LeoVegas 產品長 Adrian Vella 領導產品、數據與 AI",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "European Gaming",
+     "url": "https://europeangaming.eu/portal/latest-news/2026/12/29/220700/allwyn-adrian-vella-product-data-ai/",
+     "published": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "cat": "cat5",
+   "title": "蒙特內哥羅 2026 年博彩收入成長 24.9% 至近 4,900 萬歐元，線上領跑",
+   "b": 1,
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "name": "iGamingToday",
+     "url": "https://www.igamingtoday.com/montenegro-gambling-revenue-climbs-24-9-to-nearly-e49m-in-2026-online-sector-leads/",
+     "published": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}
