@@ -15,141 +15,6 @@
     }
    ],
    "key": "rexs5potsteakhouse|playngo"
-  },
-  {
-   "cat": "cat1",
-   "title": "Friends of North Fortune",
-   "gp": "1spin4win",
-   "b": 1,
-   "first_seen": "2026-12-29",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/1spin4win/friends-of-north-fortune",
-     "published": "2026-12-29 00:00"
-    }
-   ],
-   "key": "friendsofnorthfortune|1spin4win"
-  },
-  {
-   "cat": "cat1",
-   "title": "Lucky Chef",
-   "gp": "FBM",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/fbm/lucky-chef",
-     "published": "2026-12-30 00:00"
-    }
-   ],
-   "key": "luckychef|fbm"
-  },
-  {
-   "cat": "cat1",
-   "title": "Ground Control to Major Win",
-   "gp": "Good Times Studios",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/good-times-studios/ground-control-to-major-win",
-     "published": "2026-12-30 00:00"
-    }
-   ],
-   "key": "groundcontroltomajorwin|goodtimesstudios"
-  },
-  {
-   "cat": "cat1",
-   "title": "Hardhat Redemption",
-   "gp": "Bullshark Games",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/hardhat-redemption-bullshark-games-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "hardhatredemption|bullsharkgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Slow Motion Hero",
-   "gp": "Bullshark Games",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/slow-motion-hero-bullshark-games-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "slowmotionhero|bullsharkgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Hell From Above",
-   "gp": "Foxhound Games",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/hell-from-above-foxhound-games-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "hellfromabove|foxhoundgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Lava Lord",
-   "gp": "GoodTimes Studios",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/lava-lord-goodtimes-studios-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "lavalord|goodtimesstudios"
-  },
-  {
-   "cat": "cat1",
-   "title": "Everwynn",
-   "gp": "Jinx Gaming",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/everwynn-jinx-gaming-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "everwynn|jinxgaming"
-  },
-  {
-   "cat": "cat1",
-   "title": "Pension Punks",
-   "gp": "Edamame Studios",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "BigWinBoard",
-     "url": "https://www.bigwinboard.com/pension-punks-edamame-studios-slot-review-demo/",
-     "published": "2026-12-30"
-    }
-   ],
-   "key": "pensionpunks|edamamestudios"
   }
  ],
  "others": [
@@ -3796,6 +3661,60 @@
    "date": "2026-11-16",
    "title": "Wild Parrot Charms",
    "gp": "Spinomenal",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Friends of North Fortune",
+   "gp": "1spin4win",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Everwynn",
+   "gp": "Jinx Gaming",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Ground Control to Major Win",
+   "gp": "Good Times Studios",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hardhat Redemption",
+   "gp": "Bullshark Games",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hell From Above",
+   "gp": "Foxhound Games",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Lava Lord",
+   "gp": "GoodTimes Studios",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Lucky Chef",
+   "gp": "FBM",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Pension Punks",
+   "gp": "Edamame Studios",
+   "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Slow Motion Hero",
+   "gp": "Bullshark Games",
    "reason": "特別版查證未通過（找不到真實原文或確認不了遊戲存在）"
   }
  ]
