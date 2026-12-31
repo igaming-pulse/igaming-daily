@@ -1,31 +1,29 @@
-🎰 iGaming 市場日報 2026-12-31（週四）
-🎰 Slot 5 ・ 🕹️ 非 Slot 1 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 1 ・ 📊 市場數據 3
-📦 今日另有特別版：釋放 0 款近期新作（大廠在前）→ https://igaming-pulse.github.io/igaming-daily/reports/2026-12-31-special.html
+🎰 iGaming 市場日報 2027-01-01（週五）
+🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 0 ・ 📊 市場數據 3
 
 ⭐ 今日重點
-・Slot：今天沒有第一、二級（N+1／原創）新作，5 款皆資料不足
-・菲律賓：Century 12/31 終止與 WPT 合約，PAGCOR 早已取消 WPT 認證
-・市場：bet365 營收持平 40.4 億英鎊，營業利益轉小額虧損
+・今天沒有第一、二級 Slot：Book of Aviatrix、Kong: Volcano Diamonds 皆為換皮／資料不足
+・阿根廷布宜諾斯艾利斯省新法 12/30 生效：人臉辨識、60 分鐘上限、禁所有紅利
+・義大利線上帳戶 2,140 萬但月活僅約 400 萬，開戶數不等於實際市場
 
 🎰 Slot 新遊戲
-・換皮／資料不足：Crownling Clusters Power Play、New Year's Eve Fortune 3、Chilli Fever: Hold and Win、Mahjong Doubles、Hyper Strike Power 10000x
+・換皮／資料不足：Book of Aviatrix、🆕 Kong: Volcano Diamonds（1/6 上線）、Apex Dragon Power Combo
 
 🕹️ 非 Slot 新內容
-01 Stake Blackjack 更新：最多五手、新增 21+3 與 Perfect Pair 邊注
+01 Slingo 線上賓果移到 Playtech 平台，2026 年派彩破 100 萬英鎊
+02 Monte Carlo Poker Club 2026 年派發 R$ 3,230 萬獎金
 
 🤝 動態：主流 GP／平台
-01 Bally's Intralot 收購 Evoke 元旦生效
-02 Remington Park 開設 Aristocrat Gaming 主題專區
-03 Bwin 暫停奧地利真錢賭場九個月
-
-🇵🇭 動態：菲律賓 GP／平台
-01 Century Entertainment 終止與 WPT 合約（PAGCOR 早已取消 WPT 認證）
+01 Kanggiten 與 Zillion Games 簽署 Slot 分銷合約
+02 BC Game 把 Engine 納為 BC Engine 第四個節點
+03 Hard Rock Digital 共同創辦人 Ashkenazi 卸下執行董事長
 
 📊 市場數據 & 趨勢
-01 bet365 2025/26 財年營收持平、營業利益轉小額虧損
-02 義大利年報：實體機台稅收下滑，線上投注額逾 910 億歐元
-03 內華達 11 月博彩收入年減 1.02%
+01 義大利 1 至 10 月曾有 21.4 百萬個線上博彩帳戶，每月實際使用約 400 萬個
+02 布宜諾斯艾利斯省新線上博彩法 12 月 30 日生效
+03 📦（12/30）亞太實體老虎機由 Aristocrat 與 Light & Wonder 主導，IGT 想回頭搶份額
 
 📝 品質備註（本次爬找判斷）
-1. 跨年假期窗內 Slot 新作極薄：BigWinBoard／SlotsLaunch 的新作頁面多只有名稱、無玩法與參數，故無第一、二級完整卡片，必看 Slot 填「沒有」；其餘資料不足款進庫存。
-2. 菲律賓窗內（harvest 0 則、WebSearch 亦無）僅 1 則；Google News 標 12/28 的 BingoPlus×Regal、GameZone Tong Its 兩篇實為 11 月、9 月舊稿，已剔除。EEZE 近日無消息，依規則跳過。
+1. 元旦假期新聞偏少；🇵🇭 菲律賓區今日 0 則：Google News 的 Casino Plus、BingoPlus 三則（標 12/31）實為 2024 年與 2026 年 6 月舊稿，已剔除，庫存也無菲律賓項目。
+2. 🎰 區沒有第一、二級完整卡片，本日必看寫「沒有」；Soil Shakers（1 月上線）、Finger Bang（僅單一次要來源）剔除。EEZE 窗內無新消息，依規則跳過。
+3. 義大利帳戶數據與 12/31 的義大利年報同出自 MEF 報告，但內容為帳戶與儲值，判斷為新資訊，疑似與 12/31 重疊。
