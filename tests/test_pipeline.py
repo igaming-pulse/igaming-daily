@@ -455,5 +455,78 @@ class TestWeeklyReview(unittest.TestCase):
         self.assertEqual(self.W.week_id(date(2026, 12, 28)), "2026-W53")
         self.assertEqual(self.W.week_id(date(2027, 1, 4)), "2027-W01")
 
+
+class TestCredentialExpiry(unittest.TestCase):
+    """2027-01-02 憑證到期警報（不連網：GitHub 查詢與 Telegram 直發都換成假的）"""
+
+    def setUp(self):
+        import importlib
+        import tempfile
+        self.HA = importlib.import_module("health_alert")
+        self.tmp = os.path.join(tempfile.mkdtemp(), "cred.json")
+        self.saved = (self.HA.CRED_STATE, self.HA.github_token_expiry, self.HA.send_telegram_direct,
+                      os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"))
+        self.HA.CRED_STATE = self.tmp
+        self.sent = []
+        self.HA.send_telegram_direct = lambda text: self.sent.append(text) or True
+        os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = "sk-ant-oat01-test-token-A"
+
+    def tearDown(self):
+        self.HA.CRED_STATE, self.HA.github_token_expiry, self.HA.send_telegram_direct, tok = self.saved
+        if tok is None:
+            os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
+        else:
+            os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = tok
+
+    def run_check(self, day, gh):
+        self.HA.github_token_expiry = lambda: gh
+        alerts, info = [], {}
+        self.HA.check_credentials(day, alerts, info)
+        return alerts, info
+
+    def test_parse_gh_expiry_to_taipei(self):
+        d = self.HA.parse_gh_expiry("2027-12-28 03:06:00 UTC")
+        self.assertEqual((d.year, d.month, d.day, d.hour, d.minute), (2027, 12, 28, 11, 6))
+        self.assertIsNone(self.HA.parse_gh_expiry("not a date"))
+
+    def test_levels(self):
+        L = self.HA.cred_level
+        self.assertEqual([L(31), L(30), L(8), L(7), L(4), L(3), L(0), L(-2), L(None)],
+                         [None, "orange", "orange", "red", "red", "direct", "direct", "direct", None])
+
+    def test_quiet_when_far(self):
+        from datetime import datetime
+        alerts, info = self.run_check(date(2027, 1, 2), (datetime(2027, 12, 28, 11, 6), ""))
+        self.assertEqual(alerts, [])
+        self.assertEqual(info["credentials"]["GitHub token"]["days_left"], 360)
+        # 第一次建檔用已知更換日 2026-12-03 → 推估 2027-12-03 到期
+        self.assertEqual(info["credentials"]["Claude token"]["expires"], "2027-12-03")
+        self.assertNotIn("sk-ant", open(self.tmp, encoding="utf-8").read())   # 記錄檔只放指紋
+
+    def test_orange_then_direct_once_per_day(self):
+        from datetime import datetime
+        gh = (datetime(2027, 12, 28, 11, 6), "")
+        alerts, _ = self.run_check(date(2027, 11, 28), gh)          # 剩 30 天
+        self.assertTrue(alerts[0].startswith("🟠 GitHub token 剩 30 天"))
+        self.assertEqual(self.sent, [])
+        alerts, _ = self.run_check(date(2027, 12, 26), gh)          # 剩 2 天 → 直接發
+        self.assertTrue(any(a.startswith("🔴 GitHub token 剩 2 天") for a in alerts))
+        self.assertEqual(len(self.sent), 1)
+        self.run_check(date(2027, 12, 26), gh)                      # 同一天重跑不重發
+        self.assertEqual(len(self.sent), 1)
+
+    def test_new_claude_token_resets_date(self):
+        self.run_check(date(2027, 1, 2), (None, "略過"))
+        os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = "sk-ant-oat01-test-token-B"   # 換了新 token
+        _, info = self.run_check(date(2027, 11, 20), (None, "略過"))
+        self.assertEqual(info["credentials"]["Claude token"]["expires"], "2028-11-19")
+
+    def test_invalid_github_token_alerts_directly(self):
+        alerts, info = self.run_check(date(2027, 1, 2), ("invalid", "GitHub 回 401"))
+        self.assertTrue(alerts[0].startswith("🔴 GitHub token 已經失效"))
+        self.assertEqual(len(self.sent), 1)
+        self.assertIsNone(info["credentials"]["GitHub token"]["expires"])
+
+
 if __name__ == "__main__":
     unittest.main()

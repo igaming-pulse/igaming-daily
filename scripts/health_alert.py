@@ -7,6 +7,12 @@ v6.5 額度與健康警報（2026-09-28 定案）。
   2. 來源健康：同一個來源連續 ≥3 天抓取失敗（harvest 第一層＋第二層列表頁）
   3. 候選量異常：今天窗內候選數 < 近 7 天平均的一半（多半是抓取壞了，不是新聞少）
   4. 定稿檢查：finalize_report.py 還留著沒修掉的錯誤
+  5. 憑證到期（v6.7.4，2027-01-02）：GitHub token、Claude token 剩幾天
+       ≤30 天 🟠、≤7 天 🔴（都附在日報 Telegram 的「⚙️ 系統警報」）
+       ≤3 天或已過期：另外從本機直接發 Telegram，不經過 GitHub（GitHub token 過期時 GitHub 那條路本身就斷了）
+     GitHub：問 API，讀回應標頭 github-authentication-token-expiration（準確）
+     Claude：沒有 API 可查 → 在 repo 外的 credential-dates.json 記「第一次看到這把 token 的日期」＋365 天（推估）
+             只存 token 的雜湊前 16 碼當指紋，用來發現「換了新 token」；不存 token 本身，也不進 git
 
 用法：
   python3 scripts/health_alert.py --date <DATE>
@@ -17,9 +23,13 @@ v6.5 額度與健康警報（2026-09-28 定案）。
 金鑰讀環境變數 FIRECRAWL_API_KEY（launchd plist 已設定）；讀不到就略過額度檢查並在結果註明。
 """
 import argparse
+import hashlib
 import json
 import os
+import subprocess
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
 
@@ -33,6 +43,23 @@ CREDIT_FLOOR = 100          # 低於這個數字直接紅燈
 DEFAULT_DAILY_USE = 30      # 還沒有用量紀錄時，用「充裕」級門檻估
 FAIL_STREAK_DAYS = 3
 LOW_CANDIDATE_RATIO = 0.5
+
+# 憑證到期（v6.7.4）
+# 記錄檔放 repo 外：NAS 是 /data/credential-dates.json、Mac 是 ~/credential-dates.json（可用 IGAMING_CRED_STATE 指定）
+CRED_STATE = os.environ.get("IGAMING_CRED_STATE") or os.path.join(os.path.dirname(ROOT), "credential-dates.json")
+CRED_WARN_DAYS, CRED_RED_DAYS, CRED_DIRECT_DAYS = 30, 7, 3
+CLAUDE_TOKEN_DAYS = 365                 # claude setup-token 產生的長效 token 效期一年
+CLAUDE_TOKEN_SEED = "2026-12-03"        # 記錄檔還不存在時，目前這把的更換日（12/03 失效、12/04 恢復，取早的一天）
+GITHUB_REPO_API = "https://api.github.com/repos/igaming-pulse/igaming-daily"
+CRED_EFFECT = {"GitHub token": "日報推不上網站，Telegram 也發不出去",
+               "Claude token": "日報寫不出稿"}
+CRED_RENEW = {
+    "GitHub token": "到 https://github.com/settings/personal-access-tokens 按 Regenerate 並複製 → "
+                    "Mac 掛 NAS docker 後跑 bash ~/igaming-daily/nas/set_github_token.sh → "
+                    "Container Manager 專案 igaming-daily：停止 → 清除 → 建立",
+    "Claude token": "Mac 終端機跑 bash ~/igaming-daily/nas/renew_claude_token.sh → "
+                    "Container Manager 專案 igaming-daily：停止 → 清除 → 建立",
+}
 
 
 def jload(p, default):
@@ -170,6 +197,140 @@ def check_qa(day, alerts, info):
         alerts.append(f"🟠 {broken} 個來源連結失效（404／網域不存在），詳見 state/{day}-qa.json")
 
 
+def parse_gh_expiry(value):
+    """'2027-12-28 03:06:00 UTC' → 台北時間的 datetime（不帶時區）；看不懂就回 None"""
+    try:
+        v = value.strip().replace(" UTC", "").replace("UTC", "").strip()
+        return datetime.strptime(v[:19], "%Y-%m-%d %H:%M:%S") + timedelta(hours=8)
+    except (ValueError, AttributeError):
+        return None
+
+
+def github_token():
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if tok:
+        return tok
+    try:   # Mac 手動跑：從 git 憑證拿（不會跳出輸入框）
+        out = subprocess.run(["git", "credential", "fill"], input="protocol=https\nhost=github.com\n\n",
+                             capture_output=True, text=True, timeout=10,
+                             env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}).stdout
+        return next((l[9:] for l in out.splitlines() if l.startswith("password=")), "")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def github_token_expiry():
+    """回傳 (結果, 備註)：結果是台北時間 datetime、"never"（沒設到期日）、"invalid"（401）或 None（查不到）"""
+    tok = github_token()
+    if not tok:
+        return None, "沒有 GitHub 憑證，略過"
+    req = urllib.request.Request(GITHUB_REPO_API, headers={
+        "Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json",
+        "User-Agent": "igaming-daily-health"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            exp = r.headers.get("github-authentication-token-expiration")
+    except urllib.error.HTTPError as e:
+        return ("invalid", "GitHub 回 401") if e.code == 401 else (None, f"查詢失敗（HTTP {e.code}）")
+    except Exception as e:  # noqa: BLE001
+        return None, f"查詢失敗（{type(e).__name__}）"
+    if not exp:
+        return "never", "這把 token 沒有設到期日"
+    parsed = parse_gh_expiry(exp)
+    return (parsed, "") if parsed else (None, "到期日格式看不懂")
+
+
+def claude_token_issued(day, state):
+    """依 token 指紋判斷是不是換了新 token；回傳推估的發行日（date）或 None（本機沒有長效 token）"""
+    tok = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip()
+    if not tok:
+        return None
+    fp = hashlib.sha256(tok.encode()).hexdigest()[:16]
+    rec = state.get("claude") or {}
+    if rec.get("fp") != fp:
+        # 第一次建檔 → 用已知的更換日；之後指紋變了 → 今天就是新 token 第一次出現的日子
+        rec = {"fp": fp, "first_seen": CLAUDE_TOKEN_SEED if not rec else day.isoformat()}
+        state["claude"] = rec
+    return date.fromisoformat(rec["first_seen"])
+
+
+def cred_level(days_left):
+    if days_left is None:
+        return None
+    if days_left <= CRED_DIRECT_DAYS:
+        return "direct"
+    if days_left <= CRED_RED_DAYS:
+        return "red"
+    if days_left <= CRED_WARN_DAYS:
+        return "orange"
+    return None
+
+
+def cred_message(name, exp, days_left, estimated=False):
+    if exp is None:
+        when, tail = "已經失效", ""
+    else:
+        when = "已經過期" if days_left < 0 else ("今天到期" if days_left == 0 else f"剩 {days_left} 天")
+        tail = f"（{'約 ' if estimated else ''}{exp:%Y-%m-%d} 到期{'，依更換日加一年推估' if estimated else ''}）"
+    icon = "🔴" if days_left is None or days_left <= CRED_RED_DAYS else "🟠"
+    return f"{icon} {name} {when}{tail}，到期後{CRED_EFFECT[name]}。換法：{CRED_RENEW[name]}"
+
+
+def send_telegram_direct(text):
+    """不經過 GitHub，直接用 NAS 上 bot 的 token 發；任何失敗都回 False（不印出網址，避免 token 進 log）"""
+    tok = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat = os.environ.get("TELEGRAM_ALLOWED_CHAT_ID", "606981537").strip()
+    if not tok or not chat:
+        return False
+    data = urllib.parse.urlencode({"chat_id": chat, "text": text, "disable_web_page_preview": "true"}).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                f"https://api.telegram.org/bot{tok}/sendMessage", data=data), timeout=20) as r:
+            return bool(json.load(r).get("ok"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def check_credentials(day, alerts, info):
+    state = jload(CRED_STATE, {})
+    items, notes = [], {}
+    gh, note = github_token_expiry()
+    if gh == "invalid":
+        items.append(("GitHub token", None, None, False))
+    elif isinstance(gh, datetime):
+        items.append(("GitHub token", gh.date(), (gh.date() - day).days, False))
+    elif note:
+        notes["GitHub token"] = note
+    issued = claude_token_issued(day, state)
+    if issued:
+        exp = issued + timedelta(days=CLAUDE_TOKEN_DAYS)
+        items.append(("Claude token", exp, (exp - day).days, True))
+    else:
+        notes["Claude token"] = "本機沒有 CLAUDE_CODE_OAUTH_TOKEN，略過"
+
+    info["credentials"] = {n: {"expires": e.isoformat() if e else None, "days_left": d,
+                               **({"estimated": True} if est else {})} for n, e, d, est in items}
+    info["credentials"].update({n: v for n, v in notes.items()})
+    direct, mine = [], []
+    for name, exp, d, est in items:
+        lv = "direct" if exp is None else cred_level(d)
+        if lv:
+            msg = cred_message(name, exp, d, est)
+            mine.append(msg)
+            if lv == "direct":
+                direct.append(msg)
+    alerts[0:0] = mine
+    if direct and state.get("last_direct") != day.isoformat():
+        text = f"🚨 iGaming 日報憑證警報 {day}\n\n" + "\n\n".join(direct)
+        if send_telegram_direct(text):
+            state["last_direct"] = day.isoformat()
+            info["credentials"]["direct_sent"] = True
+    try:
+        jsave(CRED_STATE, state)
+    except OSError:
+        pass
+
+
 def append_block(path, alerts):
     try:
         text = open(path, encoding="utf-8").read()
@@ -196,6 +357,7 @@ def main():
     check_credits(day, alerts, info)
     check_sources(day, alerts, info)
     check_qa(day, alerts, info)
+    check_credentials(day, alerts, info)   # 最後跑、但警報插在最前面：到期比其他警報都急
     jsave(os.path.join(HDIR, f"{day}.json"), {"date": day.isoformat(), "alerts": alerts, "info": info})
 
     c = info.get("credits")
@@ -217,6 +379,12 @@ def main():
     q = info.get("qa")
     if isinstance(q, dict):
         print(f"- 定稿檢查：錯誤 {q['errors']}、警告 {q['warnings']}、自動修正 {q['fixes']}")
+    for name, v in (info.get("credentials") or {}).items():
+        if isinstance(v, dict):
+            left = "已失效" if v["expires"] is None else f"剩 {v['days_left']} 天（{v['expires']}）"
+            print(f"- {name}：{left}{'，推估' if v.get('estimated') else ''}")
+        elif name != "direct_sent":
+            print(f"- {name}：{v}")
     print(f"\n## {BLOCK} {len(alerts)}" if alerts else "\n✓ 沒有警報")
     for n, x in enumerate(alerts, 1):
         print(f"{n}. {x}")

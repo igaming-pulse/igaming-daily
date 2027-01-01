@@ -5,6 +5,20 @@
 
 ---
 
+## 2027-01-02 — 憑證到期警報＋警報不再只靠 GitHub
+
+**起因**：2026-12 一個月內兩次事故都是憑證：12/03 Claude token 失效（日報沒跑）、12/21 GitHub token 過期（日報有產出但推不上去，Telegram 斷 6 天）。而且警報本身也要先推上 GitHub 才發得出去，GitHub token 一過期，連警報都發不出來。
+
+**決定**：
+- `health_alert.py` 每天檢查 GitHub、Claude token 剩幾天：≤30 天 🟠、≤7 天 🔴，附在日報 Telegram 的「⚙️ 系統警報」最前面；≤3 天或已失效，另外從 NAS 用 bot token 直接發 Telegram（一天最多一次）。
+- GitHub 到期日讀 API 回應標頭 `github-authentication-token-expiration`（準確）。
+- Claude 沒有 API 可查：在 repo 外（NAS `/data/credential-dates.json`）記「第一次看到這把 token 的日期」，加 365 天推估。只存 token 雜湊的前 16 碼當指紋，用來發現換了新 token；token 本身不落地、不進 git。第一次建檔用已知更換日 2026-12-03。
+- `alert_telegram.sh`：推不上 GitHub、拿不到憑證、或 Actions 觸發失敗時，改從本機直接發 Telegram。bot token 用 `curl -K -` 從 stdin 傳，不出現在命令列和 log；加註記用暫存檔，不改動 repo 裡的警報檔（避免卡住下次 git pull）。
+
+**不做**：Firecrawl、Telegram bot token、Gmail 應用程式密碼沒有固定到期日，不列入。
+
+---
+
 ## 2026-09-20（下午）— 原帳號裁示：砍 Firecrawl 用量、加不漏跑保險
 
 v2 骨架送審後收到四點裁示，其中兩點改設定。
