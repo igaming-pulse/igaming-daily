@@ -1,29 +1,31 @@
-🎰 iGaming 市場日報 2027-01-01（週五）
-🎰 Slot 3 ・ 🕹️ 非 Slot 2 ・ 🤝 主流 3 ・ 🇵🇭 菲律賓 0 ・ 📊 市場數據 3
+🎰 iGaming 市場日報 2027-01-02（週六）
+🎰 Slot 2 ・ 🤝 主流 2 ・ 📊 市場數據 4
+
+❗今日收錄偏少（共 8 則），可能來源異常，請留意
 
 ⭐ 今日重點
-・今天沒有第一、二級 Slot：Book of Aviatrix、Kong: Volcano Diamonds 皆為換皮／資料不足
-・阿根廷布宜諾斯艾利斯省新法 12/30 生效：人臉辨識、60 分鐘上限、禁所有紅利
-・義大利線上帳戶 2,140 萬但月活僅約 400 萬，開戶數不等於實際市場
+・Slot：今日無第一、二級新作，僅 2 款資料不足的換皮卡片
+・主流：美國簽署 DEATH BETS Act，禁止戰爭與死亡類預測市場合約
+・市場：澳門 2026 年 GGR 僅增 0.1%，2027 年預算與預測偏向下滑
 
 🎰 Slot 新遊戲
-・換皮／資料不足：Book of Aviatrix、🆕 Kong: Volcano Diamonds（1/6 上線）、Apex Dragon Power Combo
-
-🕹️ 非 Slot 新內容
-01 Slingo 線上賓果移到 Playtech 平台，2026 年派彩破 100 萬英鎊
-02 Monte Carlo Poker Club 2026 年派發 R$ 3,230 萬獎金
+・換皮／資料不足：Capy Cabron、Dive Hard
 
 🤝 動態：主流 GP／平台
-01 Kanggiten 與 Zillion Games 簽署 Slot 分銷合約
-02 BC Game 把 Engine 納為 BC Engine 第四個節點
-03 Hard Rock Digital 共同創辦人 Ashkenazi 卸下執行董事長
+01 美國簽署 DEATH BETS Act，禁止預測市場提供戰爭、恐怖主義與個人死亡相關合約
+02 Gemini 把預測市場 taker 現金獎勵門檻從 5 萬美元降到 1 萬美元
 
 📊 市場數據 & 趨勢
-01 義大利 1 至 10 月曾有 21.4 百萬個線上博彩帳戶，每月實際使用約 400 萬個
-02 布宜諾斯艾利斯省新線上博彩法 12 月 30 日生效
-03 📦（12/30）亞太實體老虎機由 Aristocrat 與 Light & Wonder 主導，IGT 想回頭搶份額
+01 澳門 2026 年博彩毛收入 2,475.8 億澳門幣，僅比 2025 年多 0.1%，12 月下滑 4.2%
+02 丹麥新博彩法 1 月 1 日生效：持牌線上賭場可提供骰子遊戲與金錢轉盤
+03 iGamingToday 2027 亞洲展望：菲律賓傾向通過監管框架而非全面禁令
+04 摩爾多瓦 1 月 1 日起對賭博存款課 6% 稅，壟斷業者線上收入另課 25%
 
 📝 品質備註（本次爬找判斷）
-1. 元旦假期新聞偏少；🇵🇭 菲律賓區今日 0 則：Google News 的 Casino Plus、BingoPlus 三則（標 12/31）實為 2024 年與 2026 年 6 月舊稿，已剔除，庫存也無菲律賓項目。
-2. 🎰 區沒有第一、二級完整卡片，本日必看寫「沒有」；Soil Shakers（1 月上線）、Finger Bang（僅單一次要來源）剔除。EEZE 窗內無新消息，依規則跳過。
-3. 義大利帳戶數據與 12/31 的義大利年報同出自 MEF 報告，但內容為帳戶與儲值，判斷為新資訊，疑似與 12/31 重疊。
+1. 元旦窗內新聞本來就少，harvest 窗內候選 50 則，Slot 僅 SlotsLaunch 4 款且資料不足；非 Slot、菲律賓區今日空白（無合格新聞、庫存也空）。
+2. 剔除：Bally's Intralot 新股發行（疑與 12/31 Evoke 收購同一事件，定稿檢查判重複）；BingoPlus 高爾夫／Casino Plus 獎金（Google News 日期無法驗證，疑舊稿）。
+3. Weekend Reels 抓取失敗、WebSearch 也找不到；週六檢查點只比對 BigWinBoard，3 款補遺候選查無資料。
+
+⚙️ 系統警報
+1. 🟠 來源連續失敗 ≥3 天：Casino Life & Business Romania（6 天）、📋 Weekend Reels（週六檢查點）（4 天）、SoloAzar（3 天）；請檢查網址或改抓取方式
+2. 🟠 今天窗內候選 50 則，不到同類型日子中位數 206 則的一半，先懷疑抓取、再判斷新聞少

@@ -1,0 +1,63 @@
+{
+ "date": "2027-01-02",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：Casino Life & Business Romania（6 天）、📋 Weekend Reels（週六檢查點）（4 天）、SoloAzar（3 天）；請檢查網址或改抓取方式",
+  "🟠 今天窗內候選 50 則，不到同類型日子中位數 206 則的一半，先懷疑抓取、再判斷新聞少"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 1920,
+   "plan": 1000,
+   "period_end": "2027-01-14",
+   "today_use": 6,
+   "daily_use": 12,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 12,
+   "need_until_reset": 144
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 158,
+   "remaining": 1926,
+   "period_end": "2027-01-14",
+   "days_to_reset": 12,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 7,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 110,
+   "failed_today": [
+    "SoloAzar",
+    "SunStar",
+    "Casino Life & Business Romania",
+    "📋 Weekend Reels（週六檢查點）"
+   ],
+   "streak_3d": [
+    "Casino Life & Business Romania",
+    "📋 Weekend Reels（週六檢查點）",
+    "SoloAzar"
+   ]
+  },
+  "candidates": {
+   "today": 50,
+   "median_same_type": 206,
+   "basis_days": 5,
+   "type": "平日窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 4,
+   "fixes": 3
+  },
+  "credentials": {
+   "GitHub token": {
+    "expires": "2027-12-28",
+    "days_left": 360
+   },
+   "Claude token": "本機沒有 CLAUDE_CODE_OAUTH_TOKEN，略過"
+  }
+ }
+}

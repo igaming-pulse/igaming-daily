@@ -15,36 +15,6 @@
     }
    ],
    "key": "rexs5potsteakhouse|playngo"
-  },
-  {
-   "cat": "cat1",
-   "title": "Capy Cabron",
-   "gp": "Wicked Games",
-   "b": 1,
-   "first_seen": "2027-01-01",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/wicked-games/capy-cabron",
-     "published": "2027-01-01"
-    }
-   ],
-   "key": "capycabron|wickedgames"
-  },
-  {
-   "cat": "cat1",
-   "title": "Dive Hard",
-   "gp": "Shady Lady",
-   "b": 1,
-   "first_seen": "2027-01-01",
-   "sources": [
-    {
-     "name": "SlotsLaunch",
-     "url": "https://slotslaunch.com/shady-lady/dive-hard",
-     "published": "2027-01-01"
-    }
-   ],
-   "key": "divehard|shadylady"
   }
  ],
  "others": [
@@ -92,146 +62,6 @@
   }
  ],
  "history": [
-  {
-   "key": "mahjongany|fachaigaming",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Mahjong Any",
-   "gp": "FA CHAI Gaming"
-  },
-  {
-   "key": "royalliondelights|pgsoft",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Royal Lion Delights",
-   "gp": "PG Soft"
-  },
-  {
-   "key": "mightyhotcongo|wazdan",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Mighty Hot: Congo",
-   "gp": "Wazdan"
-  },
-  {
-   "key": "dragonoffortune|evoplay",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Dragon of Fortune",
-   "gp": "Evoplay"
-  },
-  {
-   "key": "monopolywildchristmas|bigtimegaming",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "MONOPOLY Wild Christmas",
-   "gp": "Big Time Gaming"
-  },
-  {
-   "key": "goldenwinnergrandchancerising|inspiredentertainment",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Golden Winner Grand Chance Rising",
-   "gp": "Inspired Entertainment"
-  },
-  {
-   "key": "roaringexpress|ags",
-   "date": "2026-12-02",
-   "cat": "cat1",
-   "title": "Roaring Express",
-   "gp": "AGS"
-  },
-  {
-   "key": "guessthenumberpragmaticplay|",
-   "date": "2026-12-02",
-   "cat": "cat2",
-   "title": "Guess the Number — Pragmatic Play",
-   "gp": ""
-  },
-  {
-   "key": "wheelofgodsbgaming|",
-   "date": "2026-12-02",
-   "cat": "cat2",
-   "title": "Wheel of Gods — BGaming",
-   "gp": ""
-  },
-  {
-   "key": "amusnet12月四款live新品|",
-   "date": "2026-12-02",
-   "cat": "cat2",
-   "title": "Amusnet 12 月四款 Live 新品",
-   "gp": ""
-  },
-  {
-   "key": "gamingcorps擴大與bet365的內容合作至瑞典與荷蘭|",
-   "date": "2026-12-02",
-   "cat": "cat3",
-   "title": "Gaming Corps 擴大與 bet365 的內容合作至瑞典與荷蘭",
-   "gp": ""
-  },
-  {
-   "key": "banijaygaming任職三個月的執行長離任由betclic負責人兼任|",
-   "date": "2026-12-02",
-   "cat": "cat3",
-   "title": "Banijay Gaming 任職三個月的執行長離任，由 Betclic 負責人兼任",
-   "gp": ""
-  },
-  {
-   "key": "merkur完成收購英國manchester235與aleanottingham|",
-   "date": "2026-12-02",
-   "cat": "cat3",
-   "title": "MERKUR 完成收購英國 Manchester235 與 Alea Nottingham",
-   "gp": ""
-  },
-  {
-   "key": "aristocrat發布2026永續報告flexiplay逾16000台機台|",
-   "date": "2026-12-02",
-   "cat": "cat3",
-   "title": "Aristocrat 發布 2026 永續報告：Flexi Play 逾 16,000 台機台",
-   "gp": ""
-  },
-  {
-   "key": "bloomberry推出高端線上品牌solaireonline|",
-   "date": "2026-12-02",
-   "cat": "cat4",
-   "title": "Bloomberry 推出高端線上品牌 Solaire Online",
-   "gp": ""
-  },
-  {
-   "key": "universalentertainment把okadamanila營運商股權轉至新加坡子公司|",
-   "date": "2026-12-02",
-   "cat": "cat4",
-   "title": "Universal Entertainment 把 Okada Manila 營運商股權轉至新加坡子公司",
-   "gp": ""
-  },
-  {
-   "key": "新機購買者發現手機預載ptgaminggamezonecasinoplusbingoplus等賭博app|",
-   "date": "2026-12-02",
-   "cat": "cat4",
-   "title": "新機購買者發現手機預載 PT Gaming、GameZone、Casino Plus、Bingo Plus 等賭博 App",
-   "gp": ""
-  },
-  {
-   "key": "澳門11月博彩收入年減110連續第六個月下滑|",
-   "date": "2026-12-02",
-   "cat": "cat5",
-   "title": "澳門 11 月博彩收入年減 11.0%，連續第六個月下滑",
-   "gp": ""
-  },
-  {
-   "key": "中國國務院發布打擊跨境賭博新規2027年1月1日施行|",
-   "date": "2026-12-02",
-   "cat": "cat5",
-   "title": "中國國務院發布打擊跨境賭博新規，2027 年 1 月 1 日施行",
-   "gp": ""
-  },
-  {
-   "key": "芬蘭擬自2027年7月起把線上slot單注上限壓在20歐元|",
-   "date": "2026-12-02",
-   "cat": "cat5",
-   "title": "芬蘭擬自 2027 年 7 月起把線上 Slot 單注上限壓在 20 歐元",
-   "gp": ""
-  },
   {
    "key": "crabbysgoldiii|playngo",
    "date": "2026-12-03",
@@ -3611,6 +3441,62 @@
    "date": "2027-01-01",
    "cat": "cat5",
    "title": "亞太實體老虎機市場由 Aristocrat 與 Light & Wonder 主導，IGT 想靠新領導層回頭搶份額",
+   "gp": ""
+  },
+  {
+   "key": "capycabron|wickedgames",
+   "date": "2027-01-02",
+   "cat": "cat1",
+   "title": "Capy Cabron",
+   "gp": "Wicked Games"
+  },
+  {
+   "key": "divehard|shadylady",
+   "date": "2027-01-02",
+   "cat": "cat1",
+   "title": "Dive Hard",
+   "gp": "Shady Lady"
+  },
+  {
+   "key": "美國簽署deathbetsact禁止預測市場提供戰爭恐怖主義與個人死亡相關合約|",
+   "date": "2027-01-02",
+   "cat": "cat3",
+   "title": "美國簽署 DEATH BETS Act，禁止預測市場提供戰爭、恐怖主義與個人死亡相關合約",
+   "gp": ""
+  },
+  {
+   "key": "gemini把預測市場taker現金獎勵門檻從5萬美元降到1萬美元|",
+   "date": "2027-01-02",
+   "cat": "cat3",
+   "title": "Gemini 把預測市場 taker 現金獎勵門檻從 5 萬美元降到 1 萬美元",
+   "gp": ""
+  },
+  {
+   "key": "澳門2026年博彩毛收入24758億澳門幣僅比2025年多01|",
+   "date": "2027-01-02",
+   "cat": "cat5",
+   "title": "澳門 2026 年博彩毛收入 2,475.8 億澳門幣，僅比 2025 年多 0.1%",
+   "gp": ""
+  },
+  {
+   "key": "丹麥新博彩法1月1日生效持牌線上賭場可提供骰子遊戲與金錢轉盤|",
+   "date": "2027-01-02",
+   "cat": "cat5",
+   "title": "丹麥新博彩法 1 月 1 日生效：持牌線上賭場可提供骰子遊戲與金錢轉盤",
+   "gp": ""
+  },
+  {
+   "key": "igamingtoday2027亞洲展望菲律賓傾向通過監管框架而非全面禁令|",
+   "date": "2027-01-02",
+   "cat": "cat5",
+   "title": "iGamingToday 2027 亞洲展望：菲律賓傾向通過監管框架而非全面禁令",
+   "gp": ""
+  },
+  {
+   "key": "摩爾多瓦1月1日起對賭博存款課6稅壟斷業者線上收入另課25|",
+   "date": "2027-01-02",
+   "cat": "cat5",
+   "title": "摩爾多瓦 1 月 1 日起對賭博存款課 6% 稅，壟斷業者線上收入另課 25%",
    "gp": ""
   }
  ],

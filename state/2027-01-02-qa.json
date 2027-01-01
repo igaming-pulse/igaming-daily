@@ -1,0 +1,31 @@
+{
+ "date": "2027-01-02",
+ "md": "state/2027-01-02-igaming-report.md",
+ "html": "reports/2027-01-02.html",
+ "items": 8,
+ "counts": {
+  "cat1": 2,
+  "cat3": 2,
+  "cat5": 4
+ },
+ "links": {
+  "checked": 20,
+  "ok": 16,
+  "broken": 0,
+  "blocked": 3,
+  "images_dropped": 1,
+  "images": 7
+ },
+ "errors": [],
+ "warnings": [
+  "cat5-02 丹麥新博彩法 1 月 1 日生效：持牌線上賭場可｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2026/12/31/220817/denmark-2027-gambling-law/",
+  "cat5-03 iGamingToday 2027 亞洲展望：菲｜來源連結無法自動驗證（520，多半是網站擋機器人）：iGamingToday https://www.igamingtoday.com/2027-igaming-outlook-for-asia-predictions-risks-and-regulation/",
+  "cat5-04 摩爾多瓦 1 月 1 日起對賭博存款課 6% 稅｜來源連結無法自動驗證（403，多半是網站擋機器人）：European Gaming https://europeangaming.eu/portal/latest-news/2027/01/01/220874/moldova-gambling-deposit-tax-2027/",
+  "cat5-03 iGamingToday 2027 亞洲展望：菲｜各來源都找不到可用的配圖"
+ ],
+ "fixes": [
+  "cat5-03 iGamingToday 2027 亞洲展望：菲｜配圖打不開（520 text/html），已自動拿掉：https://www.igamingtoday.com/wp-content/uploads/2027/01/2027-iGaming-Outlook-for-Asia-Predictions-Risks-and-Regulation-1068x801.jpg",
+  "cat5-04 摩爾多瓦 1 月 1 日起對賭博存款課 6% 稅｜自動補上配圖（取自 Logos Press）：https://logos-pres.md/wp-content/uploads/2026/11/azartnye-igry.webp",
+  "文末｜資料來源數 12 → 13（程式依來源連結去重計算）"
+ ]
+}
