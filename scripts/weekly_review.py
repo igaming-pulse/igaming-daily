@@ -142,8 +142,9 @@ def build(d):
     if not any_note:
         L += ["這週沒有品質備註。", ""]
 
-    L += ["## 📊 候選量與額度", "", "| 日期 | 窗內候選 | 同類型中位數 | 失敗來源數 | Firecrawl 剩餘 | 定稿錯誤 |",
-          "|---|---|---|---|---|---|"]
+    L += ["## 📊 候選量與額度", "", "| 日期 | 窗內候選 | 同類型中位數 | 失敗來源數 | Firecrawl 剩餘 | 定稿錯誤 | 單一來源 |",
+          "|---|---|---|---|---|---|---|"]
+    so_items = so_single = 0
     low = []
     for x in days:
         h = healths.get(x) or {}
@@ -155,8 +156,16 @@ def build(d):
             low.append(str(x))
         L.append(f"| {x} | {today if today is not None else '—'} | {med or '—'} | "
                  f"{len(info.get('sources', {}).get('failed_today', [])) if h else '—'} | "
-                 f"{cr.get('remaining', '—')} | {info.get('qa', {}).get('errors', '—')} |")
+                 f"{cr.get('remaining', '—')} | {info.get('qa', {}).get('errors', '—')} | {_so_cell(x, info)} |")
+        so = info.get("sourcing") or sourcing_from_report(x)
+        if so:
+            so_items += so["items"]
+            so_single += so["single"]
     L += [""]
+    # v6.7.5：單一來源比例（2026-12 基準 63%）；同題配對上線後追蹤有沒有下降
+    if so_items:
+        L += [f"🔗 本週單一來源：{so_items} 則裡 {so_single} 則（{so_single / so_items:.0%}）；"
+              f"2026-12 基準 {SOURCING_BASELINE:.0%}（同題配對 v6.7.5 上線前）", ""]
     if low:
         L += [f"⚠️ 候選量低於中位數一半：{'、'.join(low)}（多半是抓取壞了，不一定是淡季）", ""]
 
@@ -164,6 +173,26 @@ def build(d):
     summary = {"week": wk, "todo": todo, "fixed": len(fixed), "still": len(still), "prev": prev_wk,
                "low_days": low, "file": f"docs/iteration/{wk}.md"}
     return "\n".join(L), summary
+
+
+SOURCING_BASELINE = 0.63   # 2026-12-01～2027-01-02：413 則裡 260 則只有 1 個來源
+
+
+def sourcing_from_report(x):
+    """health json 沒記（v6.7.5 以前）→ 直接數那天日報每則的來源數"""
+    rep = jload(os.path.join(ROOT, "state", f"{x}-report.json"))
+    if not isinstance(rep, dict):
+        return None
+    ns = [len(i.get("sources") or []) for s in rep.get("sections", []) for i in s.get("items", [])]
+    if not ns:
+        return None
+    single = sum(1 for n in ns if n <= 1)
+    return {"items": len(ns), "single": single}
+
+
+def _so_cell(x, info):
+    so = info.get("sourcing") or sourcing_from_report(x)
+    return f"{so['single']}/{so['items']}" if so else "—"
 
 
 def append_block(path, s):

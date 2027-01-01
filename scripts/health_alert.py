@@ -244,7 +244,9 @@ def claude_token_issued(day, state):
     """依 token 指紋判斷是不是換了新 token；回傳推估的發行日（date）或 None（本機沒有長效 token）"""
     tok = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip()
     if not tok:
-        return None
+        # v6.7.5：在 Claude 寫稿過程中執行時看不到 token → 讀 run_daily.sh 開跑前記下的紀錄
+        rec = state.get("claude") or {}
+        return date.fromisoformat(rec["first_seen"]) if rec.get("first_seen") else None
     fp = hashlib.sha256(tok.encode()).hexdigest()[:16]
     rec = state.get("claude") or {}
     if rec.get("fp") != fp:
@@ -291,6 +293,25 @@ def send_telegram_direct(text):
         return False
 
 
+def sourcing_stats(day):
+    """v6.7.5：當天日報每則附幾個來源 → {"items", "single", "ratio"}；還沒有日報回傳 None"""
+    rep = jload(os.path.join(ROOT, "state", f"{day}-report.json"), None)
+    if not isinstance(rep, dict):
+        return None
+    ns = [len(i.get("sources") or []) for s in rep.get("sections", []) for i in s.get("items", [])]
+    if not ns:
+        return None
+    single = sum(1 for n in ns if n <= 1)
+    return {"items": len(ns), "single": single, "ratio": round(single / len(ns), 2)}
+
+
+def check_sourcing(day, alerts, info):
+    """只記數字、不發警報：單一來源比例放進每週迭代清單追蹤"""
+    st = sourcing_stats(day)
+    if st:
+        info["sourcing"] = st
+
+
 def check_credentials(day, alerts, info):
     state = jload(CRED_STATE, {})
     items, notes = [], {}
@@ -306,7 +327,7 @@ def check_credentials(day, alerts, info):
         exp = issued + timedelta(days=CLAUDE_TOKEN_DAYS)
         items.append(("Claude token", exp, (exp - day).days, True))
     else:
-        notes["Claude token"] = "本機沒有 CLAUDE_CODE_OAUTH_TOKEN，略過"
+        notes["Claude token"] = "沒有 token 紀錄（run_daily.sh 開跑前沒記到），略過"
 
     info["credentials"] = {n: {"expires": e.isoformat() if e else None, "days_left": d,
                                **({"estimated": True} if est else {})} for n, e, d, est in items}
@@ -351,12 +372,29 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.now().strftime("%Y-%m-%d"))
     ap.add_argument("--append")
+    ap.add_argument("--record-claude-token", action="store_true",
+                    help="只記下 Claude token 指紋與首見日（run_daily.sh 開跑前呼叫），不做其他檢查")
     a = ap.parse_args()
     day = date.fromisoformat(a.date)
+    if a.record_claude_token:
+        state = jload(CRED_STATE, {})
+        issued = claude_token_issued(day, state)
+        if issued and os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip():
+            try:
+                jsave(CRED_STATE, state)
+            except OSError as e:
+                print(f"⚠️ Claude token 紀錄寫不進 {CRED_STATE}：{e}")
+                return
+            exp = issued + timedelta(days=CLAUDE_TOKEN_DAYS)
+            print(f"Claude token：首見 {issued}，推估 {exp} 到期（剩 {(exp - day).days} 天）")
+        else:
+            print("Claude token：本機沒有 CLAUDE_CODE_OAUTH_TOKEN，不記錄")
+        return
     alerts, info = [], {}
     check_credits(day, alerts, info)
     check_sources(day, alerts, info)
     check_qa(day, alerts, info)
+    check_sourcing(day, alerts, info)
     check_credentials(day, alerts, info)   # 最後跑、但警報插在最前面：到期比其他警報都急
     jsave(os.path.join(HDIR, f"{day}.json"), {"date": day.isoformat(), "alerts": alerts, "info": info})
 
@@ -379,6 +417,9 @@ def main():
     q = info.get("qa")
     if isinstance(q, dict):
         print(f"- 定稿檢查：錯誤 {q['errors']}、警告 {q['warnings']}、自動修正 {q['fixes']}")
+    so = info.get("sourcing")
+    if so:
+        print(f"- 來源佐證：{so['items']} 則裡 {so['single']} 則只有 1 個來源（{so['ratio']:.0%}）")
     for name, v in (info.get("credentials") or {}).items():
         if isinstance(v, dict):
             left = "已失效" if v["expires"] is None else f"剩 {v['days_left']} 天（{v['expires']}）"

@@ -39,6 +39,7 @@ from urllib.parse import unquote as urllib_unquote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import asia_providers  # noqa: E402  v6.7.3 亞洲廠商官網新作
+import story_groups  # noqa: E402  v6.7.5 同題配對
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_MD = os.path.join(ROOT, "sources", "sources.md")
@@ -689,6 +690,8 @@ def main():
 
     os.makedirs(OUT_DIR, exist_ok=True)
     items = dedupe(items)
+    # v6.7.5 同題配對：不同網站報導同一件事 → 同一組號，給 Claude 當現成佐證（不連網、不花點數）
+    stories = story_groups.assign(items)
     budget = tinfo["budget"]
     art_limit = art_cap if budget is None else max(0, min(art_cap, budget - spent_lists))
     # v6.6.6 使用者定案：配圖優先，另給 Firecrawl 額度（不佔文章上限）；保命級不給
@@ -734,7 +737,8 @@ def main():
         tinfo.update({"article_limit": art_limit, "prefetched": prefetched,
                       "prefetched_ok": sum(1 for i in pool if i.get("fulltext"))})
     meta = {"date": date, "window": [w0.strftime("%Y-%m-%d %H:%M"), w1.strftime("%Y-%m-%d %H:%M")],
-            "generated": now.strftime("%Y-%m-%d %H:%M"), "feeds": len(feeds), "firecrawl": tinfo}
+            "generated": now.strftime("%Y-%m-%d %H:%M"), "feeds": len(feeds), "firecrawl": tinfo,
+            "stories": len(stories)}
     # 開跑時的剩餘點數記下來，health_alert.py 收尾再記一次 → 得到今天的實際用量
     if cr0 and not a.plan:
         cp = os.path.join(ROOT, "state", "health", "credits.json")
@@ -795,6 +799,7 @@ def main():
                 skipped += 1
                 continue
             L.append(f"- ✅ {i['published']} | {i['source']} | {i['title']} | {i['url']}"
+                     + (f" | 🔗同題#{i['story']}" if i.get("story") else "")
                      + (f" | 📄 原文已預抓：{i['fulltext']}" if i.get("fulltext") else ""))
         if skipped:
             L.append(f"- （另有 {skipped} 則同來源議題未列出，完整清單見 {date}.json）")
@@ -814,6 +819,17 @@ def main():
                 B.append(f"- {i['published']} | {i['source']} | {i['title']} | {i['url']}"
                          + (f" | {i['excerpt']}" if i["source"].startswith(("BigWinBoard", "SlotsLaunch")) else ""))
             B.append("")
+        L.append("")
+    if stories:
+        L.append(f"## 🔗 同題報導配對 {len(stories)} 組（v6.7.5：不同網站報同一件事，現成的佐證來源）")
+        L.append("")
+        L.append("⚠️ 程式只比標題關鍵字，可能配錯：引用前看一下是不是同一件事。收錄某則時，同組裡講同一件事的報導"
+                 "直接列進來源行當佐證（🕘 窗外的也可以當佐證，但不能當主來源）；不必再另外搜尋同一件事。")
+        L.append("")
+        for n, members in stories:
+            L.append(f"- **#{n}**")
+            for m in members:
+                L.append(f"  - {'✅' if m['in_window'] else '🕘'} {m['published']} | {m['source']} | {m['title']} | {m['url']}")
         L.append("")
     # v6.7.3 亞洲廠商官網新作獨立列出（窗外的也列，不然會被 SlotsLaunch 等大量條目擠出 backlog 前 40 名）
     asia = sorted([i for i in items if i["source"].endswith("官網新作") or "（廠商）" in i["source"]],
@@ -873,7 +889,7 @@ def main():
 
     print(f"✓ harvest {date}：窗 {meta['window'][0]}～{meta['window'][1]}，"
           f"來源 {len(feeds)}（失敗 {sum(h['status']!='OK' for h in health)}），"
-          f"窗內候選 {sum(i['in_window'] for i in items)}，總候選 {len(items)}，"
+          f"窗內候選 {sum(i['in_window'] for i in items)}，總候選 {len(items)}，同題 {len(stories)} 組，"
           f"Firecrawl 列表 {sum(x['status']=='OK' for x in lists)}/{len(lists)}｜分級 {tinfo['tier']}、"
           f"今日預算 {tinfo['budget']}、文章上限 {art_limit}")
     print(f"  → state/harvest/{date}.md")

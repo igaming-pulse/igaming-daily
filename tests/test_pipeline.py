@@ -528,5 +528,89 @@ class TestCredentialExpiry(unittest.TestCase):
         self.assertIsNone(info["credentials"]["GitHub token"]["expires"])
 
 
+    def test_token_recorded_before_claude_runs(self):
+        """v6.7.5：run_daily.sh 開跑前記指紋；Claude 寫稿中跑的檢查看不到 token，改讀紀錄"""
+        import subprocess
+        env = dict(os.environ, IGAMING_CRED_STATE=self.tmp)
+        out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "health_alert.py"),
+                              "--date", "2027-01-02", "--record-claude-token"],
+                             capture_output=True, text=True, env=env).stdout
+        self.assertIn("推估 2027-12-03 到期", out)
+        self.assertNotIn("sk-ant", open(self.tmp, encoding="utf-8").read())
+        os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN")        # 模擬 Claude 子程式環境
+        from datetime import datetime
+        alerts, info = self.run_check(date(2027, 11, 10), (datetime(2027, 12, 28, 11, 6), ""))
+        self.assertEqual(info["credentials"]["Claude token"]["days_left"], 23)
+        self.assertTrue(any("Claude token" in a for a in alerts))
+
+    def test_no_record_no_token_skips(self):
+        os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN")
+        alerts, info = self.run_check(date(2027, 1, 2), (None, "查不到"))
+        self.assertIn("略過", info["credentials"]["Claude token"])
+
+
+class TestStoryGroups(unittest.TestCase):
+    """v6.7.5 同題配對：寧可漏配，不要亂配"""
+
+    def setUp(self):
+        import importlib
+        self.S = importlib.import_module("story_groups")
+
+    def it(self, src, title, url, inw=True, pub="2027-01-02 01:00"):
+        return {"source": src, "title": title, "url": url, "in_window": inw, "published": pub}
+
+    def test_same_story_across_sites(self):
+        xs = [self.it("EGR Intel", "Sun International CEO resigns with immediate effect", "https://egr.global/a"),
+              self.it("iGaming Business", "Sun International CEO Ulrik Bengtsson resigns with immediate effect",
+                      "https://igamingbusiness.com/b"),
+              self.it("Gaming Intelligence", "Sun International announces immediate departure of CEO",
+                      "https://gamingintelligence.com/c"),
+              self.it("SBC News", "Pragmatic Play launches Sugar Rush 3000", "https://sbcnews.co.uk/d")]
+        g = self.S.assign(xs)
+        self.assertEqual(len(g), 1)
+        self.assertEqual({m["source"] for m in g[0][1]}, {"EGR Intel", "iGaming Business", "Gaming Intelligence"})
+        self.assertNotIn("story", xs[3])
+        self.assertTrue(all("_kw" not in x for x in xs))
+
+    def test_not_confused_by_common_words(self):
+        xs = [self.it("A", "Pragmatic Play launches new slot Big Bass Splash", "https://a.com/1"),
+              self.it("B", "Pragmatic Play signs partnership deal with Betano", "https://b.com/2"),
+              self.it("C", "Totocalcio, palinsesto del concorso del 2-4 gennaio 2027", "https://c.it/3"),
+              self.it("D", "Totocalcio, il palinsesto del 5-7 gennaio 2027", "https://d.it/4")]
+        self.assertEqual(self.S.assign(xs), [])
+
+    def test_same_site_window_and_calendar_rules(self):
+        same = [self.it("Yogonet", "Betsson secures five Finnish licences", "https://yogonet.com/1"),
+                self.it("Yogonet LatAm", "Betsson secures five Finnish licences today", "https://www.yogonet.com/2")]
+        self.assertEqual(self.S.assign(same), [])       # 同網域不算佐證
+        old = [self.it("A", "Betsson secures five Finnish licences", "https://a.com/1", inw=False),
+               self.it("B", "Betsson secures five Finnish licences", "https://b.com/2", inw=False)]
+        self.assertEqual(self.S.assign(old), [])        # 整組都在窗外 → 不列
+        cal = [self.it("SlotsLaunch 上線日曆", "Gates of Olympus Super Scatter — Pragmatic Play", "https://slotslaunch.com/x"),
+               self.it("BigWinBoard 新作", "Gates of Olympus Super Scatter — Pragmatic Play", "https://bigwinboard.com/y")]
+        self.assertEqual(self.S.assign(cal), [])        # 上線日曆不參加
+
+
+class TestSourcingStats(unittest.TestCase):
+    def test_counts_single_source(self):
+        import importlib
+        import tempfile
+        HA = importlib.import_module("health_alert")
+        W = importlib.import_module("weekly_review")
+        root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(root, "state"))
+        rep = {"sections": [{"items": [{"sources": [1]}, {"sources": [1, 2]}]}, {"items": [{"sources": []}]}]}
+        json.dump(rep, open(os.path.join(root, "state", "2027-01-05-report.json"), "w"))
+        saved = (HA.ROOT, W.ROOT)
+        HA.ROOT = W.ROOT = root
+        try:
+            self.assertEqual(HA.sourcing_stats(date(2027, 1, 5)), {"items": 3, "single": 2, "ratio": 0.67})
+            self.assertIsNone(HA.sourcing_stats(date(2027, 1, 6)))
+            self.assertEqual(W._so_cell(date(2027, 1, 5), {}), "2/3")
+            self.assertEqual(W._so_cell(date(2027, 1, 6), {}), "—")
+        finally:
+            HA.ROOT, W.ROOT = saved
+
+
 if __name__ == "__main__":
     unittest.main()

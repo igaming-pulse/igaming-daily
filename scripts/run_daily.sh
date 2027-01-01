@@ -134,7 +134,10 @@ fi
 if [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
   PING=$(timeout 180 claude -p "只回覆 OK 兩個字母" 2>&1 | tail -5)
   case "$PING" in
-    *OK*) AUTH_JSON='"loggedIn": true'; log "Claude token：正常" ;;
+    *OK*) AUTH_JSON='"loggedIn": true'; log "Claude token：正常"
+      # v6.7.5：Claude 寫稿時跑的 health_alert 看不到這把 token（Claude 不把自己的登入交給子程式），
+      # 所以在這裡先記下指紋與首見日，之後的到期檢查讀這份紀錄
+      python3 scripts/health_alert.py --record-claude-token 2>&1 | tee -a "$LOG" || true ;;
     *)
       log "✗ Claude token 無效或過期：${PING}"
       bash scripts/alert_telegram.sh "${IGAMING_MACHINE:-NAS} 的 Claude token 失效，日報沒有執行" \
