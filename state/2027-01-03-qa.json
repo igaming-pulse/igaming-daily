@@ -1,0 +1,25 @@
+{
+ "date": "2027-01-03",
+ "md": "state/2027-01-03-igaming-report.md",
+ "html": "reports/2027-01-03.html",
+ "items": 9,
+ "counts": {
+  "cat1": 2,
+  "cat2": 1,
+  "cat3": 3,
+  "cat5": 3
+ },
+ "links": {
+  "checked": 20,
+  "ok": 20,
+  "broken": 0,
+  "blocked": 0,
+  "images_dropped": 0,
+  "images": 9
+ },
+ "errors": [],
+ "warnings": [],
+ "fixes": [
+  "文末｜資料來源數 12 → 10（程式依來源連結去重計算）"
+ ]
+}

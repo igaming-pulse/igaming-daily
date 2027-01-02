@@ -1,0 +1,67 @@
+{
+ "date": "2027-01-03",
+ "alerts": [
+  "🟠 來源連續失敗 ≥3 天：SoloAzar（4 天）；請檢查網址或改抓取方式"
+ ],
+ "info": {
+  "credits": {
+   "remaining": 1002,
+   "plan": 1000,
+   "period_end": "2027-01-14",
+   "today_use": 15,
+   "daily_use": 12,
+   "daily_basis": "近 7 天實際",
+   "days_to_reset": 11,
+   "need_until_reset": 132
+  },
+  "tier": {
+   "tier": "🟢 充裕",
+   "budget": 90,
+   "remaining": 1017,
+   "period_end": "2027-01-14",
+   "days_to_reset": 11,
+   "reserve": 20,
+   "note": "全開",
+   "lists_spent": 7,
+   "article_limit": 22,
+   "image_extra": 12
+  },
+  "sources": {
+   "total": 109,
+   "failed_today": [
+    "SoloAzar",
+    "Games & Business"
+   ],
+   "streak_3d": [
+    "SoloAzar"
+   ]
+  },
+  "candidates": {
+   "today": 44,
+   "median_same_type": 41,
+   "basis_days": 5,
+   "type": "週末窗"
+  },
+  "qa": {
+   "errors": 0,
+   "warnings": 0,
+   "fixes": 1
+  },
+  "sourcing": {
+   "items": 7,
+   "single": 6,
+   "ratio": 0.86
+  },
+  "credentials": {
+   "GitHub token": {
+    "expires": "2027-12-28",
+    "days_left": 359
+   },
+   "Claude token": {
+    "expires": "2027-12-03",
+    "days_left": 334,
+    "estimated": true
+   }
+  }
+ }
+}

@@ -19,34 +19,6 @@
  ],
  "others": [
   {
-   "cat": "cat3",
-   "title": "Allwyn 聘 LeoVegas 產品長 Adrian Vella 領導產品、數據與 AI",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "European Gaming",
-     "url": "https://europeangaming.eu/portal/latest-news/2026/12/29/220700/allwyn-adrian-vella-product-data-ai/",
-     "published": "2026-12-29 21:43"
-    }
-   ],
-   "key": "allwyn聘leovegas產品長adrianvella領導產品數據與ai|"
-  },
-  {
-   "cat": "cat5",
-   "title": "蒙特內哥羅 2026 年博彩收入成長 24.9% 至近 4,900 萬歐元，線上領跑",
-   "b": 1,
-   "first_seen": "2026-12-30",
-   "sources": [
-    {
-     "name": "iGamingToday",
-     "url": "https://www.igamingtoday.com/montenegro-gambling-revenue-climbs-24-9-to-nearly-e49m-in-2026-online-sector-leads/",
-     "published": "2026-12-29 00:00"
-    }
-   ],
-   "key": "蒙特內哥羅2026年博彩收入成長249至近4900萬歐元線上領跑|"
-  },
-  {
    "cat": "cat5",
    "title": "丹麥新博彩法 1 月 1 日生效：賭場可提供骰子遊戲與金錢輪，罰款依營收分級",
    "b": 1,
@@ -59,100 +31,23 @@
     }
    ],
    "key": "丹麥新博彩法1月1日生效賭場可提供骰子遊戲與金錢輪罰款依營收分級|"
+  },
+  {
+   "cat": "cat5",
+   "title": "澳洲 1 月 1 日新博彩規則生效：廣告限登入成人、支付業者須封鎖非法業者",
+   "b": 1,
+   "first_seen": "2027-01-03",
+   "sources": [
+    {
+     "name": "Online Gambling Quarterly",
+     "url": "https://www.ogqnews.com/australias-new-gambling-rules-take-effect/",
+     "published": "2027-01-02 04:05"
+    }
+   ],
+   "key": "澳洲1月1日新博彩規則生效廣告限登入成人支付業者須封鎖非法業者|"
   }
  ],
  "history": [
-  {
-   "key": "crabbysgoldiii|playngo",
-   "date": "2026-12-03",
-   "cat": "cat1",
-   "title": "Crabby's Gold III",
-   "gp": "Play'n GO"
-  },
-  {
-   "key": "santasgiftsfrenzyx2500|wazdan",
-   "date": "2026-12-03",
-   "cat": "cat1",
-   "title": "Santa's Gifts Frenzy x2500",
-   "gp": "Wazdan"
-  },
-  {
-   "key": "thunderbarbara|thunderspin",
-   "date": "2026-12-03",
-   "cat": "cat1",
-   "title": "Thunder Barbara",
-   "gp": "Thunderspin"
-  },
-  {
-   "key": "christmasriches2powercombo|gamesglobal",
-   "date": "2026-12-03",
-   "cat": "cat1",
-   "title": "Christmas Riches 2 Power Combo",
-   "gp": "Games Global"
-  },
-  {
-   "key": "wolfitupchristmasbigwheelroulette54|inspiredentertainment",
-   "date": "2026-12-03",
-   "cat": "cat2",
-   "title": "Wolf It Up! Christmas Big Wheel & Roulette 54",
-   "gp": "Inspired Entertainment"
-  },
-  {
-   "key": "evenbeter擴大weplay合作簡化撲克上線|evenbeter",
-   "date": "2026-12-03",
-   "cat": "cat2",
-   "title": "Evenbeter 擴大 WePlay 合作簡化撲克上線",
-   "gp": "Evenbeter"
-  },
-  {
-   "key": "egtcompact6roulette首登保加利亞|egt",
-   "date": "2026-12-03",
-   "cat": "cat2",
-   "title": "EGT Compact 6 Roulette 首登保加利亞",
-   "gp": "EGT"
-  },
-  {
-   "key": "nolimitcity推出全新品牌識別|",
-   "date": "2026-12-03",
-   "cat": "cat3",
-   "title": "Nolimit City 推出全新品牌識別",
-   "gp": ""
-  },
-  {
-   "key": "ballysintralot收購evoke通過監管審查|",
-   "date": "2026-12-03",
-   "cat": "cat3",
-   "title": "Bally's Intralot 收購 evoke 通過監管審查",
-   "gp": ""
-  },
-  {
-   "key": "coolbet宣布退出加拿大灰色市場|",
-   "date": "2026-12-03",
-   "cat": "cat3",
-   "title": "Coolbet 宣布退出加拿大灰色市場",
-   "gp": ""
-  },
-  {
-   "key": "digiplus暫停巴西線上投注但保留牌照|",
-   "date": "2026-12-03",
-   "cat": "cat4",
-   "title": "DigiPlus 暫停巴西線上投注但保留牌照",
-   "gp": ""
-  },
-  {
-   "key": "egr歐洲slot排行pragmatic續居前兩名|",
-   "date": "2026-12-03",
-   "cat": "cat5",
-   "title": "EGR 歐洲 Slot 排行 Pragmatic 續居前兩名",
-   "gp": ""
-  },
-  {
-   "key": "egr北美slot排行igt與pragmatic把持榜首|",
-   "date": "2026-12-03",
-   "cat": "cat5",
-   "title": "EGR 北美 Slot 排行 IGT 與 Pragmatic 把持榜首",
-   "gp": ""
-  },
   {
    "key": "coinshift|tadagaming",
    "date": "2026-12-04",
@@ -3497,6 +3392,69 @@
    "date": "2027-01-02",
    "cat": "cat5",
    "title": "摩爾多瓦 1 月 1 日起對賭博存款課 6% 稅，壟斷業者線上收入另課 25%",
+   "gp": ""
+  },
+  {
+   "key": "4wintermoons|evoplay",
+   "date": "2027-01-03",
+   "cat": "cat1",
+   "title": "4 Winter Moons",
+   "gp": "Evoplay"
+  },
+  {
+   "key": "friendsofnorthfortune|1spin4win",
+   "date": "2027-01-03",
+   "cat": "cat1",
+   "title": "Friends of North Fortune",
+   "gp": "1spin4win"
+  },
+  {
+   "key": "jokerman79it推出viproom11款虛擬點數免費遊戲|",
+   "date": "2027-01-03",
+   "cat": "cat2",
+   "title": "jokerman79.it 推出 VIP ROOM：11 款虛擬點數免費遊戲",
+   "gp": ""
+  },
+  {
+   "key": "novig撤回猜對賽果送禮品卡方案cftc意見期到2月8日|",
+   "date": "2027-01-03",
+   "cat": "cat3",
+   "title": "Novig 撤回猜對賽果送禮品卡方案，CFTC 意見期到 2 月 8 日",
+   "gp": ""
+  },
+  {
+   "key": "kalshi因未阻止外部券商代理交易在華盛頓州面臨每日12萬美元罰款|",
+   "date": "2027-01-03",
+   "cat": "cat3",
+   "title": "Kalshi 因未阻止外部券商代理交易在華盛頓州面臨每日 12 萬美元罰款",
+   "gp": ""
+  },
+  {
+   "key": "義大利1月1日起要求線上博彩供應商向adm登記每個平台收2萬歐元|",
+   "date": "2027-01-03",
+   "cat": "cat3",
+   "title": "義大利 1 月 1 日起要求線上博彩供應商向 ADM 登記，每個平台收 2 萬歐元",
+   "gp": ""
+  },
+  {
+   "key": "紐西蘭1月1日起把線上賭場稅率從12提高到16|",
+   "date": "2027-01-03",
+   "cat": "cat5",
+   "title": "紐西蘭 1 月 1 日起把線上賭場稅率從 12% 提高到 16%",
+   "gp": ""
+  },
+  {
+   "key": "中國1月1日起實施境外賭博新規國務院第852號令|",
+   "date": "2027-01-03",
+   "cat": "cat5",
+   "title": "中國 1 月 1 日起實施境外賭博新規：國務院第 852 號令",
+   "gp": ""
+  },
+  {
+   "key": "南韓賭場稅提高案延到2027年最高級距10升15|",
+   "date": "2027-01-03",
+   "cat": "cat5",
+   "title": "南韓賭場稅提高案延到 2027 年，最高級距 10% 升 15%",
    "gp": ""
   }
  ],
